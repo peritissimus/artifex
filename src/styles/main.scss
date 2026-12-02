@@ -551,6 +551,13 @@ a {
   background-color: #d6dedb;
 }
 
+.project-card--cord {
+  --card-surface: #d3d6da;
+  --card-serial: 'Nº 15';
+  --art-depth-opacity: 0.12;
+  background-color: #d3d6da;
+}
+
 .project-artwork {
   position: relative;
   display: flex;
@@ -1633,6 +1640,10 @@ nav.post-content {
 
 .project-blueprint--paperfolio {
   --plate-accent: #c9a24a;
+}
+
+.project-blueprint--cord {
+  --plate-accent: #4f9d6e;
 }
 
 .project-screenshot {

@@ -56,6 +56,7 @@ export const softwareCards = {
   paperfolio: { className: 'project-card--paperfolio', mark: 'paperfolio' },
   dotfiles: { className: 'project-card--dotfiles', mark: 'dotfiles' },
   blueprint: { className: 'project-card--blueprint', mark: 'plan' },
+  cord: { className: 'project-card--cord', mark: 'cord' },
 } as const;
 
 /** Personal projects for `/software`: Stone first, then newest first. */
