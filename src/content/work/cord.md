@@ -15,6 +15,7 @@ achievements:
   - '**No phone app** — A proxy runs from adb in the phone’s temporary directory; no root and nothing to install from a store'
   - '**Whole-Mac routing** — A TUN interface registered as a macOS network service, so the Mac stays online with Wi-Fi off'
   - '**Plug in and it works** — A launchd daemon notices the phone, connects, health-checks, and cleans up on unplug'
+externalUrl: https://github.com/peritissimus/cord
 ---
 
 I wanted to use my phone’s mobile data on my Mac over a USB cable. Android has a USB tethering switch for this, but on my phone it uses RNDIS, a Microsoft protocol macOS does not support. Some Android builds can switch to NCM, which macOS does support. Mine stored the setting and kept using RNDIS.
