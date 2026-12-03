@@ -9,6 +9,12 @@ const readingPaths = [
     'searchable-x-bookmark-archive',
   ],
   [
+    'android-usb-tethering-mac-adb',
+    'how-to-build-personal-software',
+    'what-is-personal-software',
+    'new-tab-productivity',
+  ],
+  [
     'stone-local-first-note-taking-app',
     'stone-vs-obsidian-vs-granola',
     'local-meeting-transcription-whisper-cpp',

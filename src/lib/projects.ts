@@ -16,12 +16,12 @@ export const featuredProjects = [
     mark: 'memory' as const,
   },
   {
-    name: 'Turntable',
-    slug: 'turntable',
-    description: 'A 3D device mockup tool for creating polished product imagery.',
-    blurb: '3D mockups for polished product shots.',
-    className: 'project-card--turntable',
-    mark: 'form' as const,
+    name: 'Cord',
+    slug: 'cord',
+    description: 'A Mac menu bar app that shares an Android phone’s mobile data over USB.',
+    blurb: 'Phone internet for the Mac, over a cable.',
+    className: 'project-card--cord',
+    mark: 'cord' as const,
   },
   {
     name: 'Fitroom',

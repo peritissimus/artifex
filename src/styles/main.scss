@@ -552,9 +552,12 @@ a {
 }
 
 .project-card--cord {
+  --card-rotation: 4deg;
+  --card-offset: 2.15rem;
   --card-surface: #d3d6da;
   --card-serial: 'Nº 15';
   --art-depth-opacity: 0.12;
+  z-index: 2;
   background-color: #d3d6da;
 }
 
