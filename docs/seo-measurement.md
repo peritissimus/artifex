@@ -14,7 +14,6 @@ searches need their own review because words such as “Stone” are ambiguous.
 Start with these pages:
 
 - `/blog/frameworks-for-ai-coding`
-- `/blog/ai-coding-django-permissions-pilot`
 - `/blog/markdown-notes-sqlite-search-index`
 - `/blog/celery-redis-media-pipeline`
 

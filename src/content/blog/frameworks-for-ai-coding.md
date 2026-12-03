@@ -55,7 +55,7 @@ If I were going to test the CSV export scenario, I would set up two versions of 
 
 From there, I would run the same agent across repeated trials with the same feature prompt, comparable documentation, and a similar budget. An independent test suite—written separately from the agent—would verify that admins can export the CSV, signed-out and non-admin users get rejected, and no existing behavior breaks. Alongside tracking time and cost, a human reviewer would evaluate how easy the resulting protection is to understand and how much cleanup it needs.
 
-I have not run that full comparison. I started with a [nine-run Django permissions pilot](/blog/ai-coding-django-permissions-pilot): every generated export passed the access checks. An unlinked permission map was ignored; linking it from the README caused the agent to read it, without changing the pass rate. That small result does not settle which framework design is better. It does make me want to inspect the information the agent actually sees before crediting an abstraction for the outcome.
+I have not run that comparison. Until someone does, I would inspect the information the agent actually sees before crediting an abstraction for the outcome.
 
 Still, I suspect that human-friendly and agent-friendly software overlap a lot. When I am maintaining an unfamiliar part of a codebase, I want visible dependencies, useful error messages, and verifiable rules just as much as an agent does.
 

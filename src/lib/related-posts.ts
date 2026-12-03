@@ -28,7 +28,6 @@ const readingPaths = [
   ],
   [
     'frameworks-for-ai-coding',
-    'ai-coding-django-permissions-pilot',
     'how-to-build-personal-software',
     'scaling-llm-applications',
   ],
