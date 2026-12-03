@@ -5,6 +5,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { markdownPath } from '../lib/markdown';
 import newsreaderRegularUrl from '@fontsource/newsreader/files/newsreader-latin-400-normal.woff2?url';
+import alloUrl from 'allo-font/fonts/webfonts/AlloVariableFriendly.woff2?url';
 import '../styles/main.scss';
 
 interface Props {
@@ -79,6 +80,8 @@ const {
       type="font/woff2"
       crossorigin="anonymous"
     />
+    <!-- Allo carries the interface and prose text on every page. -->
+    <link rel="preload" href={alloUrl} as="font" type="font/woff2" crossorigin="anonymous" />
 
     <!-- Critical inline CSS: sets theme background before the stylesheet loads
          so there is no flash of the wrong theme. -->
@@ -106,6 +109,7 @@ const {
         background: var(--bg);
         color: var(--fg);
         font-family:
+          'Allo',
           system-ui,
           -apple-system,
           'Segoe UI',

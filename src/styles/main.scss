@@ -1,6 +1,6 @@
 // ─────────────────────────────────────────────────────────────────────────
 // Artifex — minimal editorial stylesheet
-// Newsreader display, Allo prose, system sans interface.
+// Newsreader display, Allo prose and interface.
 // Light/dark driven entirely by system preference (prefers-color-scheme).
 // Inspired by interfacecraft.dev; Newsreader keeps Signifier's editorial character
 // without its condensed proportions.
@@ -27,8 +27,8 @@
   --prose-link: #262626;
 
   --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
-  --prose: 'Allo', var(--sans);
-  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --prose: var(--sans);
+  --sans: 'Allo', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   --mono: ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, Consolas, monospace;
 
   --measure: 42rem; // reading column
