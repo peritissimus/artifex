@@ -1,11 +1,11 @@
 ---
-title: "Turning My Spare Phone Into a 5G Modem for My Mac"
-seoTitle: "Use a Spare Android Phone as a 5G Modem for Your Mac Over USB: adb + sing-box"
+title: 'Turning My Spare Phone Into a 5G Modem for My Mac'
+seoTitle: 'Android USB Tethering on a Mac: Use Your Phone as a 5G Modem'
 date: 2026-12-03
 author: Kushal Patankar
 category: Personal Software
 tags: [Personal Software, Android, macOS, USB Tethering, adb, sing-box, Go, Networking]
-description: "macOS can't use my Android phone's USB tethering, and the phone won't switch to a mode macOS supports. So I run a proxy on the phone through adb and route the whole Mac through it, with no app, no root and no kernel extension."
+description: "macOS can't use Android USB tethering. Here's how I share a phone's 5G with my Mac over a cable using adb and sing-box: no app, no root, no kernel extension."
 readTime: 9 min read
 ---
 
@@ -98,7 +98,7 @@ Three details made it behave like a real network connection:
 
 With Wi-Fi still on, everything worked. With Wi-Fi off, every website failed, and none of the failed requests even showed up in the tunnel's log.
 
-Requesting a site by its IP address still worked. Requesting it by name didn't. The tunnel was fine; macOS had nowhere to send DNS queries. `scutil --dns` listed no resolvers at all. Wi-Fi had been the only *network service*, the thing macOS uses to decide which DNS servers to use and whether it is online at all.
+Requesting a site by its IP address still worked. Requesting it by name didn't. The tunnel was fine; macOS had nowhere to send DNS queries. `scutil --dns` listed no resolvers at all. Wi-Fi had been the only _network service_, the thing macOS uses to decide which DNS servers to use and whether it is online at all.
 
 VPN clients solve this by registering their tunnel with SystemConfiguration, the part of macOS that keeps track of network services. So I did the same:
 
@@ -122,11 +122,11 @@ At this point it worked, but only if I ran a script and typed my password every 
 
 So I rewrote it as a small Go program with three modes:
 
-| Command | Runs as | Job |
-|---|---|---|
-| `usbtether daemon` | root, via launchd | Watches for the phone, starts and stops everything |
-| `usbtether menubar` | user, via launchd | Menu bar status, speed, Pause and Reconnect |
-| `usbtether install` | sudo, once | Copies binaries, registers both services |
+| Command             | Runs as           | Job                                                |
+| ------------------- | ----------------- | -------------------------------------------------- |
+| `usbtether daemon`  | root, via launchd | Watches for the phone, starts and stops everything |
+| `usbtether menubar` | user, via launchd | Menu bar status, speed, Pause and Reconnect        |
+| `usbtether install` | sudo, once        | Copies binaries, registers both services           |
 
 The daemon checks adb once a second. When a phone shows up, it:
 

@@ -1,6 +1,6 @@
 ---
 updated: 2026-11-12
-seoTitle: Tabbit – Personal AI New Tab and Chrome Tab Organizer
+seoTitle: Tabbit – AI Tab Organizer and Personal New Tab for Chrome
 title: Tabbit
 company: Tabbit
 kind: personal
