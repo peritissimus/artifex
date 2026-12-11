@@ -5,7 +5,7 @@ updated: 2026-11-12
 author: Kushal Patankar
 category: Personal Software
 tags: [Personal Software, AI-Assisted Development, Building Tools]
-description: Build a small tool for one recurring task, with a reusable brief and checks for storage, recovery, and daily use.
+description: 'A practical guide to building personal software: pick one recurring task, write a brief an AI coding tool can follow, and check storage, recovery, and daily use.'
 readTime: 5 min read
 ---
 

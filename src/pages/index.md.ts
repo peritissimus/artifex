@@ -11,7 +11,7 @@ export const GET: APIRoute = async () => {
 
   return markdownResponse(
     markdownDocument({
-      title: 'Kushal Patankar — Applied AI & Distributed Systems Engineer',
+      title: 'Kushal Patankar (peritissimus) — Applied AI & Systems Engineer',
       description:
         'Kushal Patankar builds scalable AI infrastructure, applied AI products, distributed systems, and local-first personal software.',
       path: '/',

@@ -4,7 +4,7 @@ date: 2026-10-12
 author: Kushal Patankar
 category: Personal Software
 tags: [Personal Software, Building Tools, Software Design]
-description: What personal software means, why it matters now, and five tools I built around my own routines.
+description: 'Personal software is a tool built by and for one person. What it means, why AI coding makes it practical now, and five tools I built around my own routines.'
 readTime: 5 min read
 ---
 
