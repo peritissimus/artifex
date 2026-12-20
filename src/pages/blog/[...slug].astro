@@ -1,4 +1,5 @@
 ---
+import { createHash } from 'node:crypto';
 import Base from '../../layouts/Base.astro';
 import ConsultingRelated from '../../components/ConsultingRelated.astro';
 import { relatedPosts } from '../../lib/related-posts';
@@ -20,7 +21,12 @@ const contents = headings.filter((heading) => heading.depth === 2);
 
 const publishedIso = post.data.date.toISOString();
 const modifiedIso = post.data.updated?.toISOString();
-const ogImage = post.data.ogImage || `/og/blog/${post.id}.png`;
+// PNGs are cached as immutable for a year. Refresh the URL when the card copy changes.
+const cardVersion = createHash('sha256')
+  .update(JSON.stringify([post.data.title, post.data.description]))
+  .digest('hex')
+  .slice(0, 12);
+const ogImage = post.data.ogImage || `/og/blog/${post.id}.png?v=${cardVersion}`;
 const wordCount = post.body ? post.body.split(/\s+/).filter(Boolean).length : undefined;
 const postSchema = blogPostingSchema({
   title: post.data.title,

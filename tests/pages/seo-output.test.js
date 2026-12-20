@@ -46,6 +46,13 @@ test('all published articles have valid discovery links, anchors, and social ima
       /property="og:image" content="https:\/\/peritissimus.com\/([^"]+)"/
     )?.[1];
     assert.ok(image && existsSync(new URL(image, dist)), `Missing social image: ${url}`);
+    if (image.startsWith('og/blog/')) {
+      assert.match(image, /\.png\?v=[a-f0-9]{12}$/, url);
+      assert.ok(
+        html.includes(`name="twitter:image" content="https://peritissimus.com/${image}"`),
+        url
+      );
+    }
     assert.match(html, /max-image-preview:large/);
     for (const [, json] of html.matchAll(
       /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g
