@@ -10,6 +10,7 @@ const readingPaths = [
   ],
   [
     'android-usb-tethering-mac-adb',
+    'android-virtual-displays-mcp',
     'how-to-build-personal-software',
     'what-is-personal-software',
     'new-tab-productivity',
