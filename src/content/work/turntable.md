@@ -34,7 +34,7 @@ The iPhone, iPad, and MacBook are Three.js models assembled from bezels, lenses,
 
 ## Lighting the scene
 
-The backdrop curves from wall to floor, like a photography studio. This gives the device a continuous surface to cast its shadow onto. Custom shaders add grain, soften the edges of the backdrop, and darken the area near the device. Presets provide starting compositions, including Alabaster, Midnight, and Terracotta backgrounds.
+The backdrop curves from wall to floor, like a photography studio. This gives the device a continuous surface to cast its shadow onto. Custom shaders add grain, soften the edges of the backdrop, and darken the area near the device. Presets provide starting compositions, including Alabaster, Midnight, and Terracotta backgrounds.
 
 ## Keeping editing responsive
 

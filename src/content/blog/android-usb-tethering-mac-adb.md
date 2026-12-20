@@ -15,7 +15,7 @@ So I plugged the phone, a Realme, into my Mac, turned on USB tethering, and open
 
 The cable was fine. The Mac could see the phone as a USB device, and so could System Information. The two machines were connected but couldn't agree on a way to send network traffic to each other.
 
-By the end of the night I had a small Go service that notices the phone being plugged in, starts a proxy on the phone over adb, and routes all of the Mac's traffic through it. It needs no phone app, no root and no kernel extension. This post covers how I got there, including the dead ends. The code is at [peritissimus/usb-tether](https://github.com/peritissimus/usb-tether).
+By the end of the night I had a small Go service that notices the phone being plugged in, starts a proxy on the phone over adb, and routes all of the Mac's traffic through it. It needs no phone app, no root and no kernel extension. This post covers how I got there, including the dead ends. The code is at [peritissimus/usb-tether](https://github.com/peritissimus/usb-tether).
 
 ## Two protocols, zero overlap
 
@@ -141,9 +141,9 @@ A few decisions mattered more than the rest:
 
 - **adb runs as me, not as root.** The daemon needs root to create the TUN interface. If it ran adb as root, adb would use a different key and the phone would ask for authorisation again, and root would leave its own files in my `~/.android` folder. So the daemon starts adb with my user ID and home folder.
 - **Nothing in my home folder runs as root.** The installer copies the binaries into a root-owned directory, `/usr/local/lib/usbtether`. Otherwise any process running as me could replace a file that root later runs.
-- **The health check talks SOCKS, not just TCP.** `adb forward` accepts connections on the Mac even when nothing is running on the phone, so a successful TCP connection proves nothing. The daemon sends a SOCKS5 greeting and waits for the proxy's reply.
+- **The health check talks SOCKS, not just TCP.** `adb forward` accepts connections on the Mac even when nothing is running on the phone, so a successful TCP connection proves nothing. The daemon sends a SOCKS5 greeting and waits for the proxy's reply.
 
-The menu bar shows `📱 ↓1.2M` while connected, plus the totals, a Pause button for when I want to switch back to Wi-Fi, and a link to sing-box's built-in dashboard of live connections.
+The menu bar shows `📱 ↓1.2M` while connected, plus the totals, a Pause button for when I want to switch back to Wi-Fi, and a link to sing-box's built-in dashboard of live connections.
 
 ## How it behaves
 

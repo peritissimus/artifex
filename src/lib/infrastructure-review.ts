@@ -20,11 +20,11 @@ export const infrastructureReview = {
     },
     {
       title: 'Establish the baseline.',
-      body: 'Agree on the outcome that matters: a reliable completion, a latency target, or a cost per useful job. Inspect representative traffic and failure cases before recommending more workers, a different model, or another database.',
+      body: 'Agree on the outcome that matters: a reliable completion, a latency target, or a cost per useful job. Inspect representative traffic and failure cases before recommending more workers, a different model, or another\u00a0database.',
     },
     {
       title: 'Choose a bounded change.',
-      body: 'The result may be an architecture review, a focused implementation, or a failure investigation. We agree on scope and acceptance criteria before implementation, then check the change against the original failure and normal traffic.',
+      body: 'The result may be an architecture review, a focused implementation, or a failure investigation. We agree on scope and acceptance criteria before implementation, then check the change against the original failure and normal\u00a0traffic.',
     },
   ],
   deliverables: [

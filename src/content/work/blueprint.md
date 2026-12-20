@@ -40,6 +40,6 @@ The renderer combines sunlight and sky light in a light map on the floor, then u
 
 ## Changing the view
 
-A 2.5D cutaway shows the whole flat, a flat plan helps with dimensions, and an eye-level view lets me look from a doorway. An illustrated style is the default; a technical style emphasizes the drawing and measurements.
+A 2.5D cutaway shows the whole flat, a flat plan helps with dimensions, and an eye-level view lets me look from a doorway. An illustrated style is the default; a technical style emphasizes the drawing and measurements.
 
 The app uses JavaScript, Three.js, and Vite. Three.js is pinned to one release because the shadow shader patch and lighting setup depend on it. The scope stays close to the question I started with: where should the furniture go, and what happens to the light?

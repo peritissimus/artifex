@@ -252,6 +252,14 @@ a {
   text-wrap: pretty;
 }
 
+.page-about .lede {
+  text-wrap: balance;
+
+  @media (max-width: 22rem) {
+    letter-spacing: -0.015em;
+  }
+}
+
 // Availability sits above the contact channels and needs to read as a distinct
 // statement, not another paragraph of the lede — hence the rule and the inset.
 .contact-availability {
@@ -283,6 +291,14 @@ a {
   font-size: 1.125rem;
   line-height: 1.65;
   text-wrap: pretty;
+
+  // The intro reaches its full 38rem measure at this width.
+  @media (min-width: 41rem) {
+    &::first-line {
+      letter-spacing: 0.01em;
+      word-spacing: 0.025em;
+    }
+  }
 }
 
 .home-primary-links {
@@ -933,7 +949,7 @@ a {
   font-size: 1.15rem;
   color: var(--muted);
   margin-bottom: 3rem;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 
 .blog-grid {
@@ -1115,6 +1131,10 @@ a {
     text-wrap: pretty;
   }
 
+  &:not(nav) li {
+    text-wrap: balance;
+  }
+
   a {
     color: var(--prose-link);
     text-decoration: underline;
@@ -1281,6 +1301,16 @@ a {
   th:last-child,
   td:last-child {
     padding-right: 0;
+  }
+}
+
+// In the wide reading column most paragraphs fit in two to four lines.
+// Keep longer mobile paragraphs on pretty to avoid isolated final words.
+@media (min-width: 48rem) {
+  :is(.page-about, .page-contact) .section-content p,
+  .post-content p,
+  .post-header .lede {
+    text-wrap: balance;
   }
 }
 
@@ -1588,7 +1618,7 @@ nav.post-content {
     font-size: 0.75rem;
     line-height: 1.5;
     text-align: left;
-    text-wrap: pretty;
+    text-wrap: balance;
   }
 }
 
@@ -1667,7 +1697,7 @@ nav.post-content {
     color: var(--faint);
     font-size: 0.75rem;
     line-height: 1.5;
-    text-wrap: pretty;
+    text-wrap: balance;
   }
 }
 

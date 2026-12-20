@@ -35,7 +35,7 @@ For a simple split between me and everyone else on a call, I do not need a diari
 
 Because Stone is an Electron app, it captures system audio using Chromium's display-media API with loopback audio. The app requests a screen-capture stream, immediately drops the video track, and keeps only the audio. (This is why macOS prompts for screen recording permission even though Stone never saves video.)
 
-The catch is that these two tracks only stay separate if you wear headphones.
+The catch is that these two tracks only stay separate if you wear headphones.
 
 ## Speakers leak into the microphone
 
@@ -51,11 +51,11 @@ Stone does this with DTLN-aec, a small two-stage neural network running via ONNX
 
 When I first wired up the echo canceller, it barely made a dent in the bleed, and it took me a while to figure out why.
 
-System audio is captured before it reaches the speakers. The echo reaches the microphone later, after crossing the room and passing through the mic's buffers. The tracks can be out of sync by a few tens of milliseconds.
+System audio is captured before it reaches the speakers. The echo reaches the microphone later, after crossing the room and passing through the mic's buffers. The tracks can be out of sync by a few tens of milliseconds.
 
 An echo canceller needs the reference lined up with the echo it caused. Without that alignment, it cannot subtract the right signal.
 
-To fix this, Stone estimates the delay and aligns the tracks before running DTLN-aec:
+To fix this, Stone estimates the delay and aligns the tracks before running DTLN-aec:
 
 1. Compute an energy envelope for both tracks at 10 ms resolution.
 2. Cross-correlate those envelopes across a ±200 ms window.
@@ -75,7 +75,7 @@ Unfortunately, it was sluggish and limited to English.
 
 I replaced it with whisper.cpp, compiled from source and bundled inside the app as a CLI binary. Its support for Metal and Accelerate on Apple hardware made a much larger model practical. Stone now uses `large-v3-turbo`, quantized down to roughly 547 MB, which the app downloads once on first use and runs completely offline from then on.
 
-The larger model matters for real conversations. Unlike the small English-only model, it handles multiple languages and keeps up when speakers switch languages mid-sentence.
+The larger model matters for real conversations. Unlike the small English-only model, it handles multiple languages and keeps up when speakers switch languages mid-sentence.
 
 ## Stopping Whisper from hallucinating on silence
 

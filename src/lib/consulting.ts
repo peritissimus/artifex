@@ -17,7 +17,7 @@ export interface ConsultingService {
 }
 
 export const consultingWorkingStyle =
-  'I like to start with a concrete question: what should the system do, what is it doing instead, and what would make the difference measurable? From there, we can agree on a small, useful piece of work—an architecture review, an implementation, or a focused investigation.';
+  'I like to start with a concrete question: what should the system do, what is it doing instead, and what would make the difference measurable? From there, we can agree on a small, useful piece of work—an architecture review, an\u00a0implementation, or a\u00a0focused\u00a0investigation.';
 export const inquiryDescription =
   'A few sentences about the product, the constraint you’re running into, and the kind of help you need are enough to start. Include your stack and timeline if you know them. Please leave out credentials and confidential customer data.';
 export const contactTitle = 'LLM Applications & Infrastructure — Contact Kushal Patankar';
@@ -116,7 +116,7 @@ export const consultingServices: ConsultingService[] = [
       {
         question: 'Do we need RAG or an AI agent?',
         answer:
-          'Not necessarily. Retrieval is useful when relevant information is missing from the model’s context. An agent is useful when the task needs a sequence of actions with clear limits. Neither is a default requirement.',
+          'Not necessarily. Retrieval is useful when relevant information is missing from the model’s context. An agent is useful when the task needs a sequence of actions with\u00a0clear limits. Neither is a\u00a0default\u00a0requirement.',
       },
       {
         question: 'What should I send in an inquiry?',
@@ -212,7 +212,7 @@ export const consultingServices: ConsultingService[] = [
       {
         question: 'Does scalable AI infrastructure mean running our own models?',
         answer:
-          'No. Applications using hosted model APIs still need capacity limits, durable jobs, cost controls, and recovery. Self-hosting is a separate decision that should follow workload and operating requirements.',
+          'No. Applications using hosted model APIs still need capacity limits, durable jobs, cost controls, and recovery. Self-hosting is a separate decision that should follow workload and operating\u00a0requirements.',
       },
       {
         question: 'Can we start with an LLM cost and latency review?',
@@ -307,7 +307,7 @@ export const consultingServices: ConsultingService[] = [
       {
         question: 'Is this only for AI systems?',
         answer:
-          'No. Media processing, data imports, web automation, and scheduled jobs share many of the same recovery problems. The review follows your workload rather than requiring an AI component.',
+          'No. Media processing, data imports, web automation, and scheduled jobs share many of the same recovery problems. The review follows your workload rather than requiring an AI\u00a0component.',
       },
       {
         question: 'Can a queue give us exactly-once execution?',
@@ -317,7 +317,7 @@ export const consultingServices: ConsultingService[] = [
       {
         question: 'Should we replace Celery or Redis?',
         answer:
-          'Not as a first step. Configuration, job ownership, and application state can cause failures independently of the queue technology. Reproduce the failure and establish the required behavior before considering a replacement.',
+          'Not as a first step. Configuration, job ownership, and application state can cause failures independently of the queue technology. Reproduce the failure and establish the required behavior before considering a\u00a0replacement.',
       },
     ],
   },

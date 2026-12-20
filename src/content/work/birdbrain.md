@@ -22,7 +22,7 @@ I had years of saved X posts and no useful way to find an old one. I could remem
 
 ## Capturing bookmarks
 
-A browser extension reads the bookmark responses X loads while I browse. I keep using X's bookmark button; there is no separate save action. The archive only receives records present in those responses, so opening the extension does not import every bookmark automatically.
+A browser extension reads the bookmark responses X loads while I browse. I keep using X's bookmark button; there is no separate save action. The archive only receives records present in those responses, so opening the extension does not import every bookmark automatically.
 
 ## Adding topics and summaries
 

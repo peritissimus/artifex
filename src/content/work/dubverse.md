@@ -11,9 +11,9 @@ order: 3
 technologies: [NextJS, TypeScript, Django, NodeJS, Celery, Redis, PostgreSQL, Microservices, AWS, Mixpanel, Grafana, Sentry]
 achievements:
   - "**Platform Development** — Led development of AI video dubbing platform scaling to 600K+ hours of processed content across 1M+ users"
-  - "**Core Features** — Designed and developed creation flows, project management, and editing studio in NextJS, TypeScript and Django/NodeJS achieving 4x increase in per-user project creation"
+  - "**Core Features** — Designed and developed creation flows, project management, and editing studio in NextJS, TypeScript and Django/NodeJS achieving 4x increase in per-user project creation"
   - "**Microservices Architecture** — Architected microservices infrastructure enabling 3x faster feature deployments while maintaining 99.9% uptime"
-  - "**Distributed Processing** — Engineered distributed processing system with Celery and Redis reducing content generation time by 50%, processing 2K hours of daily content"
+  - "**Distributed Processing** — Engineered distributed processing system with Celery and Redis reducing content generation time by 50%, processing 2K hours of daily content"
   - "**Product Expansion** — Built subtitle generation, document TTS, and TTS API service, driving 40%+ B2B growth and market expansion"
   - "**Analytics & Monitoring** — Built comprehensive stack using Mixpanel, Metabase, Grafana, and Sentry, achieving 80% faster bug resolution and optimized conversions"
   - "**Infrastructure Optimization** — Optimized AWS infrastructure for on-demand scaling"

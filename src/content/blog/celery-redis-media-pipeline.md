@@ -137,7 +137,7 @@ celery_app.conf.update(
 
 `worker_prefetch_multiplier=1` stops a worker from reserving a batch of messages it has not started. Prefetching helps short tasks, but it can leave long tasks waiting on a busy worker while others sit idle beside a queue that looks empty. If that worker dies with six unstarted jobs reserved, it takes all six down with it.
 
-For media workloads specifically, two more settings round out the configuration:
+For media workloads specifically, two more settings round out the configuration:
 
 ```python
 task_reject_on_worker_lost=True   # requeue when the process dies, not just on exception
@@ -260,4 +260,4 @@ Give a stage its own queue whenever it has a bottleneck or resource profile its 
 
 Generate output file paths deterministically from the job ID and stage name instead of using timestamps or random UUIDs, check whether the output already exists in storage before re-running expensive work, and update your database state as the final step of the task. That way, if a retry re-runs the task, it cleanly overwrites the same path and lands in the exact same state.
 
-Building a reliable media pipeline mostly comes down to deciding what happens when jobs get interrupted halfway through. When people talk about video products, they usually focus on model calls, transcoding, and voice synthesis, yet those steps rarely dictate whether the system holds up under load. Clear stage boundaries, careful acknowledgment settings, and a queryable state machine in your database are what keep things running. Once that foundation is solid, swapping out the heavy media steps later becomes straightforward.
+Building a reliable media pipeline mostly comes down to deciding what happens when jobs get interrupted halfway through. When people talk about video products, they usually focus on model calls, transcoding, and voice synthesis, yet those steps rarely dictate whether the system holds up under load. Clear stage boundaries, careful acknowledgment settings, and a queryable state machine in your database are what keep things running. Once that foundation is solid, swapping out the heavy media steps later becomes straightforward.

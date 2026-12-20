@@ -59,7 +59,7 @@ On macOS, Stone captures your microphone and system audio as two separate tracks
 
 For speech-to-text, Stone runs the Whisper `large-v3-turbo` model via whisper.cpp. After a one-time download of the model weights, transcription runs completely offline. You can choose whether to keep the raw audio files indefinitely, delete them right after transcription finishes, or let Stone clear them out after a set number of days (30 by default). Regardless of what happens to the audio, the text transcript and summary stay in your workspace.
 
-Getting dual-track capture and echo cancellation working reliably was the hardest engineering problem in the project. If you want the technical details, I covered them in [Local meeting transcription on a Mac with whisper.cpp](/blog/local-meeting-transcription-whisper-cpp).
+Getting dual-track capture and echo cancellation working reliably was the hardest engineering problem in the project. If you want the technical details, I covered them in [Local meeting transcription on a Mac with whisper.cpp](/blog/local-meeting-transcription-whisper-cpp).
 
 ## Search that finds what you meant
 
@@ -105,7 +105,7 @@ One practical heads-up before you install: Stone is not notarized by Apple yet, 
 
 ### Is Stone free?
 
-Yes. Stone is open source under the MIT license with no paid tier. You can browse or build the code at [github.com/peritissimus/stone-electron](https://github.com/peritissimus/stone-electron).
+Yes. Stone is open source under the MIT license with no paid tier. You can browse or build the code at [github.com/<wbr>peritissimus/stone-electron](https://github.com/peritissimus/stone-electron).
 
 ### Does Stone work offline?
 

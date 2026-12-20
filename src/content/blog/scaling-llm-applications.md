@@ -77,7 +77,7 @@ This adds moving parts, but it gives the system a place to enforce rules that ar
 - Durable job state makes it possible to cancel or recover in-flight work.
 - Deployments can cycle web servers without dropping long-running HTTP connections.
 
-A queue doesn't make the model generate tokens any faster. It just makes slow, unreliable work manageable.
+A queue doesn't make the model generate tokens any faster. It just makes slow, unreliable work manageable.
 
 For the same problem in a different workload, my post on the [Celery and Redis media pipeline](/blog/celery-redis-media-pipeline) digs into what acknowledgment settings and message redelivery actually mean for long-running jobs.
 

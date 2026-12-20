@@ -314,14 +314,14 @@
   font-size: clamp(22px, 2.3vw, 30px);
   line-height: 1.22;
   letter-spacing: -0.01em;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 
 .gate-how {
   margin: 0;
   font-size: 18px;
   line-height: 1.35;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 
 .pav-tech {
@@ -419,7 +419,7 @@
     margin: 0;
     font-size: 17px;
     line-height: 1.32;
-    text-wrap: pretty;
+    text-wrap: balance;
   }
 }
 
@@ -461,6 +461,10 @@
     font-size: 20px;
     line-height: 1.32;
     text-wrap: pretty;
+
+    @media (min-width: 48rem) {
+      text-wrap: balance;
+    }
   }
 }
 
@@ -499,7 +503,7 @@
   margin: 12px 0 0;
   font: 400 12px/1.4 var(--mono);
   opacity: 0.8;
-  text-wrap: pretty;
+  text-wrap: balance;
 
   code {
     font-size: 1em;
@@ -1180,6 +1184,7 @@
     margin: 0;
     font-size: 19px;
     line-height: 1.22;
+    text-wrap: balance;
   }
 }
 

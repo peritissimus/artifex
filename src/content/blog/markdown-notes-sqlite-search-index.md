@@ -140,7 +140,7 @@ Two SQLite settings made background indexing work alongside interactive reads: w
 
 ## What this design costs
 
-Treating SQLite strictly as a disposable index comes with real trade-offs:
+Treating SQLite strictly as a disposable index comes with real trade-offs:
 
 **A cold start is slow.** A new or rebuilt workspace needs to chunk and embed every note before semantic search is useful. Full-text search is ready sooner.
 

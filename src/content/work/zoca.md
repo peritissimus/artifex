@@ -77,7 +77,7 @@ I also built tooling for isolated branch previews. A branch can run with its app
 
 I led TypeScript adoption across the codebase and established development guidelines and code review standards. That work gives the team a more consistent way to make and review changes across services.
 
-I built a local observability setup using Grafana, Prometheus, and Tempo. Engineers can inspect traces and metrics on their own machines using the same instrumentation path as the application, rather than relying only on logs from a shared environment.
+I built a local observability setup using Grafana, Prometheus, and Tempo. Engineers can inspect traces and metrics on their own machines using the same instrumentation path as the application, rather than relying only on logs from a shared environment.
 
 ## Internal tools for operations
 
