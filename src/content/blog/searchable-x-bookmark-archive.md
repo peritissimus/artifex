@@ -1,5 +1,6 @@
 ---
-title: 'A Searchable X Bookmark Archive: How I Built Birdbrain'
+title: 'Searching My X Bookmarks With SQLite'
+seoTitle: 'How to Archive and Search X Bookmarks With SQLite'
 date: 2026-10-12
 author: Kushal Patankar
 category: Personal Software

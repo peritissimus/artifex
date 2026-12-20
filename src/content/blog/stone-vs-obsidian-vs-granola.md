@@ -1,5 +1,6 @@
 ---
-title: "Stone vs Obsidian vs Granola: A Local, Open-Source Alternative"
+title: 'When I’d Pick Obsidian or Granola Over Stone'
+seoTitle: 'Stone vs Obsidian vs Granola for Notes and Meetings'
 date: 2026-10-05
 author: Kushal Patankar
 category: Product

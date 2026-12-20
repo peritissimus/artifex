@@ -69,8 +69,8 @@ test('homepage exposes three recent articles with matching Markdown links', () =
 test('the framework essay keeps its editorial title and receives contextual reading links', () => {
   const path = '/blog/frameworks-for-ai-coding';
   const html = read(`${path.slice(1)}.html`);
-  assert.match(html, /<title>Frameworks for AI Coding: What Should Stay Implicit\?/);
-  assert.match(html, /<h1[^>]*>Who Are Our Frameworks For Now\?/);
+  assert.match(html, /<title>How AI Coding Agents Find Permissions in Web Frameworks/);
+  assert.match(html, /<h1[^>]*>What Frameworks Hide From Coding Agents/);
   for (const source of ['how-to-build-personal-software', 'scaling-llm-applications']) {
     const related = read(`blog/${source}.html`).match(
       /aria-labelledby="related-reading-title"[^>]*>([\s\S]*?)<\/nav>/

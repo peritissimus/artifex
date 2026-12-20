@@ -70,7 +70,7 @@ for (const { path, twin } of pages) {
 
 test('collection twins carry the source markdown with absolute links', async ({ request }) => {
   const post = await (await request.get('/blog/stone-vs-obsidian-vs-granola.md')).text();
-  expect(post).toMatch(/^# Stone vs Obsidian vs Granola/);
+  expect(post).toMatch(/^# When I’d Pick Obsidian or Granola Over Stone/);
   expect(post).toContain('I build [Stone](https://peritissimus.com/work/stone)');
   expect(post).not.toMatch(/\]\(\/[^/]/);
 

@@ -1,5 +1,6 @@
 ---
-title: "Hybrid Search in SQLite: FTS5, Embeddings, and Rank Fusion"
+title: 'Hybrid Search in SQLite With FTS5 and Embeddings'
+seoTitle: 'SQLite Hybrid Search With FTS5 and Reciprocal Rank Fusion'
 date: 2026-09-26
 updated: 2026-11-12
 author: Kushal Patankar

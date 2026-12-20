@@ -1,6 +1,6 @@
 ---
-title: 'Turning My Spare Phone Into a 5G Modem for My Mac'
-seoTitle: 'Android USB Tethering on a Mac: Use Your Phone as a 5G Modem'
+title: 'Android USB Tethering on macOS, the Hard Way'
+seoTitle: 'Android USB Tethering on Mac With ADB and sing-box'
 date: 2026-12-03
 author: Kushal Patankar
 category: Personal Software

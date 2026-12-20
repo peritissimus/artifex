@@ -1,6 +1,6 @@
 ---
-title: 'I Gave My Coding Agent Its Own Screen on My Phone'
-seoTitle: 'Android Virtual Displays for AI Agents With adb and MCP'
+title: 'One Android Phone, Five Virtual Displays'
+seoTitle: 'Android Virtual Displays for AI Agents With ADB and MCP'
 date: 2026-12-20
 author: Kushal Patankar
 category: Personal Software

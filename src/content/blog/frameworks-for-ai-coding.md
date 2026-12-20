@@ -1,6 +1,6 @@
 ---
-title: 'Who Are Our Frameworks For Now?'
-seoTitle: 'Frameworks for AI Coding: What Should Stay Implicit?'
+title: 'What Frameworks Hide From Coding Agents'
+seoTitle: 'How AI Coding Agents Find Permissions in Web Frameworks'
 date: 2026-10-18
 updated: 2026-11-12
 author: Kushal Patankar

@@ -49,4 +49,4 @@ The Organize tabs button works on the current window and creates Chrome's own gr
 
 Settings and cached results stay in Chrome's local extension storage. AI grouping sends tab titles and trimmed URLs to the chosen provider. Brief and feed generation can also send browsing context, feedback, and selected page text, including private content from signed-in pages. There is no Tabbit account or hosted Tabbit backend.
 
-The extension uses plain Manifest V3 JavaScript. I wrote about its motivation in [Why I Upgraded the Screen I Visit Most After the Terminal](/blog/new-tab-productivity).
+The extension uses plain Manifest V3 JavaScript. I wrote about its motivation in [A New Tab Page for Localhost](/blog/new-tab-productivity).

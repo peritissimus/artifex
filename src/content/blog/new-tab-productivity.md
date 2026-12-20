@@ -1,5 +1,6 @@
 ---
-title: 'Why I Upgraded the Screen I Visit Most After the Terminal'
+title: 'A New Tab Page for Localhost'
+seoTitle: 'A Custom Chrome New Tab Page for Local Dev Servers'
 date: 2026-10-13
 author: Kushal Patankar
 category: Personal Software

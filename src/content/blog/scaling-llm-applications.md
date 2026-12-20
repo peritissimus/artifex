@@ -1,5 +1,6 @@
 ---
-title: "Scaling LLM Applications: Context, Queues, and the Cost of Personalization"
+title: 'Scaling LLM Apps Beyond the Model Call'
+seoTitle: 'Scaling LLM Applications With Context, Queues and Caching'
 date: 2025-01-15
 updated: 2026-11-12
 author: Kushal Patankar

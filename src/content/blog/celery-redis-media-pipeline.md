@@ -1,5 +1,6 @@
 ---
 title: "Processing 2,000 Hours of Media a Day with Celery and Redis"
+seoTitle: 'Celery and Redis at Scale in a Video Processing Pipeline'
 date: 2026-07-26
 updated: 2026-11-12
 author: Kushal Patankar

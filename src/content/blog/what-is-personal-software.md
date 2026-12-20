@@ -1,5 +1,6 @@
 ---
-title: 'What Is Personal Software? Why I Build Tools for Myself'
+title: 'Personal Software for an Audience of One'
+seoTitle: 'What Is Personal Software? Five Tools I Built for Myself'
 date: 2026-10-12
 author: Kushal Patankar
 category: Personal Software

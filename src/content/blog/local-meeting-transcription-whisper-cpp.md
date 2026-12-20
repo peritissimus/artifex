@@ -1,5 +1,6 @@
 ---
-title: "whisper.cpp Meeting Transcription: Fixing Echo, Hallucinations, and Loops"
+title: 'Fixing Echo in whisper.cpp Meeting Transcripts'
+seoTitle: 'Offline Meeting Transcription With whisper.cpp on Mac'
 date: 2026-09-17
 updated: 2026-10-05
 author: Kushal Patankar

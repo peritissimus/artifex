@@ -1,5 +1,6 @@
 ---
-title: "Stone: A Local-First Markdown Note-Taking App for Mac"
+title: 'Why Stone Keeps My Notes in Markdown'
+seoTitle: 'Stone, a Local-First Markdown Notes App for Mac'
 date: 2026-09-08
 updated: 2026-10-05
 author: Kushal Patankar

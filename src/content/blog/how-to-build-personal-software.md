@@ -1,5 +1,6 @@
 ---
-title: 'How to Build Personal Software: A Practical First-Tool Guide'
+title: 'How to Build Personal Software'
+seoTitle: 'How to Build Personal Software With an AI Coding Assistant'
 date: 2026-10-12
 updated: 2026-11-12
 author: Kushal Patankar
