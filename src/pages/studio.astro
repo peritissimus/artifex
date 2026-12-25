@@ -91,7 +91,7 @@ const cap = (a: { title: string; medium: string; year: string }) =>
     </header>
 
     <main class="sheet">
-      <!-- ─── Masthead ─────────────────────────────────────────────── -->
+      {/* Masthead */}
       <section class="masthead">
         <div class="mast-copy" data-stagger>
           <p class="kick reveal">The studio of Kushal Patankar · @149.kush</p>
@@ -123,7 +123,7 @@ const cap = (a: { title: string; medium: string; year: string }) =>
         </figure>
       </section>
 
-      <!-- ─── Ink motif: the line that became everything ───────────── -->
+      {/* Ink motif: the line that became everything */}
       <div class="ink-motif" aria-hidden="true">
         <svg class="inkwork" viewBox="0 0 360 180" role="presentation">
           <path
@@ -138,7 +138,7 @@ const cap = (a: { title: string; medium: string; year: string }) =>
         </svg>
       </div>
 
-      <!-- ─── Origin: pen & ink ────────────────────────────────────── -->
+      {/* Origin: pen & ink */}
       <section class="origin" aria-labelledby="origin-head">
         <div class="section-head reveal">
           <h2 id="origin-head">Pen &amp; ink</h2>
@@ -165,7 +165,7 @@ const cap = (a: { title: string; medium: string; year: string }) =>
 
       <hr class="rule" />
 
-      <!-- ─── The gallery ──────────────────────────────────────────── -->
+      {/* The gallery */}
       <section class="gallery-section" aria-labelledby="gallery-head">
         <div class="section-head reveal">
           <h2 id="gallery-head">Paintings &amp; panels</h2>
@@ -193,7 +193,7 @@ const cap = (a: { title: string; medium: string; year: string }) =>
 
       <hr class="rule" />
 
-      <!-- ─── The desk: where art became engineering ───────────────── -->
+      {/* The desk: where art became engineering */}
       <section class="desk-section" aria-labelledby="desk-head">
         <figure class="desk-art reveal">
           <button class="art-open" data-src={desk.src} data-title={desk.title} data-cap={cap(desk)} aria-label={`Open ${desk.title} full size`}>
@@ -215,7 +215,7 @@ const cap = (a: { title: string; medium: string; year: string }) =>
         </div>
       </section>
 
-      <!-- ─── Colophon + chop seal ─────────────────────────────────── -->
+      {/* Colophon + chop seal */}
       <footer class="colophon">
         <div class="colo-copy reveal">
           <p class="colo-line">
@@ -237,7 +237,7 @@ const cap = (a: { title: string; medium: string; year: string }) =>
       </footer>
     </main>
 
-    <!-- Lightbox -->
+    {/* Lightbox */}
     <div class="lightbox" hidden tabindex="-1" aria-modal="true" role="dialog" aria-label="Artwork viewer">
       <button class="lb-close" aria-label="Close">✕</button>
       <figure class="lb-figure">

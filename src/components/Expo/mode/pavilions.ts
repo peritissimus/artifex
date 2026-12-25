@@ -141,6 +141,20 @@ const BUILDERS: Record<string, (o: Segments, side: number) => void> = {
     }
     box(o, 0, 0, 0, 90, 60, 340);
   },
+  // Cord connects two towers with a suspended cable.
+  cord(o) {
+    for (const x of [-200, 200]) box(o, x, 0, 0, 50, 96, 260);
+    box(o, 0, 0, 65, 520, 80, 20);
+    for (const y of [-35, 35]) {
+      const cable: Point[] = [];
+      for (let x = -200; x <= 200; x += 40) {
+        const z = 125 + 135 * (x / 200) ** 2;
+        cable.push([x, y, z]);
+        line(o, [x, y, 85], [x, y, z]);
+      }
+      polyline(o, cable);
+    }
+  },
   // Stacked browser windows, each with a little tab on top.
   tabbit(o) {
     for (let i = 0; i < 6; i++) {

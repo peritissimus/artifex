@@ -15,3 +15,18 @@ test('shared site chrome stays fixed while navigating between page widths', asyn
   expect(aboutLogoX).toBe(homeLogoX);
   expect(aboutFooterX).toBe(homeFooterX);
 });
+
+test('narrow phones can read the portfolio and reach every résumé link', async ({ page }) => {
+  for (const route of ['/', '/contact', '/resume']) {
+    await page.setViewportSize({ width: 320, height: 760 });
+    await page.goto(route);
+    await page.evaluate(() => document.fonts.ready);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), route).toBe(320);
+  }
+  for (const link of await page.locator('.resume-contact a').all()) {
+    const box = await link.boundingBox();
+    expect(box!.x + box!.width).toBeLessThanOrEqual(320);
+  }
+  const label = await page.locator('.resume-skill dt').first().boundingBox();
+  expect(label!.height).toBeLessThan(50);
+});

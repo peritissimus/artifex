@@ -1,0 +1,37 @@
+// Shared placeholders and mixins. Emits no CSS unless a stylesheet uses them.
+
+// Serif display helper
+%serif-display {
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  line-height: 1.06;
+}
+
+// Small-caps kicker/meta helper
+%kicker {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+// Scrap ID cards: rough paper stock, ink line work, and a stamped serial.
+@mixin card-paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+@mixin card-serial {
+  &::after {
+    content: var(--card-serial, 'Nº 00');
+    position: absolute;
+    top: 0.85rem;
+    left: 0.95rem;
+    z-index: 2;
+    font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+    font-size: 0.58rem;
+    letter-spacing: 0.14em;
+    opacity: 0.55;
+  }
+}

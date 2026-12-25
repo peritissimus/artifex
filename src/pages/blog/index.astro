@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { blogIndexSchema, breadcrumbSchema } from '../../lib/schema';
+import '../../styles/blog-index.scss';
 
 // Get all blog posts, sorted by date (newest first)
 const allPosts = await getCollection('blog', ({ data }) => !data.draft);

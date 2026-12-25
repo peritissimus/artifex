@@ -1,17 +1,10 @@
-/**
- * Custom remark/rehype plugins to transform blog post HTML
- * Matches the original blog styling with:
- * - [BRACKETS] around h2 headings
- * - .post-section wrappers around each section
- * - .code-block with .code-header for code blocks
- * - .post-list and .post-numbered-list for lists
- */
-
-import { visit } from 'unist-util-visit';
+/** Format article content once at build time. */
+import { readFile } from 'node:fs/promises';
+import { imageMetadata } from 'astro/assets/utils';
+import { SKIP, visit } from 'unist-util-visit';
 import { h } from 'hastscript';
 
-// Store language info from markdown before Shiki processes it
-const codeLangs = new Map();
+const PUBLIC_DIR = new URL('../../public/', import.meta.url);
 
 const ACRONYMS = new Set([
   'AI',
@@ -48,130 +41,72 @@ function humanizeHeading(text) {
 }
 
 /**
- * Remark plugin to capture code block languages before Shiki processes them
+ * Reserve layout space for an image served from public/.
+ * Remote, missing and already sized images are left alone.
  */
-export function remarkCaptureCodeLang() {
-  return (tree) => {
-    let codeIndex = 0;
-    visit(tree, 'code', (node) => {
-      if (node.lang) {
-        codeLangs.set(codeIndex, node.lang.toUpperCase());
-      }
-      codeIndex++;
-    });
-  };
+async function addIntrinsicSize({ properties }) {
+  const { src, width, height } = properties;
+  if (typeof src !== 'string' || !/^\/(?!\/)/.test(src) || width != null || height != null) return;
+
+  const file = new URL(`.${src}`, PUBLIC_DIR);
+  if (!file.href.startsWith(PUBLIC_DIR.href)) return;
+
+  let data;
+  try {
+    data = await readFile(file);
+  } catch (error) {
+    if (error.code === 'ENOENT') return;
+    throw error;
+  }
+
+  const size = await imageMetadata(data, src);
+  properties.width = size.width;
+  properties.height = size.height;
 }
 
-/**
- * Rehype plugin to transform the HTML output
- */
+// Shiki sets data-language. Plain Markdown processors use language-* on <code>.
+function codeLanguage(node) {
+  const { dataLanguage, 'data-language': language } = node.properties;
+  if (language || dataLanguage) return (language || dataLanguage).toUpperCase();
+  const code = node.children.find((child) => child.tagName === 'code');
+  const tag = code?.properties.className?.find((value) => value.startsWith('language-'));
+  return tag?.slice('language-'.length).toUpperCase() || 'CODE';
+}
+
 export function rehypeBlogTransform() {
-  return (tree) => {
-    // Normalize markdown headings for the human-facing article layout.
-    visit(tree, 'element', (node) => {
-      if (node.tagName === 'h2') {
-        const textNode = node.children.find((child) => child.type === 'text');
-        if (textNode) {
-          textNode.value = humanizeHeading(textNode.value);
-        }
-      }
-    });
-
-    // Transform ul to have .post-list class
-    visit(tree, 'element', (node) => {
-      if (node.tagName === 'ul') {
-        node.properties = node.properties || {};
-        node.properties.className = ['post-list'];
-      }
-    });
-
-    // Transform ol to have .post-numbered-list class
-    visit(tree, 'element', (node) => {
-      if (node.tagName === 'ol') {
-        node.properties = node.properties || {};
-        node.properties.className = ['post-numbered-list'];
-      }
-    });
-
-    // Transform code blocks (pre > code) to custom structure
-    let codeIndex = 0;
+  return async (tree) => {
+    const images = [];
+    let inSection = false;
     visit(tree, 'element', (node, index, parent) => {
-      if (node.tagName === 'pre' && parent) {
-        // Get language - try multiple sources
-        let lang = 'CODE';
-
-        // First try: our captured language from remark
-        if (codeLangs.has(codeIndex)) {
-          lang = codeLangs.get(codeIndex);
-        }
-        // Second try: data-language attribute (kebab-case in properties)
-        else if (node.properties?.['data-language']) {
-          lang = node.properties['data-language'].toUpperCase();
-        }
-        // Third try: dataLanguage (camelCase)
-        else if (node.properties?.dataLanguage) {
-          lang = node.properties.dataLanguage.toUpperCase();
-        }
-        // Fourth try: check code element class
-        else {
-          const codeNode = node.children.find(
-            (child) => child.type === 'element' && child.tagName === 'code'
-          );
-          if (codeNode) {
-            const className = codeNode.properties?.className || [];
-            const langClass = Array.isArray(className)
-              ? className.find((c) => typeof c === 'string' && c.startsWith('language-'))
-              : null;
-            if (langClass) {
-              lang = langClass.replace('language-', '').toUpperCase();
-            }
-          }
-        }
-
-        codeIndex++;
-
-        // Create new structure
-        const codeBlock = h('div', { className: ['code-block'] }, [
-          h('div', { className: ['code-header'] }, [h('span', { className: ['code-lang'] }, lang)]),
-          node,
-        ]);
-
-        // Replace pre with code-block wrapper
-        parent.children[index] = codeBlock;
+      const { tagName, properties } = node;
+      if (tagName === 'h2') {
+        inSection = true;
+        const text = node.children.find((child) => child.type === 'text');
+        if (text) text.value = humanizeHeading(text.value);
+      } else if (tagName === 'ul' || tagName === 'ol') {
+        properties.className = [tagName === 'ul' ? 'post-list' : 'post-numbered-list'];
+      } else if (tagName === 'img') {
+        // Keep introductory images eager and defer the ones below the first heading.
+        if (inSection) properties.loading ??= 'lazy';
+        images.push(addIntrinsicSize(node));
+      } else if (tagName === 'pre' && parent) {
+        const header = h('div.code-header', [h('span.code-lang', codeLanguage(node))]);
+        parent.children[index] = h('div.code-block', [header, node]);
+        return SKIP;
       }
     });
 
-    // Clear the language cache for next file
-    codeLangs.clear();
-
-    // Wrap sections (h2 + following content until next h2) in .post-section divs
-    if (tree.children) {
-      const newChildren = [];
-      let currentSection = null;
-
-      tree.children.forEach((node) => {
-        if (node.type === 'element' && node.tagName === 'h2') {
-          // Save previous section if exists
-          if (currentSection) {
-            newChildren.push(currentSection);
-          }
-          // Start new section
-          currentSection = h('div', { className: ['post-section'] }, [node]);
-        } else if (currentSection) {
-          // Add to current section
-          currentSection.children.push(node);
-        } else {
-          // No section yet, add directly
-          newChildren.push(node);
-        }
-      });
-
-      // Don't forget last section
-      if (currentSection) {
-        newChildren.push(currentSection);
+    // Leave the introduction alone and group the content under each heading.
+    const children = [];
+    let section;
+    for (const node of tree.children) {
+      if (node.type === 'element' && node.tagName === 'h2') {
+        section = h('div.post-section');
+        children.push(section);
       }
-
-      tree.children = newChildren;
+      (section ? section.children : children).push(node);
     }
+    tree.children = children;
+    await Promise.all(images);
   };
 }

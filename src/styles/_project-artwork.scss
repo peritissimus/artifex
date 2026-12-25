@@ -1,0 +1,39 @@
+// Line drawings shared by the home deck, software cards and work pages.
+
+.project-artwork {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: calc(100% + 1rem);
+  min-height: 54%;
+  margin: -0.5rem;
+  color: currentColor;
+
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    shape-rendering: geometricPrecision;
+
+    rect,
+    circle,
+    ellipse,
+    path,
+    polygon,
+    line,
+    polyline {
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 0.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      vector-effect: non-scaling-stroke;
+    }
+
+    text {
+      fill: currentColor;
+      stroke: none;
+    }
+  }
+}

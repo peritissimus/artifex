@@ -14,8 +14,6 @@ import { after, before, describe, it } from 'node:test';
 const SITE_URL = 'https://peritissimus.com';
 const DIST = new URL('../../dist/', import.meta.url);
 const BROWSER = 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8';
-/** Sitemap pages with no markdown twin (custom layouts outside Base). */
-const HTML_ONLY = new Set(['/newspaper']);
 
 let origin;
 let wrangler;
@@ -95,6 +93,72 @@ function assertSecurityHeaders(response) {
   assert.equal(response.headers.get('X-Frame-Options'), 'DENY');
 }
 
+it('keeps older screenshot links working without duplicate image files', async () => {
+  for (const [oldName, currentName] of [
+    ['anne-studio.png', 'anne-studio.webp'],
+    ['blueprint.jpg', 'blueprint.webp'],
+    ['fitroom.jpg', 'fitroom.webp'],
+    ['turntable.jpg', 'turntable.webp'],
+    ['tabbit.jpg', 'tabbit-newtab.jpg'],
+    ['tabbit.webp', 'tabbit-newtab.jpg'],
+  ]) {
+    const path = '/project-screenshots/';
+    const redirect = await get(path + oldName, 'image/*');
+    assert.equal(redirect.status, 301, oldName);
+    assert.equal(redirect.headers.get('location'), path + currentName);
+    assert.ok(!existsSync(new URL('project-screenshots/' + oldName, DIST)));
+    const response = await get(path + currentName, 'image/*');
+    assert.equal(response.status, 200, currentName);
+    assert.match(response.headers.get('content-type'), /^image\/(webp|jpeg)/);
+  }
+});
+
+describe('Ākār on the blog', () => {
+  it('redirects former bookmarks in one hop and serves the original files directly', async () => {
+    assert.deepEqual(
+      sitemapPaths().filter((url) => /\/(akar|kala)\b/.test(url)),
+      ['/blog/akar']
+    );
+    for (const [from, to] of [
+      ['/akar', '/blog/akar'],
+      ['/kala/study', '/blog/akar'],
+      ['/akar.md', '/blog/akar.md'],
+      ['/akar/art/old', '/blog/akar'],
+      ['/akar/shapes', '/blog/akar#shapes'],
+      ['/akar/shapes/quilt-star', '/blog/akar#quilt-star'],
+      ['/akar/compose', '/blog/akar#shapes'],
+      ['/akar/outputs', '/blog/akar#shapes'],
+    ]) {
+      const response = await get(from, BROWSER);
+      assert.equal(response.status, 301, from);
+      assert.equal(response.headers.get('location'), to, from);
+    }
+    for (const path of ['/akar/ink/quilt-star.svg', '/akar/details/honolulu.webp']) {
+      const response = await get(path, BROWSER);
+      assert.equal(response.status, 200, path);
+      assert.deepEqual(
+        Buffer.from(await response.arrayBuffer()),
+        readFileSync(new URL(path.slice(1), DIST))
+      );
+    }
+  });
+
+  it('does not serve or advertise the former archives', async () => {
+    for (const url of ['/akar/akar-shapes.zip', '/akar/akar-named-shapes.zip']) {
+      const response = await get(url, BROWSER);
+      assert.equal(response.status, 404, url);
+      assert.equal(response.headers.get('location'), null);
+    }
+    for (const format of [BROWSER, 'text/markdown']) {
+      const response = await get('/blog/akar', format);
+      assert.equal(response.status, 200);
+      const article = await response.text();
+      assert.match(article, /\/akar\/ink\/quilt-star\.svg/);
+      assert.doesNotMatch(article, /\.zip\b|application\/zip/i);
+    }
+  });
+});
+
 describe('markdown content negotiation', () => {
   it('serves every sitemap page as HTML or markdown from the same URL', async () => {
     for (const path of sitemapPaths()) {
@@ -103,12 +167,6 @@ describe('markdown content negotiation', () => {
       assert.match(html.headers.get('Content-Type'), /^text\/html/, path);
       assert.match(html.headers.get('Vary'), /^Accept, Accept-Encoding/, path);
       const page = await html.text();
-
-      if (HTML_ONLY.has(path)) {
-        assert.doesNotMatch(page, /type="text\/markdown"/, path);
-        assert.equal((await get(path, 'text/markdown')).status, 406, path);
-        continue;
-      }
 
       const twin = path === '/' ? '/index.md' : `${path}.md`;
       assert.match(

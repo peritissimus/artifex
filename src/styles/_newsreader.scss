@@ -1,0 +1,21 @@
+// Keep the Latin and extended faces separate so the latter is fetched only for
+// names such as Ākār and symbols such as ₹.
+@each $style in normal, italic {
+  @font-face {
+    font-family: 'Newsreader';
+    font-style: $style;
+    font-weight: 400;
+    font-display: swap;
+    src: url('@fontsource/newsreader/files/newsreader-latin-400-#{$style}.woff2') format('woff2');
+  }
+
+  @font-face {
+    font-family: 'Newsreader';
+    font-style: $style;
+    font-weight: 400;
+    font-display: swap;
+    src: url('@fontsource/newsreader/files/newsreader-latin-ext-400-#{$style}.woff2')
+      format('woff2');
+    unicode-range: U+0100-024F, U+1E00-1EFF, U+20B9;
+  }
+}

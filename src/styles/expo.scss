@@ -4,6 +4,25 @@
 // here are always explicit: system colours don't paint into HTML-in-Canvas.
 // ─────────────────────────────────────────────────────────────────────────
 
+@use './newsreader';
+
+@font-face {
+  font-family: 'Barlow Semi Condensed';
+  font-weight: 700;
+  font-display: swap;
+  src: url('@fontsource/barlow-semi-condensed/files/barlow-semi-condensed-latin-700-normal.woff2')
+    format('woff2');
+}
+
+@font-face {
+  font-family: 'Barlow Semi Condensed';
+  font-weight: 700;
+  font-display: swap;
+  src: url('@fontsource/barlow-semi-condensed/files/barlow-semi-condensed-latin-ext-700-normal.woff2')
+    format('woff2');
+  unicode-range: U+0100-024F, U+1E00-1EFF, U+20B9;
+}
+
 .expo-page {
   --void: #0b0a08;
   --display: 'Barlow Semi Condensed', 'Arial Narrow', Impact, sans-serif;
@@ -746,6 +765,54 @@
 @keyframes expo-marquee {
   to {
     transform: translateX(-50%);
+  }
+}
+
+.ex-cord {
+  --ex-h: 300px;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  text-align: center;
+  accent-color: var(--accent);
+
+  label {
+    cursor: pointer;
+    padding: 12px;
+    font: 14px var(--mono);
+  }
+
+  .cord-route {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    width: min(100%, 560px);
+    margin: 20px 0;
+    font: 700 clamp(24px, 5vw, 48px)/1 var(--display);
+  }
+
+  .cord-route span {
+    flex: 1;
+    border-top: 3px dashed var(--line);
+  }
+
+  .cord-on {
+    display: none;
+  }
+
+  &:has(input:checked) {
+    .cord-route {
+      color: var(--accent);
+    }
+    .cord-route span {
+      border-top: 3px solid;
+    }
+    .cord-on {
+      display: inline;
+    }
+    .cord-off {
+      display: none;
+    }
   }
 }
 

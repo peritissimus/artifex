@@ -23,8 +23,6 @@ const links = [
       <h1 class="section-title">Résumé</h1>
 
       <div class="section-content">
-        <!-- Screen-only: print is how this becomes a shareable PDF, so say so
-             rather than leaving people hunting for a download link. -->
         <p class="resume-hint no-print">
           <button type="button" class="resume-print" id="resume-print">Save as PDF</button>
           <span>— or press {' '}<kbd>⌘</kbd><kbd>P</kbd>. The layout is built for print.</span>
@@ -38,7 +36,9 @@ const links = [
             {
               links.map((link) => (
                 <>
-                  <span class="resume-sep" aria-hidden="true">·</span>
+                  <span class="resume-sep" aria-hidden="true">
+                    ·
+                  </span>
                   <a href={link.href} rel="noopener">
                     {link.label}
                   </a>
@@ -167,6 +167,20 @@ const links = [
     }
   }
 
+  // A row of unbroken contact links can be wider than a phone.
+  @media screen and (max-width: 44rem) {
+    .resume-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem 1rem;
+      overflow-wrap: anywhere;
+    }
+
+    .resume-sep {
+      display: none;
+    }
+  }
+
   .resume-sep {
     margin: 0 0.5rem;
     color: var(--faint);
@@ -281,6 +295,10 @@ const links = [
     .resume-skill {
       flex-direction: column;
       gap: 0.1rem;
+
+      dt {
+        flex-basis: auto;
+      }
     }
   }
 

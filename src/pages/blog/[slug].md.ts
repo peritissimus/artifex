@@ -12,6 +12,10 @@ export const getStaticPaths = (async () => {
 /** Markdown twin of `/blog/<slug>`: the post's own markdown source. */
 export const GET: APIRoute<{ post: CollectionEntry<'blog'> }> = async ({ props: { post } }) => {
   const { data } = post;
+  const body =
+    post.id === 'akar'
+      ? (await import('../../lib/akar-outputs.js')).studyMarkdown(post.body ?? '')
+      : (post.body ?? '');
   const related = relatedPosts(post.id, await getCollection('blog'));
   const services = servicesForContent(`/blog/${post.id}`);
 
@@ -21,7 +25,7 @@ export const GET: APIRoute<{ post: CollectionEntry<'blog'> }> = async ({ props: 
       description: data.description,
       path: `/blog/${post.id}`,
       body: [
-        absolutizeLinks(post.body ?? ''),
+        absolutizeLinks(body),
         [
           `- Author: ${data.author}`,
           `- Published: ${isoDate(data.date)}`,

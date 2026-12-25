@@ -14,7 +14,7 @@ A few hours earlier, all I wanted was a nicer shade of purple on my white Anne P
 
 By Sunday I had a keyboard app of my own.
 
-![Anne Studio showing Liquid Dreams on a white Anne Pro 2, with the color palette and all 14 lighting presets.](/project-screenshots/anne-studio.png)
+![Anne Studio showing Liquid Dreams on a white Anne Pro 2, with the color palette and all 14 lighting presets.](/project-screenshots/anne-studio.webp)
 
 ## The part of the keyboard I couldn't see
 

@@ -5,7 +5,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { markdownPath } from '../lib/markdown';
 import newsreaderRegularUrl from '@fontsource/newsreader/files/newsreader-latin-400-normal.woff2?url';
-import alloUrl from 'allo-font/fonts/webfonts/AlloVariableFriendly.woff2?url';
+import alloUrl from '../assets/fonts/allo-text.woff2?url';
 import '../styles/main.scss';
 
 interface Props {
@@ -60,19 +60,15 @@ const {
       jsonLd={jsonLd}
     />
 
-    <!-- RSS feed -->
     <link rel="alternate" type="application/rss+xml" title="peritissimus — Blog" href="/rss.xml" />
 
-    <!-- Theme adapts to system preference -->
     <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
 
-    <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261018" />
     <link rel="alternate icon" href="/favicon.ico?v=20261018" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
-    <!-- The display face is used by the logo and the homepage LCP heading. -->
     <link
       rel="preload"
       href={newsreaderRegularUrl}
@@ -80,50 +76,9 @@ const {
       type="font/woff2"
       crossorigin="anonymous"
     />
-    <!-- Allo carries the interface and prose text on every page. -->
     <link rel="preload" href={alloUrl} as="font" type="font/woff2" crossorigin="anonymous" />
 
-    <!-- Critical inline CSS: sets theme background before the stylesheet loads
-         so there is no flash of the wrong theme. -->
-    <style is:inline>
-      :root {
-        color-scheme: light dark;
-        --bg: #fafafa;
-        --fg: #0a0a0a;
-      }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #0a0a0a;
-          --fg: #fafafa;
-        }
-      }
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-      html {
-        background: var(--bg);
-      }
-      body {
-        background: var(--bg);
-        color: var(--fg);
-        font-family:
-          'Allo',
-          system-ui,
-          -apple-system,
-          'Segoe UI',
-          Roboto,
-          sans-serif;
-        line-height: 1.6;
-        -webkit-font-smoothing: antialiased;
-        -moz-osx-font-smoothing: grayscale;
-        min-height: 100vh;
-        display: flex;
-        flex-direction: column;
-      }
-    </style>
-
+    <meta name="color-scheme" content="light dark" />
     <Analytics />
   </head>
   <body>

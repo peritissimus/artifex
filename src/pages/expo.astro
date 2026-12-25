@@ -2,11 +2,7 @@
 import { getCollection } from 'astro:content';
 import SEO from '../components/SEO.astro';
 import Exhibit from '../components/Expo/Exhibit.astro';
-import { softwareProjects } from '../lib/projects';
-import '@fontsource/barlow-semi-condensed/600.css';
-import '@fontsource/barlow-semi-condensed/700.css';
-import '@fontsource/newsreader/400.css';
-import '@fontsource/newsreader/400-italic.css';
+import { softwareProjects, type softwareCards } from '../lib/projects';
 import '../styles/expo.scss';
 
 // Chrome's HTML-in-Canvas origin trial token for this domain. Without it, visitors need the flag.
@@ -14,7 +10,7 @@ const originTrialToken = import.meta.env.PUBLIC_HTML_IN_CANVAS_TOKEN;
 
 // One spot colour of paper per pavilion, as if each were printed on its own stock.
 const stocks: Record<
-  string,
+  keyof typeof softwareCards,
   { stock: string; ink: string; accent: string; plinth: string; extrude: string; scheme?: string }
 > = {
   stone: {
@@ -23,6 +19,13 @@ const stocks: Record<
     accent: '#b5391f',
     plinth: '#f7f1e3',
     extrude: '#a8977a',
+  },
+  cord: {
+    stock: '#d3d6da',
+    ink: '#102b37',
+    accent: '#026753',
+    plinth: '#f0f5f4',
+    extrude: '#83969d',
   },
   tabbit: {
     stock: '#c9d63f',
@@ -120,7 +123,7 @@ const pavilions = softwareProjects(await getCollection('work')).map((project, i)
   description: project.data.description,
   technologies: project.data.technologies.slice(0, 6),
   notes: (project.data.achievements ?? []).slice(0, 4).map(parseNote),
-  ...stocks[project.id],
+  ...stocks[project.id as keyof typeof stocks],
 }));
 const count = pavilions.length;
 const inWords =

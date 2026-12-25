@@ -4,6 +4,7 @@ import { getCollection } from 'astro:content';
 import ProjectArtwork from '../components/ProjectArtwork.astro';
 import { softwareCards, softwareProjects } from '../lib/projects';
 import { personalSoftware } from '../lib/personal-software';
+import '../styles/software.scss';
 
 const projects = softwareProjects(await getCollection('work'));
 ---
@@ -48,3 +49,7 @@ const projects = softwareProjects(await getCollection('work'));
     </div>
   </section>
 </Base>
+
+<script>
+  import '../lib/project-card-motion';
+</script>

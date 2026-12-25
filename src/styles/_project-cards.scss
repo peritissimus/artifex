@@ -1,0 +1,235 @@
+// Card surfaces, artwork and labels shared by the home deck and software grid.
+@use './project-artwork';
+
+.project-card--stone {
+  --card-rotation: -7deg;
+  --card-offset: 1rem;
+  --card-surface: #f0e1c1;
+  --card-serial: 'Nº 01';
+  --art-depth-opacity: 0.12;
+  z-index: 1;
+  background-color: #f0e1c1;
+}
+
+.project-card--turntable {
+  --card-rotation: 4deg;
+  --card-offset: 2.15rem;
+  --card-surface: #ead9b5;
+  --card-serial: 'Nº 02';
+  --art-depth-opacity: 0.12;
+  z-index: 2;
+  background-color: #ead9b5;
+}
+
+.project-card--birdbrain {
+  --card-rotation: -2deg;
+  --card-offset: -0.4rem;
+  --card-surface: #e4d7c7;
+  --card-serial: 'Nº 03';
+  --art-depth-opacity: 0.12;
+  z-index: 3;
+  background-color: #e4d7c7;
+}
+
+.project-card--fitroom {
+  --card-rotation: -2deg;
+  --card-offset: -0.4rem;
+  --card-surface: #ead8cf;
+  --card-serial: 'Nº 06';
+  --art-depth-opacity: 0.12;
+  z-index: 3;
+  background-color: #ead8cf;
+}
+
+.project-card--tabbit {
+  --card-rotation: 3deg;
+  --card-offset: 2rem;
+  --card-surface: #dfe3c3;
+  --card-serial: 'Nº 04';
+  --art-depth-opacity: 0.12;
+  z-index: 4;
+  background-color: #dfe3c3;
+}
+
+.project-card--garatch {
+  --card-rotation: 7deg;
+  --card-offset: 0.6rem;
+  --card-surface: #e5d5bc;
+  --card-serial: 'Nº 05';
+  --art-depth-opacity: 0.12;
+  z-index: 5;
+  background-color: #e5d5bc;
+}
+
+.project-card--strid {
+  --card-surface: #d6dfbd;
+  --card-serial: 'Nº 07';
+  --art-depth-opacity: 0.12;
+  background-color: #d6dfbd;
+}
+
+.project-card--kaze {
+  --card-surface: #e3d2c4;
+  --card-serial: 'Nº 08';
+  --art-depth-opacity: 0.12;
+  background-color: #e3d2c4;
+}
+
+.project-card--reelserver {
+  --card-surface: #ead0bc;
+  --card-serial: 'Nº 09';
+  --art-depth-opacity: 0.12;
+  background-color: #ead0bc;
+}
+
+.project-card--irem {
+  --card-surface: #d8ded0;
+  --card-serial: 'Nº 10';
+  --art-depth-opacity: 0.12;
+  background-color: #d8ded0;
+}
+
+.project-card--paperfolio {
+  --card-surface: #ead4b0;
+  --card-serial: 'Nº 12';
+  --art-depth-opacity: 0.12;
+  background-color: #ead4b0;
+}
+
+.project-card--dotfiles {
+  --card-surface: #dcdcc8;
+  --card-serial: 'Nº 13';
+  --art-depth-opacity: 0.12;
+  background-color: #dcdcc8;
+}
+
+.project-card--blueprint {
+  --card-surface: #d6dedb;
+  --card-serial: 'Nº 14';
+  --art-depth-opacity: 0.12;
+  background-color: #d6dedb;
+}
+
+.project-card--cord {
+  --card-rotation: 4deg;
+  --card-offset: 2.15rem;
+  --card-surface: #d3d6da;
+  --card-serial: 'Nº 15';
+  --art-depth-opacity: 0.12;
+  z-index: 2;
+  background-color: #d3d6da;
+}
+
+.project-artwork--card {
+  svg {
+    rect,
+    circle,
+    ellipse,
+    path,
+    polygon,
+    line,
+    polyline {
+      stroke-width: 0.7;
+      stroke-opacity: 0.58;
+    }
+
+    text {
+      display: none;
+    }
+
+    .artwork-card-essential {
+      display: block;
+    }
+
+    .artwork-hero {
+      stroke-width: 1.05;
+      stroke-opacity: 0.95;
+    }
+
+    .artwork-structure {
+      stroke-width: 0.78;
+      stroke-opacity: 0.72;
+    }
+
+    .artwork-support {
+      stroke-width: 0.6;
+      stroke-opacity: 0.3;
+    }
+
+    .artwork-plane,
+    .artwork-shadow-plane {
+      fill: currentColor;
+      stroke: none;
+    }
+
+    .artwork-plane {
+      fill-opacity: 0.045;
+    }
+
+    .artwork-shadow-plane {
+      fill-opacity: 0.085;
+    }
+
+    .artwork-surface {
+      fill: var(--card-surface);
+      fill-opacity: 1;
+    }
+
+    .artwork-soft-surface {
+      fill: currentColor;
+      fill-opacity: 0.045;
+    }
+
+    .artwork-hatch path {
+      fill: none;
+      stroke-width: 0.55;
+      stroke-opacity: var(--art-depth-opacity, 0.2);
+    }
+  }
+}
+
+.project-artwork--card .artwork-detail {
+  display: none;
+}
+
+.project-card-blurb {
+  display: block;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  opacity: 0.78;
+  text-wrap: pretty;
+}
+
+.project-card-copy {
+  display: grid;
+  gap: 0.55rem;
+  color: var(--card-label-ink, currentColor);
+
+  strong {
+    font-family: var(--serif);
+    font-size: clamp(1.45rem, 2.2vw, 1.95rem);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    text-wrap: balance;
+  }
+}
+
+.project-card-arrow {
+  position: absolute;
+  top: 0.8rem;
+  right: 0.85rem;
+  font-size: 0.8rem;
+  color: var(--card-label-ink, currentColor);
+  opacity: 0;
+  transform: translate(-0.2rem, 0.2rem);
+  transition-property: opacity, transform;
+  transition-duration: 160ms;
+  transition-timing-function: var(--ease);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card-arrow {
+    transition-duration: 0.01ms;
+  }
+}

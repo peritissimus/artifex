@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { softwareCards } from '../../src/lib/projects';
 
 // Expo Mode needs an API that's behind a flag, and a newer version of it than Playwright's bundled
 // Chromium has. So these drive the installed Chrome, which CI machines can't be relied on to have.
@@ -45,17 +46,24 @@ export function defineExpoModeTests() {
     const shape = await page.evaluate(() => {
       const host = document.querySelector('#expo-sheet')!;
       const canvas = host.shadowRoot!.querySelector('canvas')!;
+      const pavilions = [...host.querySelectorAll<HTMLElement>(':scope > .pavilion')];
+      const exhibits = pavilions.flatMap((pavilion) => [
+        ...pavilion.querySelectorAll<HTMLElement>(':scope > .plinth > [data-exhibit]'),
+      ]);
       return {
         content: canvas.getAttribute('content'),
         rootIsDrawable: canvas.firstElementChild!.hasAttribute('drawable'),
-        pavilionsStillInSheet: host.querySelectorAll(':scope > .pavilion').length,
+        pavilionsStillInSheet: pavilions.map((pavilion) => pavilion.dataset.pavilion).sort(),
+        exhibitsStillInSheet: exhibits.map((exhibit) => exhibit.dataset.exhibit).sort(),
         drawablesInTheSheet: host.querySelectorAll('[drawable]').length,
       };
     });
+    const projects = Object.keys(softwareCards).sort();
     expect(shape).toEqual({
       content: 'drawable',
       rootIsDrawable: true,
-      pavilionsStillInSheet: 11,
+      pavilionsStillInSheet: projects,
+      exhibitsStillInSheet: projects,
       drawablesInTheSheet: 0,
     });
   });

@@ -114,28 +114,31 @@ function getBlogPosts() {
   const blogDir = path.join(ROOT_DIR, 'src/content/blog');
   if (!fs.existsSync(blogDir)) return [];
 
-  const files = fs.readdirSync(blogDir).filter((f) => f.endsWith('.md'));
-  return files.map((file) => {
-    const content = fs.readFileSync(path.join(blogDir, file), 'utf-8');
-    const frontmatterMatch = content.match(/^---\n([\s\S]*?)\n---/);
-    if (!frontmatterMatch) return null;
+  const files = fs.readdirSync(blogDir).filter((f) => /\.mdx?$/.test(f));
+  return files
+    .map((file) => {
+      const content = fs.readFileSync(path.join(blogDir, file), 'utf-8');
+      const frontmatterMatch = content.match(/^---\n([\s\S]*?)\n---/);
+      if (!frontmatterMatch) return null;
 
-    const frontmatter = frontmatterMatch[1];
-    // Draft metadata must not become a public social image.
-    if (/^draft:\s*true[ \t]*(?:#.*)?$/mi.test(frontmatter)) return null;
-    const titleMatch = frontmatter.match(/title:\s*(.+)/);
-    const descMatch = frontmatter.match(/description:\s*(.+)/);
+      const frontmatter = frontmatterMatch[1];
+      // Draft metadata must not become a public social image.
+      if (/^draft:\s*true[ \t]*(?:#.*)?$/im.test(frontmatter)) return null;
+      const slug = file.replace(/\.mdx?$/, '');
+      const titleMatch = frontmatter.match(/title:\s*(.+)/);
+      const descMatch = frontmatter.match(/description:\s*(.+)/);
 
-    // Frontmatter values may be quoted; the quotes are syntax, not content.
-    const unquote = (value) => value.trim().replace(/^(['"])([\s\S]*)\1$/, '$2');
+      // Frontmatter values may be quoted; the quotes are syntax, not content.
+      const unquote = (value) => value.trim().replace(/^(['"])([\s\S]*)\1$/, '$2');
 
-    return {
-      slug: file.replace('.md', ''),
-      title: titleMatch ? unquote(titleMatch[1]) : file.replace('.md', ''),
-      description: descMatch ? unquote(descMatch[1]) : '',
-      type: 'blog',
-    };
-  }).filter(Boolean);
+      return {
+        slug,
+        title: titleMatch ? unquote(titleMatch[1]) : slug,
+        description: descMatch ? unquote(descMatch[1]) : '',
+        type: 'blog',
+      };
+    })
+    .filter(Boolean);
 }
 
 /**
@@ -355,10 +358,20 @@ function loadFonts() {
       weight: 700,
       style: 'normal',
     },
+    // Satori needs the extended Latin subset for titles such as Ākār.
+    {
+      name: 'Barlow Extended',
+      data: fs.readFileSync(path.join(fontsDir, 'barlow/files/barlow-latin-ext-700-normal.woff')),
+      weight: 700,
+      style: 'normal',
+    },
     {
       name: 'Barlow Semi Condensed',
       data: fs.readFileSync(
-        path.join(fontsDir, 'barlow-semi-condensed/files/barlow-semi-condensed-latin-600-normal.woff')
+        path.join(
+          fontsDir,
+          'barlow-semi-condensed/files/barlow-semi-condensed-latin-600-normal.woff'
+        )
       ),
       weight: 600,
       style: 'normal',

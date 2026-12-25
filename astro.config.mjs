@@ -4,7 +4,7 @@ import { defineConfig } from 'astro/config';
 import { unified } from '@astrojs/markdown-remark';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
-import { remarkCaptureCodeLang, rehypeBlogTransform } from './src/plugins/rehype-blog-transform.js';
+import { rehypeBlogTransform } from './src/plugins/rehype-blog-transform.js';
 
 /**
  * Map of route path -> lastmod date, read from content frontmatter
@@ -43,14 +43,24 @@ const lastmodDates = contentLastmodDates();
 export default defineConfig({
   site: 'https://peritissimus.com',
   output: 'static',
+  // Keep the two main shortcuts working in Astro's local dev server too.
+  redirects: { '/akar': '/blog/akar', '/akar/shapes': '/blog/akar#shapes' },
   integrations: [
     mdx(),
+    {
+      name: 'artifex-no-zip',
+      hooks: {
+        'astro:build:done': ({ dir }) => {
+          const archive = readdirSync(dir, { recursive: true }).find((file) =>
+            /\.zip$/i.test(file)
+          );
+          if (archive) throw new Error(`Artifex cannot publish ZIP files. Remove ${archive}.`);
+        },
+      },
+    },
     sitemap({
       // Keep noindex routes out of the sitemap.
-      filter: (page) =>
-        !['/terminal', '/expo', '/404', '/save-the-date', '/newspaper'].some((route) =>
-          page.includes(route)
-        ),
+      filter: (page) => !['/terminal', '/expo', '/404'].some((route) => page.includes(route)),
       serialize(item) {
         const path = new URL(item.url).pathname.replace(/\.html$/, '').replace(/\/$/, '');
         const lastmod = lastmodDates[path];
@@ -62,10 +72,9 @@ export default defineConfig({
     shikiConfig: {
       theme: 'css-variables',
     },
-    // Astro 7 defaults to the Sätteri processor; the blog's custom remark/rehype
-    // plugins need the unified() pipeline from @astrojs/markdown-remark.
+    // Astro 7 defaults to the Sätteri processor; the blog's custom rehype
+    // plugin needs the unified() pipeline from @astrojs/markdown-remark.
     processor: unified({
-      remarkPlugins: [remarkCaptureCodeLang],
       rehypePlugins: [rehypeBlogTransform],
     }),
   },

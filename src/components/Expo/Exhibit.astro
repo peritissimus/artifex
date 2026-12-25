@@ -137,6 +137,24 @@ const tickers = ['NIB', 'INK', 'RULE'];
   }
 
   {
+    id === 'cord' && (
+      <>
+        <p class="ex-label">USB tethering demo</p>
+        <div class="cord-route" aria-hidden="true">
+          Android <span /> Mac
+        </div>
+        <label>
+          <input type="checkbox" /> Connect the USB cable
+        </label>
+        <p class="ex-foot" aria-live="polite">
+          <span class="cord-off">Wi-Fi is off. The Mac is offline.</span>
+          <span class="cord-on">The Mac is using the phone’s mobile data over USB.</span>
+        </p>
+      </>
+    )
+  }
+
+  {
     id === 'stone' && (
       <>
         <div class="ex-stone-bar">

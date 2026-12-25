@@ -97,11 +97,6 @@
   }
 }
 
-.contact-topic-email {
-  display: inline-flex;
-  align-items: center;
-  min-height: 2.75rem;
-}
 .contact-project-button {
   display: inline-flex;
   align-items: center;
@@ -148,33 +143,5 @@
   .contact-project-note {
     margin: 0.75rem 0 0;
     font-size: 0.85rem;
-  }
-}
-
-.contact-related {
-  border-top: 1px solid var(--border);
-  margin-top: 3rem;
-  padding-top: 1.75rem;
-  h2 {
-    font-family: var(--serif);
-    font-size: 1.75rem;
-    font-weight: 400;
-    text-wrap: balance;
-  }
-  p {
-    margin: 0.75rem 0;
-    color: var(--muted);
-    text-wrap: pretty;
-  }
-  ul {
-    list-style: none;
-  }
-  a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 2.75rem;
-    text-decoration: underline;
-    text-decoration-color: var(--border);
-    text-underline-offset: 4px;
   }
 }

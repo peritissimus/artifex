@@ -40,7 +40,6 @@ const isDev = import.meta.env.DEV;
 
 <script>
   import { AgentScene, DEFAULT_PARAMS, type AgentParams } from './scene';
-  import './tweaks/panel.scss';
   import { LAYERS } from './tweaks/sections';
 
   const PARAM_VERSION = 10;
@@ -52,13 +51,14 @@ const isDev = import.meta.env.DEV;
     const input = document.getElementById('agent-terminal-input') as HTMLInputElement | null;
     if (!page || !canvas || !input) return;
 
-    // Restore params from localStorage
-    const saved = readSaved();
+    const saved = import.meta.env.DEV ? readSaved() : null;
     const startParams: Partial<AgentParams> = saved ?? {};
 
     const scene = new AgentScene(canvas, page, startParams, input);
 
-    // Tweak panel only exists in dev — bail out of panel wiring otherwise.
+    // The controls and their stylesheet only exist on the development server.
+    if (!import.meta.env.DEV) return;
+    void import('./tweaks/panel.scss');
     const panel = document.getElementById('ctrl');
     const body = document.getElementById('ctrl-body');
     const toggle = document.getElementById('ctrl-toggle');
@@ -227,8 +227,7 @@ const isDev = import.meta.env.DEV;
   }
 
   function readSaved():
-    | (Partial<AgentParams> & { _collapsed?: boolean; _version?: number })
-    | null {
+    (Partial<AgentParams> & { _collapsed?: boolean; _version?: number }) | null {
     try {
       const s = localStorage.getItem(STORAGE_KEY);
       if (!s) return null;

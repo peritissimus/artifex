@@ -29,6 +29,13 @@
   // same string cannot report into this project.
   const { hostname } = location;
   if (hostname === 'peritissimus.com' || hostname.endsWith('.peritissimus.com')) {
+    const started = Date.now();
+    // Let the first frame paint before requesting the SDK. A hidden tab
+    // might never get an animation frame, so don't wait for one there.
+    if (document.visibilityState === 'visible') {
+      await new Promise<void>((resolve) => requestAnimationFrame(() => setTimeout(resolve, 0)));
+    }
+
     import('posthog-js').then(({ default: posthog }) => {
       posthog.init('phc_fXfkZKTYSViD11arOq26zRF4Mipj57iKq1igBAw7E3h', {
         api_host: 'https://us.i.posthog.com',
@@ -153,7 +160,6 @@
       // With session replay deliberately off, these two carry the diagnostic
       // load: they say how far someone got and how long they stayed.
 
-      const started = Date.now();
       let deepestQuartile = 0;
 
       const recordDepth = () => {

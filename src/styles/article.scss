@@ -1,0 +1,340 @@
+// Long-form pages: blog posts, work details and consulting.
+@use './helpers' as *;
+
+// Consulting links at the foot of posts and work pages.
+.contact-related {
+  border-top: 1px solid var(--border);
+  margin-top: 3rem;
+  padding-top: 1.75rem;
+  h2 {
+    font-family: var(--serif);
+    font-size: 1.75rem;
+    font-weight: 400;
+    text-wrap: balance;
+  }
+  p {
+    margin: 0.75rem 0;
+    color: var(--muted);
+    text-wrap: pretty;
+  }
+  ul {
+    list-style: none;
+  }
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    text-decoration: underline;
+    text-decoration-color: var(--border);
+    text-underline-offset: 4px;
+  }
+}
+
+.post-back,
+.work-back {
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.5rem;
+    color: var(--muted);
+    transition: color 0.15s var(--ease);
+
+    &:hover {
+      color: var(--fg);
+    }
+  }
+}
+
+.blog-post .post-header {
+  margin-bottom: 2rem;
+
+  .post-title {
+    margin-bottom: 0;
+  }
+}
+
+.post-title {
+  @extend %serif-display;
+  font-size: clamp(2.25rem, 5.5vw, 3.25rem);
+  margin-bottom: 1.5rem;
+  text-wrap: balance;
+}
+
+.detail-meta {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.8125rem;
+  line-height: 1.7;
+
+  dl {
+    display: grid;
+    gap: 0.5rem;
+  }
+
+  dl > div {
+    display: grid;
+    grid-template-columns: 6rem minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  dt {
+    color: var(--faint);
+  }
+
+  dd {
+    color: var(--muted);
+    text-wrap: pretty;
+    overflow-wrap: anywhere;
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-color: var(--border);
+    text-underline-offset: 3px;
+
+    &:hover {
+      text-decoration-color: currentColor;
+    }
+  }
+}
+
+// Rendered markdown
+.post-content {
+  font-family: var(--prose);
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--muted);
+
+  h2,
+  h3,
+  h4 {
+    font-family: var(--sans);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.25;
+    color: var(--fg);
+    margin: 2.5rem 0 1rem;
+    text-wrap: balance;
+  }
+
+  h2 {
+    font-size: 1.125rem;
+  }
+  h3 {
+    font-size: 1rem;
+  }
+  h4 {
+    font-size: 0.9375rem;
+  }
+
+  p {
+    margin-bottom: 1.4rem;
+    text-wrap: pretty;
+  }
+
+  &:not(nav) li {
+    text-wrap: balance;
+  }
+
+  a {
+    color: var(--prose-link);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: var(--border);
+    transition: text-decoration-color 0.15s var(--ease);
+
+    &:hover {
+      text-decoration-color: var(--fg);
+    }
+  }
+
+  strong {
+    color: var(--fg);
+    font-weight: 600;
+  }
+
+  ul,
+  ol {
+    margin: 0 0 1.4rem 1.25rem;
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+  }
+
+  blockquote {
+    border-left: 2px solid var(--border);
+    padding-left: 1.25rem;
+    margin: 1.75rem 0;
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  code {
+    font-family: var(--mono);
+    font-size: 0.9em;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 0.1em 0.35em;
+  }
+
+  pre {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1.25rem;
+    overflow-x: auto;
+    margin: 1.75rem 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+
+    code {
+      background: none;
+      border: 0;
+      padding: 0;
+    }
+  }
+
+  .code-block {
+    --astro-code-foreground: #d7d7d4;
+    --astro-code-background: transparent;
+    --astro-code-token-constant: #c4c6c3;
+    --astro-code-token-string: #b7bbb7;
+    --astro-code-token-comment: #747976;
+    --astro-code-token-keyword: #ececea;
+    --astro-code-token-parameter: #d0d1ce;
+    --astro-code-token-function: #dcddd9;
+    --astro-code-token-string-expression: #b7bbb7;
+    --astro-code-token-punctuation: #9fa39f;
+    --astro-code-token-link: #c4c6c3;
+
+    margin: 1.75rem 0 2rem;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #181919;
+    box-shadow:
+      0 0 0 1px rgba(255, 255, 255, 0.08),
+      0 1px 2px rgba(0, 0, 0, 0.18),
+      0 8px 24px rgba(0, 0, 0, 0.12);
+
+    .code-header {
+      display: flex;
+      min-height: 2.5rem;
+      align-items: center;
+      padding: 0 1.25rem;
+      background: rgba(0, 0, 0, 0.12);
+      box-shadow: inset 0 -1px rgba(255, 255, 255, 0.07);
+    }
+
+    .code-lang {
+      color: rgba(255, 255, 255, 0.46);
+      font-family: var(--mono);
+      font-size: 0.6875rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    pre {
+      margin: 0;
+      border: 0;
+      border-radius: 0;
+      background: transparent !important;
+      padding: 1.25rem;
+      font-size: clamp(0.78rem, 2vw, 0.875rem);
+      line-height: 1.65;
+      tab-size: 2;
+    }
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid var(--hair);
+    margin: 1.75rem 0;
+  }
+
+  hr {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 2.5rem 0;
+  }
+
+  // Markdown tables: a ruled, editorial table that scrolls sideways on
+  // phones instead of forcing the page wider.
+  table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 1.75rem 0;
+    border-collapse: collapse;
+    font-family: var(--sans);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  thead th {
+    @extend %kicker;
+    text-align: left;
+    color: var(--fg);
+    padding: 0 1rem 0.6rem 0;
+    border-bottom: 1px solid var(--fg);
+    white-space: nowrap;
+  }
+
+  tbody td {
+    padding: 0.65rem 1rem 0.65rem 0;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    min-width: 9rem;
+  }
+
+  tbody td:first-child {
+    color: var(--fg);
+    font-weight: 600;
+  }
+
+  th:last-child,
+  td:last-child {
+    padding-right: 0;
+  }
+}
+
+// In the wide reading column most paragraphs fit in two to four lines.
+// Keep longer mobile paragraphs on pretty to avoid isolated final words.
+@media (min-width: 48rem) {
+  .post-content p,
+  .post-header .lede {
+    text-wrap: balance;
+  }
+}
+
+nav.post-content {
+  font-family: var(--sans);
+  line-height: 1.75;
+}
+
+.post-footer-nav {
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.nav-link {
+  font-size: 0.9rem;
+  color: var(--muted);
+  transition: color 0.15s var(--ease);
+
+  &:hover {
+    color: var(--fg);
+  }
+}

@@ -1,0 +1,93 @@
+// Contact page: services, project form and contact channels.
+@use './helpers' as *;
+@use './contact-projects';
+
+// Availability sits above the contact channels and needs to read as a distinct
+// statement, not another paragraph of the lede — hence the rule and the inset.
+.contact-availability {
+  padding-left: 1rem;
+  border-left: 2px solid var(--border);
+  color: var(--muted);
+  margin-bottom: 2rem !important;
+  text-wrap: pretty;
+}
+
+// In the wide reading column most paragraphs fit in two to four lines.
+@media (min-width: 48rem) {
+  .page-contact .section-content p {
+    text-wrap: balance;
+  }
+}
+
+.contact-links {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.35rem 0;
+  border-top: 1px solid var(--border);
+  transition: opacity 0.15s var(--ease);
+
+  &:last-child {
+    border-bottom: 1px solid var(--border);
+  }
+
+  &:hover {
+    .link-arrow {
+      transform: translateX(4px);
+      color: var(--fg);
+    }
+    .link-value {
+      color: var(--fg);
+    }
+  }
+}
+
+.link-icon {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  color: var(--faint);
+  width: 2rem;
+  flex-shrink: 0;
+}
+
+.link-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 23rem) {
+  .contact-link {
+    gap: 0.6rem;
+  }
+  .link-icon {
+    width: 1.5rem;
+  }
+}
+
+.link-label {
+  @extend %kicker;
+}
+
+.link-value {
+  color: var(--muted);
+  transition: color 0.15s var(--ease);
+}
+
+.link-arrow {
+  margin-left: auto;
+  font-family: var(--mono);
+  color: var(--faint);
+  transition:
+    transform 0.15s var(--ease),
+    color 0.15s var(--ease);
+}

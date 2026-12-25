@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import ProjectArtwork from '../components/ProjectArtwork.astro';
 import { personSchema, websiteSchema } from '../lib/schema';
 import { featuredProjects as projects } from '../lib/projects';
+import '../styles/home.scss';
 
 const latestPosts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
@@ -97,6 +98,7 @@ const formatDate = (date: Date) => date.toISOString().slice(0, 10);
 
 <script>
   import { animate, spring as animeSpring, utils } from 'animejs';
+  import '../lib/project-card-motion';
 
   // The project deck is spring-driven in both modes.
   // Desktop: hover grows the card with a spring, a gentle cursor-following

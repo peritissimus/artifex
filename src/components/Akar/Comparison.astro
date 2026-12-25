@@ -1,0 +1,90 @@
+---
+import { comparison, ink } from '../../lib/akar-outputs.js';
+
+const { name } = Astro.props;
+const { shape, photos } = comparison(name);
+// Size each column to the original aspect ratio so the two details line up without a crop.
+const columns = [...photos.map(({ width, height }) => width / height), 1]
+  .map((ratio) => ratio + 'fr')
+  .join(' ');
+const loading = name === 'quilt-star' ? 'eager' : 'lazy';
+---
+
+<figure aria-label={shape.tradition} style={{ gridTemplateColumns: columns }}>
+  {
+    photos.map(({ src, label, alt, source, width, height }) => (
+      <a href={source.record || source.url}>
+        <img src={src} alt={alt} width={width} height={height} loading={loading} />
+        {label}
+      </a>
+    ))
+  }
+  <a href={'#' + shape.key}>
+    <img
+      class="ink"
+      src={ink(shape.key)}
+      alt={shape.description}
+      width="300"
+      height="300"
+      loading={loading}
+    />
+    {shape.name}
+  </a>
+  <figcaption>
+    {
+      name === 'quilt-star'
+        ? 'Details from the Minneapolis Institute of Art (public domain) and the Honolulu Museum of Art (photograph by Hiart, CC0).'
+        : 'Details from two nineteenth-century head shawls in the Cleveland Museum of Art (CC0).'
+    }
+  </figcaption>
+</figure>
+
+<style>
+  figure {
+    display: grid;
+    gap: 0.875rem clamp(0.5rem, 2vw, 1.25rem);
+    margin: 1.75rem 0;
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+
+  figure a {
+    min-width: 0;
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 0 0.75rem;
+    border: none;
+    border-radius: 0.2rem;
+    object-fit: contain;
+  }
+
+  .ink {
+    padding: 8%;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    .ink {
+      filter: invert(1);
+    }
+  }
+
+  figcaption {
+    grid-column: 1 / -1;
+    color: var(--muted);
+    font-size: 0.8125rem;
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  @media (max-width: 30rem) {
+    figure {
+      font-size: 0.8125rem;
+    }
+  }
+</style>

@@ -58,7 +58,6 @@ function normalizeCanonicalUrl(url: string): string {
 const fullCanonicalUrl = normalizeCanonicalUrl(canonicalUrl || Astro.url.href);
 ---
 
-<!-- SEO Meta Tags -->
 <title>{title}</title>
 <meta name="description" content={description} />
 <meta name="author" content={author} />
@@ -69,7 +68,6 @@ const fullCanonicalUrl = normalizeCanonicalUrl(canonicalUrl || Astro.url.href);
 <link rel="canonical" href={fullCanonicalUrl} />
 {markdownPath && <link rel="alternate" type="text/markdown" href={`${siteUrl}${markdownPath}`} />}
 
-<!-- Open Graph / Facebook -->
 <meta property="og:type" content={type} />
 <meta property="og:url" content={fullCanonicalUrl} />
 <meta property="og:title" content={socialTitle} />
@@ -78,7 +76,6 @@ const fullCanonicalUrl = normalizeCanonicalUrl(canonicalUrl || Astro.url.href);
 <meta property="og:image:alt" content={imageAlt} />
 <meta property="og:site_name" content="peritissimus" />
 
-<!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:site" content="@peritissimus_" />
 <meta name="twitter:creator" content="@peritissimus_" />
@@ -98,7 +95,6 @@ const fullCanonicalUrl = normalizeCanonicalUrl(canonicalUrl || Astro.url.href);
   )
 }
 
-<!-- Structured Data (JSON-LD) -->
 {
   jsonLdBlocks.map((block) => (
     <script type="application/ld+json" set:html={JSON.stringify(block)} />

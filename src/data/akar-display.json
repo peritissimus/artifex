@@ -1,0 +1,3553 @@
+{
+  "version": 2,
+  "families": {
+    "plants": "Plants",
+    "pattern": "Geometry",
+    "bands": "Borders",
+    "dress": "Adornment",
+    "built": "Architecture",
+    "figures": "Animals and objects"
+  },
+  "works": {
+    "wm-aa1d88d5": {
+      "title": "Ajrakh print 7",
+      "museum": "Wikimedia Commons",
+      "number": "",
+      "date": "not dated",
+      "author": "SMarndi",
+      "url": "https://commons.wikimedia.org/wiki/File:Ajrak_Print_7.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "wm-bc23a358": {
+      "title": "Ajrakh print 2",
+      "museum": "Wikimedia Commons",
+      "number": "",
+      "date": "not dated",
+      "author": "SMarndi",
+      "url": "https://commons.wikimedia.org/wiki/File:Ajrak_Print_2.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "1925.475": {
+      "title": "Head Shawl (Phulkari)",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1925.475",
+      "date": "1800s",
+      "url": "https://clevelandart.org/art/1925.475",
+      "licence": "CC0"
+    },
+    "1940.595": {
+      "title": "Head Shawl (\"Phulkari\")",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1940.595",
+      "date": "1800s",
+      "url": "https://clevelandart.org/art/1940.595",
+      "licence": "CC0"
+    },
+    "wm-44dadaa9": {
+      "title": "A floral line (kolam)",
+      "museum": "Wikimedia Commons",
+      "number": "",
+      "date": "photographed 2013",
+      "author": "Thamizhpparithi Maari",
+      "url": "https://commons.wikimedia.org/wiki/File:A_floral_line(Kolam).jpg",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "wm-39e20d50": {
+      "title": "Kambi kolam (looped line kolam)",
+      "museum": "Wikimedia Commons",
+      "number": "",
+      "date": "photographed 2011",
+      "author": "Tamizhmuhil",
+      "url": "https://commons.wikimedia.org/wiki/File:%E0%AE%95%E0%AE%AE%E0%AF%8D%E0%AE%AA%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%B2%E0%AE%AE%E0%AF%8D_-_%E0%AE%A8%E0%AF%86%E0%AE%B3%E0%AE%BF%E0%AE%B5%E0%AF%81%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AF%8B%E0%AE%B2%E0%AE%AE%E0%AF%8D.jpg",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "met447089": {
+      "title": "Basin",
+      "museum": "The Metropolitan Museum of Art",
+      "number": "19.135.13",
+      "date": "19th century",
+      "url": "https://www.metmuseum.org/art/collection/search/447089",
+      "licence": "CC0"
+    },
+    "met447102": {
+      "title": "Bowl",
+      "museum": "The Metropolitan Museum of Art",
+      "number": "19.176.4a, b",
+      "date": "19th century",
+      "url": "https://www.metmuseum.org/art/collection/search/447102",
+      "licence": "CC0"
+    },
+    "2018.162": {
+      "title": "A page from a Punishment series: Punishment for murder",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2018.162",
+      "date": "c. 1740",
+      "url": "https://clevelandart.org/art/2018.162",
+      "licence": "CC0"
+    },
+    "2012.297": {
+      "title": "Todi Ragini, from a Ragamala Series",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2012.297",
+      "date": "c. 1750–75",
+      "url": "https://clevelandart.org/art/2012.297",
+      "licence": "CC0"
+    },
+    "2018.82": {
+      "title": "Sanehi Ragini, from the “Second Basohli\" Ragamala",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2018.82",
+      "date": "c. 1690–95",
+      "url": "https://clevelandart.org/art/2018.82",
+      "licence": "CC0"
+    },
+    "1990.13": {
+      "title": "Dipak Raga, One of the Thirty-Six Melodies (Ragamala): Personifying Love",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1990.13",
+      "date": "c. 1690",
+      "url": "https://clevelandart.org/art/1990.13",
+      "licence": "CC0"
+    },
+    "wm-3c1f9027": {
+      "title": "Patola (ritual heirloom cloth)",
+      "museum": "Honolulu Museum of Art",
+      "number": "",
+      "date": "late 18th or early 19th century",
+      "url": "https://commons.wikimedia.org/wiki/File:%27Patola%27_(ritual_heirloom_cloth)_from_Gujarat,_India,_late_18th_or_early_19th_century.jpg",
+      "licence": "Public domain"
+    },
+    "wm-b8673f51": {
+      "title": "Patan patola made for the Indonesian market, Wovensouls Collection, Singapore",
+      "museum": "Wikimedia Commons",
+      "number": "",
+      "date": "19th century or earlier, estimated by the collection",
+      "author": "Jainamishra",
+      "url": "https://commons.wikimedia.org/wiki/File:Antique_Patan_Patola_Double_Ikat_Trade_Textile_courtesy_Wovensouls_Collection,_Singapore.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "1982.65": {
+      "title": "Krishna Receives a Flower Garland",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1982.65",
+      "date": "c. 1750–60",
+      "url": "https://clevelandart.org/art/1982.65",
+      "licence": "CC0"
+    },
+    "1985.187": {
+      "title": "Lady and Her Confidante",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1985.187",
+      "date": "c. 1800",
+      "url": "https://clevelandart.org/art/1985.187",
+      "licence": "CC0"
+    },
+    "wm-96e44685": {
+      "title": "Rumal with Krishna and Radha",
+      "museum": "Los Angeles County Museum of Art",
+      "number": "AC1998.111.1",
+      "date": "19th century",
+      "record": "https://collections.lacma.org/object/83594",
+      "url": "https://commons.wikimedia.org/wiki/File:Rumal_with_Krishna_and_Radha_LACMA_AC1998.111.1.jpg",
+      "licence": "Public domain"
+    },
+    "met72821-86": {
+      "title": "Rumal with Scenes from the Ramayana, lower right",
+      "museum": "The Metropolitan Museum of Art",
+      "number": "31.82.4",
+      "date": "18th century",
+      "record": "https://www.metmuseum.org/art/collection/search/72821",
+      "url": "https://commons.wikimedia.org/wiki/File:MET_DP227586.jpg",
+      "licence": "CC0"
+    },
+    "1917.1000": {
+      "title": "Sari",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1917.1000",
+      "date": "1800s",
+      "url": "https://clevelandart.org/art/1917.1000",
+      "licence": "CC0"
+    },
+    "1925.513": {
+      "title": "Odhani or Bandhani (Veil worn over Head)",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1925.513",
+      "date": "early 1900s",
+      "url": "https://clevelandart.org/art/1925.513",
+      "licence": "CC0"
+    },
+    "2018.144": {
+      "title": "Maharana Sangram Singh II (r. 1710–34) Worshipping a Linga Under a Banyan Tree",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2018.144",
+      "date": "c. 1712–15",
+      "url": "https://clevelandart.org/art/2018.144",
+      "licence": "CC0"
+    },
+    "2011.141": {
+      "title": "Maharana Jagat Singh Attending the Raslila",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2011.141",
+      "date": "1736",
+      "url": "https://clevelandart.org/art/2011.141",
+      "licence": "CC0"
+    },
+    "2018.175.a": {
+      "title": "A Prince Performs Austerities (recto), from a Romance of Chandrabhanu and Lavanyavati of Upendra Bhanja (1670–1740)",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2018.175.a",
+      "date": "1700s",
+      "url": "https://clevelandart.org/art/2018.175.a",
+      "licence": "CC0"
+    },
+    "met37995": {
+      "title": "Page from a Dispersed Romance of Chandrabhanu and Lavanyavati",
+      "museum": "The Metropolitan Museum of Art",
+      "number": "1974.220",
+      "date": "16th–17th century",
+      "url": "https://www.metmuseum.org/art/collection/search/37995",
+      "licence": "CC0"
+    },
+    "1979.21": {
+      "title": "Leaf from a Romance of Chandrabhanu and Lavanyavati of Upendra Bhanja (Indian, died 1740)",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1979.21",
+      "date": "late 1700s",
+      "url": "https://clevelandart.org/art/1979.21",
+      "licence": "CC0"
+    },
+    "2008.216": {
+      "title": "Long Shawl",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2008.216",
+      "date": "c. 1812",
+      "url": "https://clevelandart.org/art/2008.216",
+      "licence": "CC0"
+    },
+    "2008.219": {
+      "title": "Long Shawl",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2008.219",
+      "date": "c. 1815",
+      "url": "https://clevelandart.org/art/2008.219",
+      "licence": "CC0"
+    },
+    "1917.1071": {
+      "title": "Woman's Dress",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1917.1071",
+      "date": "1800s",
+      "url": "https://clevelandart.org/art/1917.1071",
+      "licence": "CC0"
+    },
+    "1916.1467": {
+      "title": "Jat Woman's Dress",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1916.1467",
+      "date": "1800s",
+      "url": "https://clevelandart.org/art/1916.1467",
+      "licence": "CC0"
+    },
+    "1917.1068": {
+      "title": "“Aba”: Woman's Dress",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1917.1068",
+      "date": "late 1800s",
+      "url": "https://clevelandart.org/art/1917.1068",
+      "licence": "CC0"
+    },
+    "1996.349": {
+      "title": "Rumal with Rama and Krishna scenes",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1996.349",
+      "date": "1700s",
+      "url": "https://clevelandart.org/art/1996.349",
+      "licence": "CC0"
+    },
+    "wm-ab192704": {
+      "title": "Chamba Rumal with Scenes of Gopis Adoring Krishna",
+      "museum": "Los Angeles County Museum of Art",
+      "number": "M.71.1.40",
+      "date": "late 18th to early 19th century",
+      "record": "https://collections.lacma.org/object/28765",
+      "url": "https://commons.wikimedia.org/wiki/File:Chamba_Rumal_with_Scenes_of_Gopis_Adoring_Krishna_LACMA_M.71.1.40.jpg",
+      "licence": "Public domain"
+    },
+    "wm-e5bd7914": {
+      "title": "Ceremonial Cover (Chamba Rumal)",
+      "museum": "Philadelphia Museum of Art",
+      "number": "1969-231-1",
+      "date": "c. 1820",
+      "record": "https://www.philamuseum.org/objects/65310",
+      "url": "https://commons.wikimedia.org/wiki/File:Artist,_maker_unknown,_India_-_Ceremonial_Cover_(Chamba_Rumal)_-_Google_Art_Project.jpg",
+      "licence": "Public domain"
+    },
+    "met65576": {
+      "title": "Pichhwai for the Festival of Cows",
+      "museum": "The Metropolitan Museum of Art",
+      "number": "2003.177",
+      "date": "late 18th century",
+      "url": "https://www.metmuseum.org/art/collection/search/65576",
+      "licence": "CC0"
+    },
+    "wm-1e3bac39": {
+      "title": "Temple hanging (pechhavai)",
+      "museum": "Museum of Fine Arts, Boston",
+      "number": "67.837",
+      "date": "late 18th century",
+      "url": "https://commons.wikimedia.org/wiki/File:Temple_hanging_(pechhavai)_-_Google_Art_Project.jpg",
+      "licence": "Public domain"
+    },
+    "1925.500": {
+      "title": "Border of a Shawl",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1925.500",
+      "date": "c. 1825–30",
+      "url": "https://clevelandart.org/art/1925.500",
+      "licence": "CC0"
+    },
+    "1961.452": {
+      "title": "Yellow Long Shawl",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1961.452",
+      "date": "before 1815",
+      "url": "https://clevelandart.org/art/1961.452",
+      "licence": "CC0"
+    },
+    "2003.104": {
+      "title": "Mahant of Tarakeshwar Rides on an Elephant",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2003.104",
+      "date": "c. 1890",
+      "url": "https://clevelandart.org/art/2003.104",
+      "licence": "CC0"
+    },
+    "2003.109.a": {
+      "title": "Jatayu hinders Ravana’s chariot, trying to prevent the abduction of Sita (recto), from a Kalighat album",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2003.109.a",
+      "date": "c. 1890",
+      "url": "https://clevelandart.org/art/2003.109.a",
+      "licence": "CC0"
+    },
+    "2012.300": {
+      "title": "Sultan and Musicians",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2012.300",
+      "date": "c. 1650",
+      "url": "https://clevelandart.org/art/2012.300",
+      "licence": "CC0"
+    },
+    "1996.296": {
+      "title": "A Ruler Presents a Document to Visiting Nobles",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1996.296",
+      "date": "c. 1700–1720",
+      "url": "https://clevelandart.org/art/1996.296",
+      "licence": "CC0"
+    },
+    "1998.102": {
+      "title": "Maharana Jagat Singh II Hunting",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1998.102",
+      "date": "1747",
+      "url": "https://clevelandart.org/art/1998.102",
+      "licence": "CC0"
+    },
+    "2018.109": {
+      "title": "Posthumous portrait of Raja Chhatar Singh of Chamba smoking a hookah",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2018.109",
+      "date": "c. 1700",
+      "url": "https://clevelandart.org/art/2018.109",
+      "licence": "CC0"
+    },
+    "1960.47": {
+      "title": "Posthumous portrait of Raja Chhatar Singh of Chamba smoking a hookah with his brother and son",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1960.47",
+      "date": "c. 1700",
+      "url": "https://clevelandart.org/art/1960.47",
+      "licence": "CC0"
+    },
+    "1942.367": {
+      "title": "Hanging (Phulkari work)",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1942.367",
+      "date": "c. 1875–1900",
+      "url": "https://clevelandart.org/art/1942.367",
+      "licence": "CC0"
+    },
+    "1956.594": {
+      "title": "Shawl",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1956.594",
+      "date": "1800s",
+      "url": "https://clevelandart.org/art/1956.594",
+      "licence": "CC0"
+    },
+    "1954.261": {
+      "title": "Gunakali Ragini",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1954.261",
+      "date": "c. 1750",
+      "url": "https://clevelandart.org/art/1954.261",
+      "licence": "CC0"
+    },
+    "1968.109": {
+      "title": "Gaudi Ragini",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1968.109",
+      "date": "c. 1700–1725",
+      "url": "https://clevelandart.org/art/1968.109",
+      "licence": "CC0"
+    },
+    "wm-3d0086e2": {
+      "title": "Raja Medini Pal of Basohli smoking a hookah, with two attendants",
+      "museum": "Dogra Art Gallery, Jammu",
+      "number": "",
+      "date": "c. 1725–36",
+      "url": "https://commons.wikimedia.org/wiki/File:Raja_Medini_Pal_of_Basohli_State_seated_smoking_hookah,_ca.1725–36.jpg",
+      "licence": "Public domain"
+    },
+    "wm-3cf5a7ea": {
+      "title": "Raja Medini Pal of Basohli smoking a hookah",
+      "museum": "National Museum, New Delhi",
+      "number": "",
+      "date": "1730–35",
+      "author": "Aadrit28",
+      "url": "https://commons.wikimedia.org/wiki/File:Raja_Mednipal_of_Basohli_smoking_huqqa.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "wm-8c765c8e": {
+      "title": "A raja holding a flower, probably Raja Hari Dev of Jammu",
+      "museum": "Not stated by the source",
+      "number": "",
+      "date": "c. 1700",
+      "url": "https://commons.wikimedia.org/wiki/File:Painting_of_a_Pahari_raja_holding_a_flower,_likely_Raja_Hari_Dev_of_Jammu_State,_Basohli,_ca.1700.jpg",
+      "licence": "Public domain"
+    },
+    "wm-ac7ad34b": {
+      "title": "Raja Kirpal Pal of Basohli leaning on a bolster and smoking a hookah",
+      "museum": "Not stated by the source",
+      "number": "",
+      "date": "c. 1690–1700",
+      "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Raja_Kirpal_Pal_of_Basohli_State_seated_leaning_against_a_bolster_smoking_hookah,_ca.1690–1700.jpg",
+      "licence": "Public domain"
+    },
+    "1989.335": {
+      "title": "Virahini Nayika, Love-Torn Heroine",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1989.335",
+      "date": "c. 1800",
+      "url": "https://clevelandart.org/art/1989.335",
+      "licence": "CC0"
+    },
+    "1989.334": {
+      "title": "Sakhi persuades Radha to meet Krishna, from a Gita Govinda (Song of the Cowherd) of Jayadeva",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1989.334",
+      "date": "c. 1820–25",
+      "url": "https://clevelandart.org/art/1989.334",
+      "licence": "CC0"
+    },
+    "1971.80": {
+      "title": "Krishna reaching for the moon",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1971.80",
+      "date": "c. 1820",
+      "url": "https://clevelandart.org/art/1971.80",
+      "licence": "CC0"
+    },
+    "1986.62": {
+      "title": "King Bana in his court, from an Usha-Aniruddha",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1986.62",
+      "date": "c. 1760–70",
+      "url": "https://clevelandart.org/art/1986.62",
+      "licence": "CC0"
+    },
+    "1936.683": {
+      "title": "Couple Playing Chaupar on a Terrace",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1936.683",
+      "date": "c. 1790–1800",
+      "url": "https://clevelandart.org/art/1936.683",
+      "licence": "CC0"
+    },
+    "1969.35": {
+      "title": "Radha's hair being dressed",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1969.35",
+      "date": "c. 1790–1800",
+      "url": "https://clevelandart.org/art/1969.35",
+      "licence": "CC0"
+    },
+    "1936.684": {
+      "title": "Bhima’s consultation with the astrologer, from a Nala-Damayanti",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1936.684",
+      "date": "c. 1790–1800",
+      "url": "https://clevelandart.org/art/1936.684",
+      "licence": "CC0"
+    },
+    "1953.245": {
+      "title": "Toilette of Radha",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1953.245",
+      "date": "c. 1810–20",
+      "url": "https://clevelandart.org/art/1953.245",
+      "licence": "CC0"
+    },
+    "1991.168": {
+      "title": "Tiger Hunt of Ram Singh II",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1991.168",
+      "date": "c. 1830–40",
+      "url": "https://clevelandart.org/art/1991.168",
+      "licence": "CC0"
+    },
+    "2011.139": {
+      "title": "Tiger Hunt of Raja Ram Singh II",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2011.139",
+      "date": "c. 1830–40",
+      "url": "https://clevelandart.org/art/2011.139",
+      "licence": "CC0"
+    },
+    "1917.1073": {
+      "title": "Skirt (?)",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1917.1073",
+      "date": "1800",
+      "url": "https://clevelandart.org/art/1917.1073",
+      "licence": "CC0"
+    },
+    "1917.999": {
+      "title": "Fragment",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1917.999",
+      "date": "1800s",
+      "url": "https://clevelandart.org/art/1917.999",
+      "licence": "CC0"
+    },
+    "2003.121": {
+      "title": "Lakshmi and Sarasvati",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2003.121",
+      "date": "c. 1890",
+      "url": "https://clevelandart.org/art/2003.121",
+      "licence": "CC0"
+    },
+    "mia18788": {
+      "title": "Sarasvati",
+      "museum": "Minneapolis Institute of Art",
+      "number": "64.65.16",
+      "date": "19th century",
+      "url": "https://collections.artsmia.org/art/18788",
+      "licence": "Public domain"
+    },
+    "2003.156.b": {
+      "title": "Radha and Krishna (verso), from a Kalighat album",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2003.156.b",
+      "date": "c. 1890",
+      "url": "https://clevelandart.org/art/2003.156.b",
+      "licence": "CC0"
+    },
+    "2003.167": {
+      "title": "Radha and Krishna",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2003.167",
+      "date": "c. 1890",
+      "url": "https://clevelandart.org/art/2003.167",
+      "licence": "CC0"
+    },
+    "2003.145": {
+      "title": "English Babu (Native Indian Clerk) Holding a Hookah",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2003.145",
+      "date": "c. 1890",
+      "url": "https://clevelandart.org/art/2003.145",
+      "licence": "CC0"
+    },
+    "1984.221": {
+      "title": "Man Seated in a European Chair Smoking a Margila Pipe, from a Kalighat album",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1984.221",
+      "date": "c. 1880",
+      "url": "https://clevelandart.org/art/1984.221",
+      "licence": "CC0"
+    },
+    "2003.138": {
+      "title": "Krishna Stroking Radha's Feet",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2003.138",
+      "date": "c. 1890",
+      "url": "https://clevelandart.org/art/2003.138",
+      "licence": "CC0"
+    },
+    "1925.525": {
+      "title": "Brocade",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1925.525",
+      "date": "1700s - 1800s",
+      "url": "https://clevelandart.org/art/1925.525",
+      "licence": "CC0"
+    },
+    "1925.528": {
+      "title": "Brocade",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1925.528",
+      "date": "1800s",
+      "url": "https://clevelandart.org/art/1925.528",
+      "licence": "CC0"
+    },
+    "met65002": {
+      "title": "Jhujhar Singh on Horseback",
+      "museum": "The Metropolitan Museum of Art",
+      "number": "2002.349",
+      "date": "c. 1720–30",
+      "url": "https://www.metmuseum.org/art/collection/search/65002",
+      "licence": "CC0"
+    },
+    "met65003": {
+      "title": "Equestrian Portrait of a Nobleman",
+      "museum": "The Metropolitan Museum of Art",
+      "number": "2002.411",
+      "date": "c. 1710–20",
+      "url": "https://www.metmuseum.org/art/collection/search/65003",
+      "licence": "CC0"
+    },
+    "1971.82": {
+      "title": "Royal Women Celebrating Diwali",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1971.82",
+      "date": "c. 1760",
+      "url": "https://clevelandart.org/art/1971.82",
+      "licence": "CC0"
+    },
+    "1939.164": {
+      "title": "Yusuf and Zulaykha meeting",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1939.164",
+      "date": "c. 1764",
+      "url": "https://clevelandart.org/art/1939.164",
+      "licence": "CC0"
+    },
+    "2018.193": {
+      "title": "Shri Raga, from a Ragamala (Garland of Melodies)",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2018.193",
+      "date": "1695",
+      "url": "https://clevelandart.org/art/2018.193",
+      "licence": "CC0"
+    },
+    "met55248": {
+      "title": "Khambhavati Ragini: Folio from a ragamala series (Garland of Musical Modes)",
+      "museum": "The Metropolitan Museum of Art",
+      "number": "2000.321",
+      "date": "c. 1675",
+      "url": "https://www.metmuseum.org/art/collection/search/55248",
+      "licence": "CC0"
+    },
+    "wm-8fb201e6": {
+      "title": "Gormalar Ragini, attributed to Nur Muhammad, from a Ragamala (Garland of Melodies)",
+      "museum": "Los Angeles County Museum of Art",
+      "number": "M.72.12",
+      "date": "c. 1695",
+      "record": "https://collections.lacma.org/object/29902",
+      "url": "https://commons.wikimedia.org/wiki/File:Gunakali_Ragini,_Fifth_Wife_of_Malkos_Raga,_Folio_from_Ragamala_(Garland_of_Melodies)_LACMA_M.72.12.jpg",
+      "licence": "Public domain"
+    },
+    "1916.1469": {
+      "title": "Woman's Costume",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1916.1469",
+      "date": "1800s",
+      "url": "https://clevelandart.org/art/1916.1469",
+      "licence": "CC0"
+    },
+    "2013.329.a": {
+      "title": "Posthumous portrait of Emperor Jahangir under a canopy (recto)",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2013.329.a",
+      "date": "c. 1650",
+      "url": "https://clevelandart.org/art/2013.329.a",
+      "licence": "CC0"
+    },
+    "2013.328": {
+      "title": "Shah Jahan holding a spinel and a long Deccan sword, from the Late Shah Jahan Album",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2013.328",
+      "date": "c. 1650",
+      "url": "https://clevelandart.org/art/2013.328",
+      "licence": "CC0"
+    },
+    "1944.498": {
+      "title": "Portrait of Emperor Alamgir (Aurangzeb)",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1944.498",
+      "date": "c. 1700",
+      "url": "https://clevelandart.org/art/1944.498",
+      "licence": "CC0"
+    },
+    "1916.264-back": {
+      "title": "Necklace and Pendant, back of the pendant",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1916.264",
+      "date": "before 1916",
+      "url": "https://clevelandart.org/art/1916.264",
+      "licence": "CC0"
+    },
+    "1916.287-back": {
+      "title": "Jeweled Necklace and Pendant, back of the pendant",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1916.287",
+      "date": "before 1916",
+      "url": "https://clevelandart.org/art/1916.287",
+      "licence": "CC0"
+    },
+    "1966.515.a-back": {
+      "title": "Pendant, back",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1966.515.a",
+      "date": "1700s",
+      "url": "https://clevelandart.org/art/1966.515.a",
+      "licence": "CC0"
+    },
+    "1966.516-back": {
+      "title": "Bracelet, back",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1966.516",
+      "date": "1700s",
+      "url": "https://clevelandart.org/art/1966.516",
+      "licence": "CC0"
+    },
+    "1916.439-below": {
+      "title": "Inkstand, underside",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1916.439",
+      "date": "1800s",
+      "url": "https://clevelandart.org/art/1916.439",
+      "licence": "CC0"
+    },
+    "met453243": {
+      "title": "Base for a Water Pipe (Huqqa) with Irises",
+      "museum": "The Metropolitan Museum of Art",
+      "number": "1984.221",
+      "date": "late 17th century",
+      "url": "https://www.metmuseum.org/art/collection/search/453243",
+      "licence": "CC0"
+    },
+    "wm-5e5a4a4c": {
+      "title": "Vessel of a water pipe (huqqa)",
+      "museum": "Ethnological Museum, Berlin",
+      "number": "",
+      "date": "17th century",
+      "author": "Daderot",
+      "url": "https://commons.wikimedia.org/wiki/File:Vessel_of_a_water_pipe_(huqqa),_Deccan,_Bidar,_17th_century,_zinc_inlaid_with_silver_and_brass_-_Ethnological_Museum,_Berlin_-_DSC01559.JPG",
+      "licence": "CC0"
+    },
+    "wm-4878afa9": {
+      "title": "Plate",
+      "museum": "Honolulu Museum of Art",
+      "number": "",
+      "date": "17th century",
+      "author": "Hiart",
+      "url": "https://commons.wikimedia.org/wiki/File:Plate_from_India,_Bidar,_17th_century,_zinc_alloy_with_silver_inlay,_HAA.JPG",
+      "licence": "CC0"
+    },
+    "wm-b837cf72": {
+      "title": "Tray",
+      "museum": "Israel Museum, Jerusalem",
+      "number": "84.70.132",
+      "date": "not dated",
+      "author": "Marsupium",
+      "url": "https://commons.wikimedia.org/wiki/File:Bidri-ware_tray_inlaid_with_silver_-_IMJ_84.70.132.jpg",
+      "licence": "Public domain"
+    },
+    "wm-a52056e8": {
+      "title": "Horse with rider from Jaipur",
+      "museum": "Doris Duke Foundation for Islamic Art",
+      "number": "44.34.1",
+      "date": "c. 1900",
+      "author": "Hiart",
+      "url": "https://commons.wikimedia.org/wiki/File:Horse_with_rider_from_Jaipur,_Doris_Duke_Foundation_44.34.1.JPG",
+      "licence": "CC0"
+    },
+    "2003.165": {
+      "title": "Trivikramapada (Three Steps of Vishnu)",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2003.165",
+      "date": "c. 1890",
+      "url": "https://clevelandart.org/art/2003.165",
+      "licence": "CC0"
+    },
+    "2003.135.b": {
+      "title": "Jagannatha Trio (verso)",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2003.135.b",
+      "date": "c. 1890",
+      "url": "https://clevelandart.org/art/2003.135.b",
+      "licence": "CC0"
+    },
+    "2003.132": {
+      "title": "Vishnu and Lakshmi",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2003.132",
+      "date": "c. 1890",
+      "url": "https://clevelandart.org/art/2003.132",
+      "licence": "CC0"
+    },
+    "2003.148": {
+      "title": "Brahma",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2003.148",
+      "date": "c. 1890",
+      "url": "https://clevelandart.org/art/2003.148",
+      "licence": "CC0"
+    },
+    "2003.169": {
+      "title": "Ganesha-Janani (Mother of Ganesh)",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2003.169",
+      "date": "c. 1890",
+      "url": "https://clevelandart.org/art/2003.169",
+      "licence": "CC0"
+    },
+    "1917.1070": {
+      "title": "Dress (Choli)",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1917.1070",
+      "date": "1800s",
+      "url": "https://clevelandart.org/art/1917.1070",
+      "licence": "CC0"
+    },
+    "1917.1069": {
+      "title": "Woman's Dress",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1917.1069",
+      "date": "1800s",
+      "url": "https://clevelandart.org/art/1917.1069",
+      "licence": "CC0"
+    },
+    "2018.83": {
+      "title": "King Muchukunda Enters the Realm of Mount Gandhamadana to Attain Salvation, from the “Fifth Basohli Bhagavata Purana”",
+      "museum": "The Cleveland Museum of Art",
+      "number": "2018.83",
+      "date": "c. 1760–70",
+      "url": "https://clevelandart.org/art/2018.83",
+      "licence": "CC0"
+    },
+    "1971.93": {
+      "title": "Pradyumna and Mayavati Fly to Dvaraka, from the Large Basohli Bhagavata Purana",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1971.93",
+      "date": "c. 1760–65",
+      "url": "https://clevelandart.org/art/1971.93",
+      "licence": "CC0"
+    },
+    "1960.184": {
+      "title": "Pradyumna and Samvara fight with maces, from the \"Large Basohli Bhagavata Purana\"",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1960.184",
+      "date": "c. 1760–65",
+      "url": "https://clevelandart.org/art/1960.184",
+      "licence": "CC0"
+    },
+    "1936.685": {
+      "title": "Krishna Awaiting Radha",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1936.685",
+      "date": "c. 1750–60",
+      "url": "https://clevelandart.org/art/1936.685",
+      "licence": "CC0"
+    },
+    "1986.61": {
+      "title": "Radha and Krishna seated on a balcony",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1986.61",
+      "date": "c. 1760",
+      "url": "https://clevelandart.org/art/1986.61",
+      "licence": "CC0"
+    },
+    "1940.607": {
+      "title": "Silk Patolu Sari",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1940.607",
+      "date": "1800s",
+      "url": "https://clevelandart.org/art/1940.607",
+      "licence": "CC0"
+    },
+    "mia381": {
+      "title": "Sari",
+      "museum": "Minneapolis Institute of Art",
+      "number": "30.23.138",
+      "date": "19th century",
+      "url": "https://collections.artsmia.org/art/381",
+      "licence": "Public domain"
+    },
+    "mia90802": {
+      "title": "Kantha Cloth",
+      "museum": "Minneapolis Institute of Art",
+      "number": "2004.169.68",
+      "date": "20th century",
+      "url": "https://collections.artsmia.org/art/90802",
+      "licence": "Public domain"
+    },
+    "wm-a634115a": {
+      "title": "Kantha (bed cover)",
+      "museum": "Honolulu Museum of Art",
+      "number": "3928.1",
+      "date": "late 19th–early 20th century",
+      "author": "Hiart",
+      "url": "https://commons.wikimedia.org/wiki/File:Kantha_(bed_cover),_West_BengalHonolulu_Museum_of_Art_3928.1.JPG",
+      "licence": "CC0"
+    },
+    "wm-a24d96bc": {
+      "title": "Kolam for the Pongal festival",
+      "museum": "Wikimedia Commons",
+      "number": "",
+      "date": "photographed 2019",
+      "author": "Raamleaks",
+      "url": "https://commons.wikimedia.org/wiki/File:Rangoliie.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "wm-52c62a92": {
+      "title": "Pongal kolam with two rice pots, Uthandi",
+      "museum": "Wikimedia Commons",
+      "number": "",
+      "date": "photographed 2023",
+      "author": "Timothy A. Gonsalves",
+      "url": "https://commons.wikimedia.org/wiki/File:Kolam_Pongal_1stMain_Uthandi_Jan23_A7C_04883.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "mia299": {
+      "title": "Woman's veil (Odhani)",
+      "museum": "Minneapolis Institute of Art",
+      "number": "25.377",
+      "date": "19th century",
+      "url": "https://collections.artsmia.org/art/299",
+      "licence": "Public domain"
+    },
+    "1934.330": {
+      "title": "Fragment of a Shawl Border",
+      "museum": "The Cleveland Museum of Art",
+      "number": "1934.330",
+      "date": "c. 1815–25",
+      "url": "https://clevelandart.org/art/1934.330",
+      "licence": "CC0"
+    },
+    "wm-53215801": {
+      "title": "Woman's wrapped garment (sari)",
+      "museum": "Los Angeles County Museum of Art",
+      "number": "M.83.105.27",
+      "date": "early 19th century",
+      "record": "https://collections.lacma.org/object/45246",
+      "url": "https://commons.wikimedia.org/wiki/File:Woman%27s_Wrapped_Garment_(Sari)_LACMA_M.83.105.27_(1_of_21).jpg",
+      "licence": "Public domain"
+    },
+    "wm-469476fe": {
+      "title": "Chikankari leaf in white thread",
+      "museum": "Wikimedia Commons",
+      "number": "",
+      "date": "photographed 2021",
+      "author": "CraftArtisansofIndia",
+      "url": "https://commons.wikimedia.org/wiki/File:Chikankari_motif_of_17th_Century.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "lacma-28744": {
+      "title": "Gita Govinda (Song of the Cowherd) Manuscript",
+      "museum": "Los Angeles County Museum of Art",
+      "number": "M.71.1.33.1-.34",
+      "date": "early 18th century",
+      "record": "https://collections.lacma.org/object/28744",
+      "url": "https://collections.lacma.org/object/28744",
+      "licence": "Public domain"
+    }
+  },
+  "shapes": [
+    {
+      "key": "flowering-vine",
+      "name": "Flowering vine",
+      "family": "plants",
+      "tradition": "Ajrakh Block Printing",
+      "evidence": "Repeated design",
+      "description": "A stem links a looping flower to a larger one with forked petals. This drawing stops where the vine branches into the next repeat.",
+      "observation": "Both cloths pair a small, looping flower with a larger seven-petalled flower. The forks inside the petals come from Print 7. In Print 2 some inner marks are blurred, so the tracing leaves gaps.",
+      "sources": [
+        {
+          "key": "ajrakh-wavy-flower",
+          "id": "wm-aa1d88d5"
+        },
+        {
+          "key": "ajrakh-wavy-flower-2",
+          "id": "wm-bc23a358"
+        }
+      ],
+      "sha256": "e719e9f723b989ae8e539dc85a7a87f91def7eebdc31476793e8580ecb180d7a"
+    },
+    {
+      "key": "stepped-diamond",
+      "name": "Stepped diamond",
+      "family": "pattern",
+      "tradition": "Phulkari Embroidery",
+      "evidence": "Related shapes",
+      "description": "Parallel rows turn at four corners. The four small diamonds in the middle come from the first embroidery.",
+      "observation": "Both embroideries build a stepped outline with slanting rows of stitches. One encloses four small diamonds. The other nests one diamond inside another.",
+      "sources": [
+        {
+          "key": "phulkari-lozenge",
+          "id": "1925.475"
+        },
+        {
+          "key": "phulkari-white-diamond",
+          "id": "1940.595"
+        }
+      ],
+      "sha256": "01293d9040ad2dc2b38f3b344259d94f712af9446b2850cdc3762bc4bc21b629"
+    },
+    {
+      "key": "eight-dots",
+      "name": "Eight dots",
+      "family": "pattern",
+      "tradition": "Kolam Floor Art",
+      "evidence": "Related shapes",
+      "description": "A single closed line winds around eight dots. The other floor drawing uses thirteen. The crossings stay open around each dot.",
+      "observation": "The paths run diagonally through a lattice of dots and loop back at the edges. The first drawing has eight dots and the second has thirteen. These are two different figures built on the same principle.",
+      "sources": [
+        {
+          "key": "kolam-knot-2",
+          "id": "wm-44dadaa9"
+        },
+        {
+          "key": "kolam-knot-3",
+          "id": "wm-39e20d50"
+        }
+      ],
+      "sha256": "e6529492c3a9c444b19cb0e4baf207c0a06c93170612722b17b60329855a349a"
+    },
+    {
+      "key": "inlaid-poppy",
+      "name": "Inlaid poppy",
+      "family": "plants",
+      "tradition": "Bidriware",
+      "evidence": "Repeated design",
+      "description": "Three fans cup a double flower. The shorter upper fan brings the centre higher. The narrow cuts and dotted rims follow the silver inlay.",
+      "observation": "On a basin and a bowl, three broad lobes surround a double flower that sits just above the centre. Fine lines fan out to a curved band of dots. The dark breaks in the bowl’s silver are losses in the inlay.",
+      "sources": [
+        {
+          "key": "bidri-poppy",
+          "id": "met447089"
+        },
+        {
+          "key": "bidri-poppy-2",
+          "id": "met447102"
+        }
+      ],
+      "sha256": "ba275aa654a2e9566d482e38c316852573b63c7eb45726d413d46d3632737b85"
+    },
+    {
+      "key": "willow",
+      "name": "Willow spray",
+      "family": "plants",
+      "tradition": "Bundi-Kota Miniature Painting / Bundi or Uniara",
+      "evidence": "Repeated design",
+      "description": "Two rows of narrow leaves taper to a single tip. A slight bend in the stem follows the branch in the first painting.",
+      "observation": "Narrow leaves fall in two rows along a drooping stem. Both sprays taper to a single point. The curved spray has a strip of gold down the middle.",
+      "sources": [
+        {
+          "key": "bundi-willow",
+          "id": "2018.162"
+        },
+        {
+          "key": "bundi-willow-2",
+          "id": "2012.297"
+        }
+      ],
+      "sha256": "2de1710b89f7c9659fac98fdfd76ed107294a2e29247fc51e435fa23ea2b91dd"
+    },
+    {
+      "key": "paired-tassels",
+      "name": "Paired tassels",
+      "family": "dress",
+      "tradition": "Pahari · Second Basohli series / Basohli Miniature Painting",
+      "evidence": "Related shapes",
+      "description": "Two cords drop from a cushion. Five beads on each tassel leave a narrow gap between the knot and the flared fringe.",
+      "observation": "Two dark tassels hang below short strings of beads. Follow the white dots from the loop at the top to the fringe.",
+      "sources": [
+        {
+          "key": "basohli-tassels",
+          "id": "2018.82"
+        },
+        {
+          "key": "basohli-tassels-2",
+          "id": "1990.13"
+        }
+      ],
+      "sha256": "0cf98be160a21845e137f765da95ce0495050f950ac8bc457bd48d76ed99430f"
+    },
+    {
+      "key": "spotted-cat",
+      "name": "Spotted cat",
+      "family": "figures",
+      "tradition": "Patola Double Ikat",
+      "evidence": "Repeated design",
+      "description": "The raised paws and curling tail follow the right-facing cat. Angular steps and cutout spots keep the rhythm of the weave.",
+      "observation": "Look for the raised front legs and the long tail curving over the back. The figure faces the opposite way in the other textile.",
+      "sources": [
+        {
+          "key": "patola-cat",
+          "id": "wm-3c1f9027"
+        },
+        {
+          "key": "patola-cat-2",
+          "id": "wm-b8673f51"
+        }
+      ],
+      "sha256": "8fbccc76e349a403545e1fd23101a3471005ab54b30d708933c136ed89e08db8"
+    },
+    {
+      "key": "window-fringe",
+      "name": "Window fringe",
+      "family": "built",
+      "tradition": "Kishangarh Painting",
+      "evidence": "Repeated design",
+      "description": "Five shields share one sill. A shallow point ends each curve. The row is level so the units can meet across a border.",
+      "observation": "Short straight sides turn into two shallow curves and meet at a point. These outlines hang from the sill in both paintings. The second row slopes with the wall.",
+      "sources": [
+        {
+          "key": "kishangarh-drops",
+          "id": "1982.65"
+        },
+        {
+          "key": "kishangarh-drops-2",
+          "id": "1985.187"
+        }
+      ],
+      "sha256": "3f4978ce1274a7634b0e297de50e4d80543049c88ee0aae0ba123b690a29f201"
+    },
+    {
+      "key": "palm",
+      "name": "Fruiting palm",
+      "family": "plants",
+      "tradition": "Chamba Rumal Embroidery",
+      "evidence": "Related shapes",
+      "description": "I kept the seven fronds and left-hand pendant of the first cover. The single red drop comes from the second cover, which has six fronds.",
+      "observation": "Seven fronds open above a striped pendant on the left of the first cover. The second has six fronds and a cluster ending in a red drop on the right. The Met attributes that cover to Jammu and Kashmir.",
+      "sources": [
+        {
+          "key": "rumal-palm",
+          "id": "wm-96e44685"
+        },
+        {
+          "key": "rumal-palm-2",
+          "id": "met72821-86"
+        }
+      ],
+      "sha256": "d7f91135a721a71a006d572c9af5344743db4cb6af458c14c79fb787e6134738"
+    },
+    {
+      "key": "seven-turns",
+      "name": "Seven Turns",
+      "family": "plants",
+      "tradition": "Ajrakh Block Printing",
+      "evidence": "Repeated design",
+      "description": "Seven equal turns surround a dot. The rounded tip marks the point where the small flower once joined the vine.",
+      "observation": "A pale line makes seven rounded lobes around a central dot. In one cloth the flowers fill the field. In the other they run along a border, with gaps in the printed line.",
+      "sources": [
+        {
+          "key": "ajrakh-wavy-flower",
+          "id": "wm-aa1d88d5"
+        },
+        {
+          "key": "ajrakh-wavy-flower-2",
+          "id": "wm-bc23a358"
+        }
+      ],
+      "sha256": "39608010ff913432d9a55abea66add1065f788d616ac64b88e98e565bbba74c7"
+    },
+    {
+      "key": "ring-of-eight",
+      "name": "Ring of eight",
+      "family": "pattern",
+      "tradition": "Tied and dyed · India / Bandhani",
+      "evidence": "Repeated design",
+      "description": "Eight curled forms orbit a flower. Open intervals between the dots keep the two outer rings separate. On the two clearer cloths the flower has round loops, and on all three each paisley holds its own small core. I drew the flower as a six-pointed star of dots and let each paisley curl into an open spiral.",
+      "observation": "Eight little paisleys curl around a flower. Two dotted rings enclose them. A fold interrupts the lower part of the design on the veil. The museum places the veil in Kachchh and gives only India for the sari.",
+      "sources": [
+        {
+          "key": "bandhani-paisley-medallion",
+          "id": "1917.1000"
+        },
+        {
+          "key": "bandhani-paisley-medallion-2",
+          "id": "1925.513"
+        }
+      ],
+      "sha256": "35b5191f5799112a6abbeded785dc842a90c434b056b52f67b5d5187adff5222"
+    },
+    {
+      "key": "swept-plume",
+      "name": "Swept plume",
+      "family": "dress",
+      "tradition": "Mewar Miniature Painting",
+      "evidence": "Repeated design",
+      "description": "The long feather sweeps over a shorter curl. A row of beads follows the curve down to the pointed turban.",
+      "observation": "A black plume arcs back from a jewelled band on a pointed turban. A shorter ornament curls beneath it, edged by a row of pale beads. The second plume has a pale line down its length.",
+      "sources": [
+        {
+          "key": "mewar-royal-turban",
+          "id": "2018.144"
+        },
+        {
+          "key": "mewar-royal-turban-2",
+          "id": "2011.141"
+        }
+      ],
+      "sha256": "7599a8b45446bf6ab74e67228e11e2761c2647fc06c6c3a4a683fadbb32d25f4"
+    },
+    {
+      "key": "stepped-eave",
+      "name": "Stepped eave",
+      "family": "built",
+      "tradition": "Talapatra Palm Leaf Etching",
+      "evidence": "Related shapes",
+      "description": "The roof projects over a narrow shaft. The ringed frieze follows the first etching, with the central collar taken from the third.",
+      "observation": "All three etchings place a stepped roof above a pillar at the edge of the leaf. The number of steps, the panels beneath the eaves and the shape of the shaft vary.",
+      "sources": [
+        {
+          "key": "talapatra-pillar",
+          "id": "2018.175.a"
+        },
+        {
+          "key": "talapatra-pillar-2",
+          "id": "met37995"
+        },
+        {
+          "key": "talapatra-pillar-3",
+          "id": "1979.21"
+        }
+      ],
+      "sha256": "577365a3135ed7b8a0b49435863748d4568076975c343bf14e7bc7de7d6d9268"
+    },
+    {
+      "key": "sprig",
+      "name": "Border sprig",
+      "family": "bands",
+      "tradition": "Kani Shawl Weaving",
+      "evidence": "Repeated design",
+      "description": "A blossom sits above paired leaves. Each unit owns the two dots to its right so that adjoining sprigs share a single separator.",
+      "observation": "Look for the small red flower above each pair of dark leaves. A dot separates one sprig from the next on both shawls.",
+      "sources": [
+        {
+          "key": "kashmir-sprig",
+          "id": "2008.216"
+        },
+        {
+          "key": "kashmir-sprig-2",
+          "id": "2008.219"
+        }
+      ],
+      "sha256": "b023748acbabb04651d0533c7fdbd7bd768e2cfe7e593ecbe104de4d8fd1e600"
+    },
+    {
+      "key": "scalloped-yoke",
+      "name": "Scalloped yoke",
+      "family": "dress",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "Two arcs descend on each side to a central lobe. Small diamonds follow the edge. The upper line stays open where the garment continues.",
+      "observation": "On three dresses a row of mirrors follows five lobes around the embroidery. A small fan opens inside each curve. On the red dress the lowest fan has seven gold petals. The museum gives the second dress a tentative attribution to Kutch.",
+      "sources": [
+        {
+          "key": "kutch-yoke",
+          "id": "1917.1071"
+        },
+        {
+          "key": "kutch-yoke-3",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-yoke-4",
+          "id": "1917.1068"
+        }
+      ],
+      "sha256": "cc9d1def7382c58873c8ac42c7c9a1b243e7fbd7e7d44d8cf05239bb3dd557a8"
+    },
+    {
+      "key": "cypress",
+      "name": "Nested cypress",
+      "family": "plants",
+      "tradition": "Chamba Rumal Embroidery / Chamba rumal · probably Kangra",
+      "evidence": "Related shapes",
+      "description": "One pointed shape sits inside another, just above a small foot. The new outline falls between the narrow and broad embroidered examples.",
+      "observation": "Three covers show a smooth pointed outline on a short foot, with a smaller pointed form inside. Compare the narrow spike on the first with the broad base on the third.",
+      "sources": [
+        {
+          "key": "cypress-indigo",
+          "id": "1996.349"
+        },
+        {
+          "key": "rumal-cypress-2",
+          "id": "wm-ab192704"
+        },
+        {
+          "key": "rumal-nested-leaf",
+          "id": "wm-e5bd7914"
+        }
+      ],
+      "sha256": "710e76cd5fc74cc65eeed574113ada6d32276b5f6c1326adddac02bf81d92a2e"
+    },
+    {
+      "key": "pointed-flower",
+      "name": "Forked flower",
+      "family": "plants",
+      "tradition": "Ajrakh Block Printing",
+      "evidence": "Repeated design",
+      "description": "The pointed flower at the end of the vine. Print 7 shows the forks inside its petals most clearly. The new cuts open all the way to the edge.",
+      "observation": "Both cloths pair a small, looping flower with a larger seven-petalled flower. The forks inside the petals come from Print 7. In Print 2 some inner marks are blurred, so the tracing leaves gaps.",
+      "sources": [
+        {
+          "key": "ajrakh-wavy-flower",
+          "id": "wm-aa1d88d5"
+        },
+        {
+          "key": "ajrakh-wavy-flower-2",
+          "id": "wm-bc23a358"
+        }
+      ],
+      "sha256": "e2ec15861cbbb0d75c361fdf16382038ed0dd7aee75dbedc8e3e21e6f1588133"
+    },
+    {
+      "key": "falling-blossom",
+      "name": "Falling blossom",
+      "family": "plants",
+      "tradition": "Pichwai · Deccan",
+      "evidence": "Related shapes",
+      "description": "Four petals open sideways and the fifth drops below them. A small gap separates the stem from the flower in this drawing.",
+      "observation": "The two hangings scatter small gold flowers over the ground. Each has a thick stem above two pairs of petals and a fifth pointing down. The stem is longer and the petals narrower on red.",
+      "sources": [
+        {
+          "key": "pichwai-blossom",
+          "id": "met65576"
+        },
+        {
+          "key": "pichwai-blossom-2",
+          "id": "wm-1e3bac39"
+        }
+      ],
+      "sha256": "24c990b732f16b1a108664b2f507b0161f69b72bbd55e589dc4c318171893507"
+    },
+    {
+      "key": "boteh",
+      "name": "Flowering boteh",
+      "family": "plants",
+      "tradition": "Kani Shawl Weaving",
+      "evidence": "Related shapes",
+      "description": "Small blossoms fill a tapering outline. The last flower sits inside the inward curl, with a short foot at the base.",
+      "observation": "Both shawls curl the top of a flower-filled outline back towards the shoulder. The large flower at the tip and the short foot recur. The arrangement of flowers inside each outline differs.",
+      "sources": [
+        {
+          "key": "kashmir-tall-boteh",
+          "id": "1925.500"
+        },
+        {
+          "key": "kashmir-boteh-2",
+          "id": "1961.452"
+        }
+      ],
+      "sha256": "2ba2346cddfa4e2bcc7e24d46a094038030d9a8620331a123c402cbdd9e04fd2"
+    },
+    {
+      "key": "striped-dome",
+      "name": "Striped dome",
+      "family": "built",
+      "tradition": "Kalighat Painting",
+      "evidence": "Related shapes",
+      "description": "Narrow pairs of arcs follow the roof of an elephant seat and a painted chariot. The bands grow shorter towards the crown.",
+      "observation": "Pale stripes cross both red roofs in pairs. The elephant seat has a broad dome with nearly level bands. On the narrower chariot roof the bands bend sharply upwards. The comparison follows the roofs and the direction of the strokes.",
+      "sources": [
+        {
+          "key": "kalighat-dome",
+          "id": "2003.104"
+        },
+        {
+          "key": "kalighat-dome-2",
+          "id": "2003.109.a"
+        }
+      ],
+      "sha256": "66a1d0e31a971bb9c7baf4030e12c0448d7cef684863060816f0673f5b1aae15"
+    },
+    {
+      "key": "wrapped-band",
+      "name": "Wrapped band",
+      "family": "dress",
+      "tradition": "Deccani Miniature Painting",
+      "evidence": "Repeated design",
+      "description": "Four curved strips cross the front of the turban. On the right the stripes change direction as the cloth winds behind them.",
+      "observation": "A broad striped band runs from the brow towards the ear. A low roll peeks out in front and a larger roll folds behind it. In the second painting fine red strokes form the stripes.",
+      "sources": [
+        {
+          "key": "deccan-turban",
+          "id": "2012.300"
+        },
+        {
+          "key": "deccan-turban-2",
+          "id": "1996.296"
+        }
+      ],
+      "sha256": "abdf9e7bc5b8957b05582f5bfaff435fe6b10f8d0f785ad39319d37028fd53ab"
+    },
+    {
+      "key": "rayed-ring",
+      "name": "Rayed ring",
+      "family": "pattern",
+      "tradition": "Mewar Miniature Painting",
+      "evidence": "Repeated design",
+      "description": "Three portraits show a ring of gold behind the sitter. Here the interrupted arcs form a full circle with a new rhythm of long and short rays.",
+      "observation": "Around each ruler’s head a solid gold ring breaks into fine rays of uneven length. Look for the gaps where the plume, raised hand or weapon crosses the ring.",
+      "sources": [
+        {
+          "key": "mewar-halo",
+          "id": "2018.144"
+        },
+        {
+          "key": "mewar-halo-2",
+          "id": "2011.141"
+        },
+        {
+          "key": "mewar-halo-3",
+          "id": "1998.102"
+        }
+      ],
+      "sha256": "0067e71d971edd92de29742d0bc198dcd10fa40bd32973323e89c9fcc150fa3e"
+    },
+    {
+      "key": "cap-waves",
+      "name": "Cap waves",
+      "family": "dress",
+      "tradition": "Pahari · Chamba sitter / Pahari · Chamba sitters",
+      "evidence": "Repeated design",
+      "description": "Dots alternate on either side of a wave on the sitter’s cap. Four straight rows carry the pattern onto a flat surface.",
+      "observation": "In two Pahari portraits of Chhatar Singh of Chamba, parallel waves and dots follow the curve of his dark cap. Both paintings show the same sitter. The feather is clearer in the family portrait.",
+      "sources": [
+        {
+          "key": "chamba-cap",
+          "id": "2018.109"
+        },
+        {
+          "key": "chamba-cap-2",
+          "id": "1960.47"
+        }
+      ],
+      "sha256": "175a6d16768139147eb7b209a822c3ce8772e1b59efefc73458900e4817ceb1b"
+    },
+    {
+      "key": "fan-vine",
+      "name": "Fan vine",
+      "family": "bands",
+      "tradition": "Phulkari Embroidery",
+      "evidence": "Repeated design",
+      "description": "Five fans alternate on a turning thread. Eleven tapered strokes stand in for the silk in each fan. The equal spacing and complete fans are choices for this drawing.",
+      "observation": "Silk fans open above and below a turning stem on a hanging and a shawl. The thread gathers at the straight edge of each fan. Several stitches of the pink fan on the shawl are missing.",
+      "sources": [
+        {
+          "key": "phulkari-fan-vine",
+          "id": "1942.367"
+        },
+        {
+          "key": "phulkari-fan-vine-2",
+          "id": "1956.594"
+        }
+      ],
+      "sha256": "d58ff39fafd28842b7b512f747306fe6c5fefaded2f975312155f2a42eb1cbec"
+    },
+    {
+      "key": "dotted-arches",
+      "name": "Dotted arches",
+      "family": "bands",
+      "tradition": "Jaipur Miniature Painting / Probably Jaipur",
+      "evidence": "Repeated design",
+      "description": "Five arches pause at a sharp turn. Dots alternate between the arch and the hollow. The corners follow the clearer first painting. The spacing is new.",
+      "observation": "Dots alternate above and below a fine line in two painted wall borders. In Gaudi Ragini the line is faint and some curves are uncertain. The museum places that painting in Rajasthan, probably Jaipur.",
+      "sources": [
+        {
+          "key": "jaipur-dotted-wave",
+          "id": "1954.261"
+        },
+        {
+          "key": "jaipur-dotted-wave-2",
+          "id": "1968.109"
+        }
+      ],
+      "sha256": "488ccc0a3faad0051eee17438297db55b68ba9ce2e0e3e4fcc69b9fff6d44f1a"
+    },
+    {
+      "key": "four-pearls",
+      "name": "Four pearls",
+      "family": "dress",
+      "tradition": "Basohli Miniature Painting",
+      "evidence": "Repeated design",
+      "description": "Four open circles sit around a dark stone. The pointed buds and narrow neck hold the jewel upright. The centre follows the Jammu portrait. The longer, straighter drop comes from the New Delhi painting.",
+      "observation": "These portraits of Medini Pal place four round pearls around a central stone. A pointed bud projects on each side. Follow the narrow neck to a dark drop. The centre looks dark in Jammu and pale in New Delhi. Both portraits show the same sitter, so this comparison is specific to his jewel.",
+      "sources": [
+        {
+          "key": "basohli-pendant",
+          "id": "wm-3d0086e2"
+        },
+        {
+          "key": "basohli-pendant-2",
+          "id": "wm-3cf5a7ea"
+        }
+      ],
+      "sha256": "7650df8125214eac35bc5ce753aa62dab532576325ec43a90c4abcbb6fecca5c"
+    },
+    {
+      "key": "fringed-plume",
+      "name": "Fringed plume",
+      "family": "dress",
+      "tradition": "Basohli Miniature Painting",
+      "evidence": "Repeated design",
+      "description": "A low arch ends in a fringe cut on the slant. The binding retains four beads from the grey plume. The longer tips recall the dark plume. The new drawing spaces them evenly.",
+      "observation": "Start at the narrow end above the turban. Both plumes spread out along a sweeping arc and break into a sloping fringe. The grey example has a row of four beads at the binding and short points. The dark one bends the other way, with longer, uneven tips.",
+      "sources": [
+        {
+          "key": "basohli-plume",
+          "id": "wm-8c765c8e"
+        },
+        {
+          "key": "basohli-plume-2",
+          "id": "wm-ac7ad34b"
+        }
+      ],
+      "sha256": "a0760cddc7c872cdc94a2b2ffe0a9aacfbb3b4e3a0f18664e513c1db04062408"
+    },
+    {
+      "key": "folded-leaf",
+      "name": "Folded leaf",
+      "family": "plants",
+      "tradition": "Pahari kingdoms",
+      "evidence": "Repeated design",
+      "description": "Six openings fan out from a short stem. The heavy band at the top turns over to reveal the lighter underside. The slope and the fine divisions of the rim follow the larger leaf.",
+      "observation": "A scalloped fold separates the darker rim from the pale underside. Both leaves open from the stem like a fan. The larger leaf tilts down to the right, the smaller one up. Only the larger painting shows many short ribs on the turned rim. Cleveland lists the second work under the Pahari kingdoms.",
+      "sources": [
+        {
+          "key": "kangra-lotus-leaf",
+          "id": "1989.335"
+        },
+        {
+          "key": "kangra-lotus-leaf-2",
+          "id": "1989.334"
+        }
+      ],
+      "sha256": "e69fb4bcc8186120baee3e962724911c2197c8387af28f4516d2e1617f6d4d8d"
+    },
+    {
+      "key": "cusped-niche",
+      "name": "Cusped niche",
+      "family": "built",
+      "tradition": "Pahari kingdoms",
+      "evidence": "Repeated design",
+      "description": "The recess becomes an opening in a dark frame. The two shoulders now match. The base follows the complete niche in the first painting, and a second line picks out the depth of the arch.",
+      "observation": "In both paintings a thin frame encloses the niche. Count two cusps on either side of the highest point. Long curves draw in at the shoulders and straighten towards the ground. In one wall the niches repeat side by side. In the other they alternate with white lattice panels. Cleveland now lists both works under the Pahari kingdoms.",
+      "sources": [
+        {
+          "key": "guler-niche",
+          "id": "1971.80"
+        },
+        {
+          "key": "guler-niche-2",
+          "id": "1986.62"
+        }
+      ],
+      "sha256": "e8e7ab8443d73fbd532c693c21d2f337f072f1786e796fd88ddbd3d3bc6019cb"
+    },
+    {
+      "key": "curved-fan",
+      "name": "Curved fan",
+      "family": "figures",
+      "tradition": "Pahari kingdoms",
+      "evidence": "Repeated design",
+      "description": "A triple collar holds the blade to the long handle. The interior stroke takes its cue from the faint earlier outline of the second fan. The blade opens to the left as in the first drawing.",
+      "observation": "Two unfinished drawings show how a narrow handle meets a flaring blade. Short strokes cross the collar and the far edge is cut at a slant. One fan sweeps to the left, the other to the right. The museum gives the second drawing the broader attribution of Pahari kingdoms.",
+      "sources": [
+        {
+          "key": "kangra-fan",
+          "id": "1936.683"
+        },
+        {
+          "key": "kangra-fan-2",
+          "id": "1969.35"
+        }
+      ],
+      "sha256": "66fcb63a765d521ac7f0f9fd9cedf890c18509cd08641cc9c1cbbdbdd7100917"
+    },
+    {
+      "key": "feather-fan",
+      "name": "Feather fan",
+      "family": "figures",
+      "tradition": "Pahari kingdoms",
+      "evidence": "Related shapes",
+      "description": "The sweep follows the green fan. The gold fan supplies sixteen eyes in the upper row, fifteen below and four more near the tip. The fine fringe falls away to keep the small openings clear.",
+      "observation": "The attendants grip these fans close to the blade. One has a plain green wash and a few fine strokes at the tip. In the other, rows of feather eyes spread across gold. The curve and the grip are comparable. The pattern of eyes belongs to the gold fan alone.",
+      "sources": [
+        {
+          "key": "kangra-fan-3",
+          "id": "1936.684"
+        },
+        {
+          "key": "kangra-fan-4",
+          "id": "1953.245"
+        }
+      ],
+      "sha256": "c05c5291f7ce0dc16d2af1536f6de63ab13e13c6cb7041effb9acbf19121c3c4"
+    },
+    {
+      "key": "river-turtle",
+      "name": "River turtle",
+      "family": "figures",
+      "tradition": "Kota",
+      "evidence": "Repeated design",
+      "description": "The shell keeps the tilted stance and nine uneven marks of the first turtle. The sharper rear corner comes from the second. The spots become openings. A narrow channel separates each foot from the shell.",
+      "observation": "Look in the river in the lower half of each painting. In the first, the turtle swims by the prow of the upper brown boat. In the second, look under the low branches at the left bank. Seen from above, the shell narrows towards the rear. The head rises between two short feet. The first turtle has a rim of open marks around a larger central mark. The second has small dark flecks across the shell.",
+      "sources": [
+        {
+          "key": "kota-turtle",
+          "id": "1991.168"
+        },
+        {
+          "key": "kota-turtle-2",
+          "id": "2011.139"
+        }
+      ],
+      "sha256": "514131e22f4b6c884636f5bbf8daf99afcf04ed591cd882b2be26113d2c26355"
+    },
+    {
+      "key": "flared-prow",
+      "name": "Flared prow",
+      "family": "figures",
+      "tradition": "Kota",
+      "evidence": "Repeated design",
+      "description": "Two strokes rise together from a square stern. The pale panel and straight lip follow the first boat. The narrow strip of paper between the strokes follows the second. The waterline settles into a regular wave.",
+      "observation": "Both boats have a square stern and long, almost level sides. Near the bow, two curves rise towards a broad lip. Look for the pale trapezoid on the first boat and the double line along the near side of the second. The waves cut a different edge into each hull.",
+      "sources": [
+        {
+          "key": "kota-boat",
+          "id": "1991.168"
+        },
+        {
+          "key": "kota-boat-2",
+          "id": "2011.139"
+        }
+      ],
+      "sha256": "442f35058779f0a7197c50dc4561fb6482a64988b43591281ab7035f2ea8393b"
+    },
+    {
+      "key": "heart-sprig",
+      "name": "Heart sprig",
+      "family": "plants",
+      "tradition": "Kutch Embroidery",
+      "evidence": "Repeated design",
+      "description": "Three eight-petalled flowers sit inside a heart of leaves. I kept the two round side rings from the first cloth and the arch above the top flower from the second. A slit runs down the centre of the cup.",
+      "observation": "One pale flower rises above two darker ones. Pairs of leaves curve around them to form a heart. Follow the stem down through the two halves of a cup to the pointed drop below the last leaves.",
+      "sources": [
+        {
+          "key": "kutch-heart-sprig",
+          "id": "1917.1073"
+        },
+        {
+          "key": "kutch-heart-sprig-2",
+          "id": "1917.999"
+        }
+      ],
+      "sha256": "c489c1d4333a61c887c848866485c57674ce1ec58aba82251a7532ccea98a5f9"
+    },
+    {
+      "key": "half-flower",
+      "name": "Half flower",
+      "family": "plants",
+      "tradition": "Kutch Embroidery",
+      "evidence": "Repeated design",
+      "description": "Seven petals spread into a fan. The top petal leans towards the hook. A narrow vein opens each hanging leaf. The pale stitches on the second cloth become two short runs of dots.",
+      "observation": "Seven petals open on one side of a round centre. The hooked leaf above the tallest petal turns left on both cloths. Two leaves hang from separate stalks that grow out of a divided base.",
+      "sources": [
+        {
+          "key": "kutch-half-flower",
+          "id": "1917.1073"
+        },
+        {
+          "key": "kutch-half-flower-2",
+          "id": "1917.999"
+        }
+      ],
+      "sha256": "26826f2894ec8809747a6380fd8b2de749f19bd0cb50440f59d87d353b367d01"
+    },
+    {
+      "key": "border-star",
+      "name": "Border star",
+      "family": "bands",
+      "tradition": "Kutch Embroidery",
+      "evidence": "Repeated design",
+      "description": "I turned the four petals onto even diagonals. Each keeps a dotted edge. A small diamond sits in each V. The corners fork where the embroidery meets the next flower.",
+      "observation": "Four pointed petals run out from a diamond divided into four cells. Each gap holds a V and a small diamond. The corner branches turn back towards the petals. The star sits between round flowers along the edge of each cloth.",
+      "sources": [
+        {
+          "key": "kutch-star-border",
+          "id": "1917.1073"
+        },
+        {
+          "key": "kutch-star-border-2",
+          "id": "1917.999"
+        }
+      ],
+      "sha256": "60e6dddff254bf4e935c5b4f8d554c4a1da22e757fc5ecb4eeabbfc77db6f9ae"
+    },
+    {
+      "key": "looped-bloom",
+      "name": "Looped bloom",
+      "family": "bands",
+      "tradition": "Kutch Embroidery",
+      "evidence": "Repeated design",
+      "description": "Each petal opens around a long slit where the thread turns. I kept all twenty, spaced them evenly and left one a little narrower. Two rings hold the centre.",
+      "observation": "Between two stars on each border, twenty rounded petals circle a dark band. Just inside it, the thread returns to the colour of the petals. Both centres have a red ring around a pale spot. The spot is wider on the first cloth.",
+      "sources": [
+        {
+          "key": "kutch-border-bloom",
+          "id": "1917.1073"
+        },
+        {
+          "key": "kutch-border-bloom-2",
+          "id": "1917.999"
+        }
+      ],
+      "sha256": "ceb6d55e14054cc2bd14fa6bc5c75b5aa14e2ca141df969239d5b1bcf24ff398"
+    },
+    {
+      "key": "leaf-band",
+      "name": "Leaf band",
+      "family": "bands",
+      "tradition": "Kutch Embroidery",
+      "evidence": "Repeated design",
+      "description": "The blue and red leaves become a pair of dark and open leaves. Each keeps its three tips and the two diamonds at its foot. The leaves lean towards the right as they rise.",
+      "observation": "A strip of long, narrow leaves runs between the sprigs and the row of stars. The leaves alternate in colour. Three short prongs rise above each tip. Staggered diamonds run along the foot of the strip.",
+      "sources": [
+        {
+          "key": "kutch-leaf-band",
+          "id": "1917.1073"
+        },
+        {
+          "key": "kutch-leaf-band-2",
+          "id": "1917.999"
+        }
+      ],
+      "sha256": "d0886acc6523c105e032327bc41e26ed83b21be4d914a64e96960c0b5485e1cd"
+    },
+    {
+      "key": "five-veins",
+      "name": "Five veins",
+      "family": "plants",
+      "tradition": "Kalighat Painting",
+      "evidence": "Repeated design",
+      "description": "The narrower leaf in Lakshmi and Sarasvati rises towards one long tip. The drawing turns it slightly to the right and keeps the five sweeps of the brush.",
+      "observation": "Broad strokes fan out from one point. The rim bows out and the sides bend in. Five strokes cross the green leaf in Lakshmi and Sarasvati. Eight cross the leaf in Sarasvati.",
+      "sources": [
+        {
+          "key": "kalighat-lotus-leaf",
+          "id": "2003.121"
+        },
+        {
+          "key": "kalighat-lotus-leaf-2",
+          "id": "mia18788"
+        }
+      ],
+      "sha256": "3d2f02380fe555af4b8c4d51120b874845ecc99e385588b359f6797bb5f61b0f"
+    },
+    {
+      "key": "eight-veins",
+      "name": "Eight veins",
+      "family": "plants",
+      "tradition": "Kalighat Painting",
+      "evidence": "Repeated design",
+      "description": "The broader lotus leaf in Sarasvati has a hooked tip on the left. Eight curved strokes meet in a short stem. Blue touches beyond the rim become five small peaks.",
+      "observation": "Broad strokes fan out from one point. The rim bows out and the sides bend in. Five strokes cross the green leaf in Lakshmi and Sarasvati. Eight cross the leaf in Sarasvati.",
+      "sources": [
+        {
+          "key": "kalighat-lotus-leaf",
+          "id": "2003.121"
+        },
+        {
+          "key": "kalighat-lotus-leaf-2",
+          "id": "mia18788"
+        }
+      ],
+      "sha256": "f9129e020773c3600d1ef4f044159b7c16af12e0d7a8626041d988de551da7b1"
+    },
+    {
+      "key": "bell-foot",
+      "name": "Bell foot",
+      "family": "figures",
+      "tradition": "Kalighat Painting",
+      "evidence": "Related shapes",
+      "description": "The front foot of the album seat has a second little cup under the ring. The doubled curves at the sides flare out just before the base.",
+      "observation": "The feet share a ringed collar and a two-tier base. A pair of strokes crosses in a short loop on the wide bell. Two long lines run almost to the foot of the narrow bell.",
+      "sources": [
+        {
+          "key": "kalighat-stool-foot",
+          "id": "2003.156.b"
+        },
+        {
+          "key": "kalighat-stool-foot-2",
+          "id": "2003.167"
+        }
+      ],
+      "sha256": "9bfa3a070c9231be4bd84bf0c54d75087e9cf22ef4de73a9d7d22d1ed86426e0"
+    },
+    {
+      "key": "tall-foot",
+      "name": "Tall foot",
+      "family": "figures",
+      "tradition": "Kalighat Painting",
+      "evidence": "Related shapes",
+      "description": "Two long gaps flank a narrow stroke. They follow the lines down the taller seat foot. The base gets deeper to the right, as it does in the painting.",
+      "observation": "The feet share a ringed collar and a two-tier base. A pair of strokes crosses in a short loop on the wide bell. Two long lines run almost to the foot of the narrow bell.",
+      "sources": [
+        {
+          "key": "kalighat-stool-foot",
+          "id": "2003.156.b"
+        },
+        {
+          "key": "kalighat-stool-foot-2",
+          "id": "2003.167"
+        }
+      ],
+      "sha256": "4b8e90483815e978ea6d17ac8e54c34b31050b703a93a620f77ff75355519d9f"
+    },
+    {
+      "key": "straight-pipe",
+      "name": "Straight cords",
+      "family": "figures",
+      "tradition": "Kalighat Painting",
+      "evidence": "Repeated design",
+      "description": "Two straight cords stop beside the first set of crossbars. All seven bars stay on the stem, in groups of three, two and two. The dark point below the hand becomes a single taper.",
+      "observation": "Two loops rise above a netted dome. A broad rim caps a ribbed green bowl. Near the hand, a smaller pale dome sits above three points. Fingers hide part of the pattern below.",
+      "sources": [
+        {
+          "key": "kalighat-pipe",
+          "id": "2003.145"
+        },
+        {
+          "key": "kalighat-pipe-2",
+          "id": "1984.221"
+        }
+      ],
+      "sha256": "e05b33443a3af2d15f57c3c83f56550e61bc070a0d71412e139d84dfb6b43578"
+    },
+    {
+      "key": "beaded-pipe",
+      "name": "Beaded cords",
+      "family": "figures",
+      "tradition": "Kalighat Painting",
+      "evidence": "Repeated design",
+      "description": "The two cords bow out from the rim. Three beads hang from each end, one cluster a little lower than the other. A single bar crosses the stem below a broad ledge.",
+      "observation": "Two loops rise above a netted dome. A broad rim caps a ribbed green bowl. Near the hand, a smaller pale dome sits above three points. Fingers hide part of the pattern below.",
+      "sources": [
+        {
+          "key": "kalighat-pipe",
+          "id": "2003.145"
+        },
+        {
+          "key": "kalighat-pipe-2",
+          "id": "1984.221"
+        }
+      ],
+      "sha256": "f46ae1cabfe4290d10d558aa8c58c596d77d107f0f713938d805900fb024b0ef"
+    },
+    {
+      "key": "curled-crest",
+      "name": "Curling crest",
+      "family": "dress",
+      "tradition": "Kalighat Painting",
+      "evidence": "Repeated design",
+      "description": "The left streamer curls back above a thin tail. A loop on the right balances it. Five tapered cuts and a row of dots give the feather a new rhythm in ink.",
+      "observation": "Both paintings show Krishna wearing a single peacock feather. Two maroon ribbons curve around the feather. Green streamers turn outwards from a drop set in a yellow cup. Wires tipped with balls run past the ribbons.",
+      "sources": [
+        {
+          "key": "kalighat-plume-2",
+          "id": "2003.138"
+        },
+        {
+          "key": "kalighat-plume-3",
+          "id": "2003.167"
+        }
+      ],
+      "sha256": "d545f088b6f68c4f190c5c6f18b14d4c5519e16505390e0824089bb00aca9a7e"
+    },
+    {
+      "key": "slanting-crest",
+      "name": "Leaning crest",
+      "family": "dress",
+      "tradition": "Kalighat Painting",
+      "evidence": "Repeated design",
+      "description": "The feather leans sharply to the right. The cup follows the same axis below it. Two fine wires cross the outer ribbon and end in separate dots, as they do in the second painting.",
+      "observation": "Both paintings show Krishna wearing a single peacock feather. Two maroon ribbons curve around the feather. Green streamers turn outwards from a drop set in a yellow cup. Wires tipped with balls run past the ribbons.",
+      "sources": [
+        {
+          "key": "kalighat-plume-2",
+          "id": "2003.138"
+        },
+        {
+          "key": "kalighat-plume-3",
+          "id": "2003.167"
+        }
+      ],
+      "sha256": "626a233c389b311207efa88371288ae34765b20f62b8b5549b0c06807a33175a"
+    },
+    {
+      "key": "low-fold",
+      "name": "Low fold",
+      "family": "plants",
+      "tradition": "Himroo Weaving",
+      "evidence": "Repeated design",
+      "description": "An oval at the foot of the fold anchors the wide head. Three buds lean out over the hook. Short cuts in the buds recall the horizontal threads of the first cloth.",
+      "observation": "On both Gulbarga cloths a fold ends in a ring above a tuft of leaves. A sprig rises from the shoulder. The flower comes to a point on one side and hooks down on the other. Follow the rows and the point changes sides.",
+      "sources": [
+        {
+          "key": "himru-folded-poppy",
+          "id": "1925.525"
+        },
+        {
+          "key": "himru-folded-poppy-2",
+          "id": "1925.528"
+        }
+      ],
+      "sha256": "a49c3c9981ac0d6e3cb5159ac78c5724254361e6c5cea72157d5f7fd513caf81"
+    },
+    {
+      "key": "tall-fold",
+      "name": "Tall fold",
+      "family": "plants",
+      "tradition": "Himroo Weaving",
+      "evidence": "Repeated design",
+      "description": "The hook sweeps down beside a round eye. A second curve below the flower echoes the hook. Separate bands of ink gather the dark threads into a deeper tuft.",
+      "observation": "On both Gulbarga cloths a fold ends in a ring above a tuft of leaves. A sprig rises from the shoulder. The flower comes to a point on one side and hooks down on the other. Follow the rows and the point changes sides.",
+      "sources": [
+        {
+          "key": "himru-folded-poppy",
+          "id": "1925.525"
+        },
+        {
+          "key": "himru-folded-poppy-2",
+          "id": "1925.528"
+        }
+      ],
+      "sha256": "1c3bd464b4f716daa16ec258c1975474325fe5459a11745fc787bf797fd33c52"
+    },
+    {
+      "key": "dappled-horse",
+      "name": "Dappled horse",
+      "family": "figures",
+      "tradition": "Marwar Miniature Painting",
+      "evidence": "Repeated design",
+      "description": "On the grey horse, nine openings stand for the pale dapples. Two tassels hang below the saddle. The rider is absent from this version. A new cloth spans the space he occupies in the painting attributed to Dalchand.",
+      "observation": "In these two Jodhpur portraits the horses face opposite ways. Each horse arches its neck and folds one foreleg back towards its chest. Straps pass across the face, breast and rump. A narrow band of orange sits above each hoof.",
+      "sources": [
+        {
+          "key": "marwar-walking-horse",
+          "id": "met65002"
+        },
+        {
+          "key": "marwar-walking-horse-2",
+          "id": "met65003"
+        }
+      ],
+      "sha256": "3de591a083e4063d1790a52af446b1e9438572cf41ea43ece2fb8a4e27550394"
+    },
+    {
+      "key": "studded-bridle",
+      "name": "Studded bridle",
+      "family": "figures",
+      "tradition": "Marwar Miniature Painting",
+      "evidence": "Repeated design",
+      "description": "Two rows of studs follow the cheek of the dark horse. Six openings keep their stagger. A new saddle cloth joins the visible parts of the horse. The tail tapers where the painting cuts it short.",
+      "observation": "In these two Jodhpur portraits the horses face opposite ways. Each horse arches its neck and folds one foreleg back towards its chest. Straps pass across the face, breast and rump. A narrow band of orange sits above each hoof.",
+      "sources": [
+        {
+          "key": "marwar-walking-horse",
+          "id": "met65002"
+        },
+        {
+          "key": "marwar-walking-horse-2",
+          "id": "met65003"
+        }
+      ],
+      "sha256": "1bb09f3b29b241a71db7dc03860df2f79bfb301497a716e1ba2b21f19500cb5b"
+    },
+    {
+      "key": "fan-curtain",
+      "name": "Fan curtain",
+      "family": "built",
+      "tradition": "Awadh Miniature Painting",
+      "evidence": "Related shapes",
+      "description": "Three rows of little fans follow the rise in the blind. Each flower becomes a scalloped shape with a point at its base. Open circles take the place of the purple flowers in the border.",
+      "observation": "A central pull lifts the top edge of both blinds. The Diwali scene has little fans and a vine of curling flowers. In Yusuf and Zulaykha, pointed buds alternate beneath a border of long leaves. The blinds hang alike, but the painted patterns differ.",
+      "sources": [
+        {
+          "key": "lucknow-blind",
+          "id": "1971.82"
+        },
+        {
+          "key": "lucknow-blind-2",
+          "id": "1939.164"
+        }
+      ],
+      "sha256": "5cc170cfce2f0a729820b2a0e2c52e0054e4825c702852ca885e8460a8e9cd8d"
+    },
+    {
+      "key": "looped-blind",
+      "name": "Looped blind",
+      "family": "built",
+      "tradition": "Awadh Miniature Painting",
+      "evidence": "Related shapes",
+      "description": "Three rings suspend the blind. Paired cuts turn the leafy border around the corners. Below, a single open loop and two loose ends recall the gold cord in the painting of Yusuf and Zulaykha.",
+      "observation": "A central pull lifts the top edge of both blinds. The Diwali scene has little fans and a vine of curling flowers. In Yusuf and Zulaykha, pointed buds alternate beneath a border of long leaves. The blinds hang alike, but the painted patterns differ.",
+      "sources": [
+        {
+          "key": "lucknow-blind",
+          "id": "1971.82"
+        },
+        {
+          "key": "lucknow-blind-2",
+          "id": "1939.164"
+        }
+      ],
+      "sha256": "74ff26ce2aef5b7b5c7a6b0dd49c777189cdcdc41ca49676b2c256466f874f87"
+    },
+    {
+      "key": "curled-canopy",
+      "name": "Curled canopy",
+      "family": "built",
+      "tradition": "Bikaner Miniature Painting",
+      "evidence": "Repeated design",
+      "description": "White curls in five rows stand for the blue sprigs in Shri Raga. The top row completes the last curl where the frame cuts it off. A fine gap follows the edge of the roof above the folds.",
+      "observation": "All three paintings show a sloping cloth with a field of small marks, a gold seam and a pleated edge. The slit at the corner of the first canopy appears at the left in Gormalar Ragini. The first and third paintings may belong to the same Diwali series around 1695, so we count them together. The Met painting dates to about 1675.",
+      "sources": [
+        {
+          "key": "bikaner-canopy",
+          "id": "2018.193"
+        },
+        {
+          "key": "bikaner-canopy-2",
+          "id": "met55248"
+        },
+        {
+          "key": "bikaner-canopy-3",
+          "id": "wm-8fb201e6"
+        }
+      ],
+      "sha256": "a9510d0da72ab215183f70d415ef93ab5cca90e7079e2346608ad92569ddb344"
+    },
+    {
+      "key": "forked-canopy",
+      "name": "Forked canopy",
+      "family": "built",
+      "tradition": "Bikaner Miniature Painting",
+      "evidence": "Repeated design",
+      "description": "Two tips of ink echo the surviving gold marks in Khambhavati Ragini. The four rows are a new arrangement. A break in the second row recalls the worn places in the painted cloth.",
+      "observation": "All three paintings show a sloping cloth with a field of small marks, a gold seam and a pleated edge. The slit at the corner of the first canopy appears at the left in Gormalar Ragini. The first and third paintings may belong to the same Diwali series around 1695, so we count them together. The Met painting dates to about 1675.",
+      "sources": [
+        {
+          "key": "bikaner-canopy",
+          "id": "2018.193"
+        },
+        {
+          "key": "bikaner-canopy-2",
+          "id": "met55248"
+        },
+        {
+          "key": "bikaner-canopy-3",
+          "id": "wm-8fb201e6"
+        }
+      ],
+      "sha256": "e4516be5fca25bcaeea669936534d0b5782d5e25dfa6c179bdd62213b9ff269d"
+    },
+    {
+      "key": "turning-star",
+      "name": "Turning star",
+      "family": "pattern",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "Six rounded points lean to the right. The ring and dot in the middle recall the green knot. Six beads between the points condense the many short stitches at the edge.",
+      "observation": "On both dresses each point encloses a pale dot. A ring of twelve three-part sprays sits outside the star. On the green dress, the selected star lies to the left of the medallion. On the yellow one it sits in the opening of a crescent. Cleveland gives the origin of the green dress as possibly Kutch.",
+      "sources": [
+        {
+          "key": "kutch-sprig-star",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-sprig-star-2",
+          "id": "1916.1469"
+        }
+      ],
+      "sha256": "c1fefb7d395b59a027e33fa84048b04fd4e7698e17806a426141503fe422d396"
+    },
+    {
+      "key": "upright-star",
+      "name": "Upright star",
+      "family": "pattern",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "The dark point on the yellow dress faces almost straight up. Its neighbours curve into a six-sided opening around the knot. The ink drawing keeps that knot a little to the left.",
+      "observation": "On both dresses each point encloses a pale dot. A ring of twelve three-part sprays sits outside the star. On the green dress, the selected star lies to the left of the medallion. On the yellow one it sits in the opening of a crescent. Cleveland gives the origin of the green dress as possibly Kutch.",
+      "sources": [
+        {
+          "key": "kutch-sprig-star",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-sprig-star-2",
+          "id": "1916.1469"
+        }
+      ],
+      "sha256": "661c2d52062867710eb296fbd51837e3ad8bbe658f4d2e6271e399527fe6471a"
+    },
+    {
+      "key": "leaf-crescent",
+      "name": "Leaf crescent",
+      "family": "dress",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "Seventeen small leaves sit in the gaps between eighteen teeth. Two shorter rows of leaves cut into the dark crescent. The little sprays on the outside drop away to give the teeth room.",
+      "observation": "A ring of sixteen crossed discs opens above a star. Below it, two chains of leaves follow the bend of a crescent around an eight-spoked wheel. Along the outside edge, small leaves alternate with triangles on the green dress alone. Cleveland describes the green dress as possibly from Kutch.",
+      "sources": [
+        {
+          "key": "kutch-crescent-pendant",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-crescent-pendant-2",
+          "id": "1916.1469"
+        }
+      ],
+      "sha256": "fa7fd158f7d48d67a5a5e5681f3f8ac9d055b7e54c80f1cfb475bae27c43daf7"
+    },
+    {
+      "key": "stepped-crescent",
+      "name": "Stepped crescent",
+      "family": "dress",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "The yellow dress has sixteen teeth. The leaves stand clear of the zigzag and the broad wheel sits just below a star. The ink version keeps the two leaf rows and leaves out the fine sprays.",
+      "observation": "A ring of sixteen crossed discs opens above a star. Below it, two chains of leaves follow the bend of a crescent around an eight-spoked wheel. Along the outside edge, small leaves alternate with triangles on the green dress alone. Cleveland describes the green dress as possibly from Kutch.",
+      "sources": [
+        {
+          "key": "kutch-crescent-pendant",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-crescent-pendant-2",
+          "id": "1916.1469"
+        }
+      ],
+      "sha256": "4f9fab67b477d81379c9ec42b7e894534e203d1a5d5315f3e34fd60082162151"
+    },
+    {
+      "key": "hooked-fans",
+      "name": "Hooked fans",
+      "family": "bands",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "The stem curls into a hook beside each flower. The discs exchange light and dark from left to right. A narrow space separates each bud from the fan that cups it.",
+      "observation": "Follow the hem from left to right. A pale ring gives way to a dark fan, then a red fan and a red ring. The fan on the left opens down and the other opens up. Two of the four leaves share a stem that crosses the one between the fans. Cleveland describes the first dress as possibly from Kutch.",
+      "sources": [
+        {
+          "key": "kutch-fan-hem",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-fan-hem-2",
+          "id": "1917.1071"
+        }
+      ],
+      "sha256": "74bb55f046e2ebbaa897b468248e79e9a3134cb6ae573551a2946b913e8bcc42"
+    },
+    {
+      "key": "slanting-fans",
+      "name": "Slanting fans",
+      "family": "bands",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "The rings lean at different angles. Each bud joins its fan and leaves a small opening. A round hole in the lower leaf picks up a small inward turn in its stitched edge.",
+      "observation": "Follow the hem from left to right. A pale ring gives way to a dark fan, then a red fan and a red ring. The fan on the left opens down and the other opens up. Two of the four leaves share a stem that crosses the one between the fans. Cleveland describes the first dress as possibly from Kutch.",
+      "sources": [
+        {
+          "key": "kutch-fan-hem",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-fan-hem-2",
+          "id": "1917.1071"
+        }
+      ],
+      "sha256": "2bc014902d3289d1fe3cd3648be2abcb3fb20506ac0307c532b0460a6e9bae6a"
+    },
+    {
+      "key": "flowered-yoke",
+      "name": "Flowered yoke",
+      "family": "dress",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "The flower sits over a cross of leaves. A small three-part fan opens in each of five scallops. Thirty-seven openings give the mirror band a new spacing. The dress has more mirrors than the drawing.",
+      "observation": "On three dresses a row of mirrors follows five lobes around the embroidery. A small fan opens inside each curve. On the red dress the lowest fan has seven gold petals. The museum gives the second dress a tentative attribution to Kutch.",
+      "sources": [
+        {
+          "key": "kutch-yoke",
+          "id": "1917.1071"
+        },
+        {
+          "key": "kutch-yoke-3",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-yoke-4",
+          "id": "1917.1068"
+        }
+      ],
+      "sha256": "f01561c87b31ff05ad90e0d74bd72f4ee1defaba69ce311e3211a918b9e1bc31"
+    },
+    {
+      "key": "wheel-yoke",
+      "name": "Wheel yoke",
+      "family": "dress",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "Ten dots circle an eight-pointed centre. The seven petals on the lowest fan of the red dress repeat in all five fans here. A point sits at each turn in the rim.",
+      "observation": "On three dresses a row of mirrors follows five lobes around the embroidery. A small fan opens inside each curve. On the red dress the lowest fan has seven gold petals. The museum gives the second dress a tentative attribution to Kutch.",
+      "sources": [
+        {
+          "key": "kutch-yoke",
+          "id": "1917.1071"
+        },
+        {
+          "key": "kutch-yoke-3",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-yoke-4",
+          "id": "1917.1068"
+        }
+      ],
+      "sha256": "79c9c09448074dbe7efd0596af128db237393c309b25c766fd626c1c99f1ea12"
+    },
+    {
+      "key": "beaded-peaks",
+      "name": "Beaded peaks",
+      "family": "bands",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "A narrow loop rises through each arch. The almond on the left is solid and the other has a slit. A loose dot sits beneath each almond. Both peaks lean slightly to one side.",
+      "observation": "Find the narrow band just above the hem on each dress. Four sprigs rise over a red peak, a hanging almond, a pale peak and a second almond. Below, every other link sends a loop into a peak. A pair of pale stitches marks each crossing. Cleveland describes the first dress as possibly from Kutch.",
+      "sources": [
+        {
+          "key": "kutch-tent-border",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-tent-border-2",
+          "id": "1917.1071"
+        }
+      ],
+      "sha256": "2ad1248af604635bf0fc892fd9c15e010347703a6cbcba2dc1ab01af9d22b682"
+    },
+    {
+      "key": "hooked-almond",
+      "name": "Hooked almond",
+      "family": "bands",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "Both loops become circles. The right almond narrows to a hook. The row of four sprigs keeps the rhythm of the cloth. Ten dots flank the crossings of the chain.",
+      "observation": "Find the narrow band just above the hem on each dress. Four sprigs rise over a red peak, a hanging almond, a pale peak and a second almond. Below, every other link sends a loop into a peak. A pair of pale stitches marks each crossing. Cleveland describes the first dress as possibly from Kutch.",
+      "sources": [
+        {
+          "key": "kutch-tent-border",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-tent-border-2",
+          "id": "1917.1071"
+        }
+      ],
+      "sha256": "aaef5c7052381c710c6fdf4f17db4ecc132c6f55f4783cf7c14840d87a50275f"
+    },
+    {
+      "key": "canopy-light",
+      "name": "Canopy light",
+      "family": "pattern",
+      "tradition": "Mughal Miniature Painting",
+      "evidence": "Related shapes",
+      "description": "An open arch takes the place of the disc. Two unequal runs of tapered rays leave a wide interval just left of the top. The painted pole becomes a strip of bare paper.",
+      "observation": "The rays start at the edge of a disc. A pole divides them above Jahangir. A pale crescent borders the disc behind Shah Jahan. Behind Alamgir, two thin gold lines run inside the rim. Cleveland identifies only the Shah Jahan portrait with the Late Shah Jahan Album. We count the two portraits from around 1650 together here and compare them with the later portrait of Alamgir.",
+      "sources": [
+        {
+          "key": "mughal-halo",
+          "id": "2013.329.a"
+        },
+        {
+          "key": "mughal-halo-2",
+          "id": "2013.328"
+        },
+        {
+          "key": "mughal-halo-3",
+          "id": "1944.498"
+        }
+      ],
+      "sha256": "f1b7dac2627a48a2688aaeff31787c1cf65749ab5f511d50a00ecdea5ab1a765"
+    },
+    {
+      "key": "twin-rim",
+      "name": "Twin rim",
+      "family": "pattern",
+      "tradition": "Mughal Miniature Painting",
+      "evidence": "Related shapes",
+      "description": "Two long crescents cut into the lower rim. The round opening sits higher to make room for them. Thirty-seven blunt rays stop short of the base.",
+      "observation": "The rays start at the edge of a disc. A pole divides them above Jahangir. A pale crescent borders the disc behind Shah Jahan. Behind Alamgir, two thin gold lines run inside the rim. Cleveland identifies only the Shah Jahan portrait with the Late Shah Jahan Album. We count the two portraits from around 1650 together here and compare them with the later portrait of Alamgir.",
+      "sources": [
+        {
+          "key": "mughal-halo",
+          "id": "2013.329.a"
+        },
+        {
+          "key": "mughal-halo-2",
+          "id": "2013.328"
+        },
+        {
+          "key": "mughal-halo-3",
+          "id": "1944.498"
+        }
+      ],
+      "sha256": "e3e6d03b6b4dbd285eb71bfe85f57b91ab086ac02cc6ed96d926cec7db3500d2"
+    },
+    {
+      "key": "dotted-spray",
+      "name": "Dotted spray",
+      "family": "plants",
+      "tradition": "Delhi Meenakari",
+      "evidence": "Repeated design",
+      "description": "Ten dots sit in the open spaces between three flowers and thirteen small leaves. I paired the dots across the stem and left two gaps where the gold breaks on the first pendant.",
+      "observation": "Three red flowers rise between two curved leaves on the backs of both pendants. The upright flower has four rounded lobes on the first pendant. Those on the second are narrower, with pointed side lobes. Blue dots are clear only on the first.",
+      "sources": [
+        {
+          "key": "delhi-enamel-plant",
+          "id": "1916.264-back"
+        },
+        {
+          "key": "delhi-enamel-plant-2",
+          "id": "1916.287-back"
+        }
+      ],
+      "sha256": "d6ed3e07af5911e42121c5a324dceb7e9b30942feb50bc264d9b31a732600cd8"
+    },
+    {
+      "key": "sixteen-drops",
+      "name": "Sixteen drops",
+      "family": "plants",
+      "tradition": "Delhi Meenakari",
+      "evidence": "Repeated design",
+      "description": "The four green drops on the second pendant become solid ink. The twelve red ones each have an opening. A single slit in each flower stands for the fine engraving in the enamel.",
+      "observation": "Three red flowers rise between two curved leaves on the backs of both pendants. The upright flower has four rounded lobes on the first pendant. Those on the second are narrower, with pointed side lobes. Blue dots are clear only on the first.",
+      "sources": [
+        {
+          "key": "delhi-enamel-plant",
+          "id": "1916.264-back"
+        },
+        {
+          "key": "delhi-enamel-plant-2",
+          "id": "1916.287-back"
+        }
+      ],
+      "sha256": "1fe12a3db88c7bf805dd45c051171734e56f6ee07bea11dcb93cbc4590a09fd0"
+    },
+    {
+      "key": "inward-four",
+      "name": "Inward four",
+      "family": "plants",
+      "tradition": "Meenakari Enamel Work",
+      "evidence": "Repeated design",
+      "description": "On the pendant, the four corner flowers turn towards the birds. I turned one bloom through four quarter turns, kept two leaves beside each point and left the centre open.",
+      "observation": "In each Jaipur piece, four rounded petals flank one long point. The two jewels came from the same bequest and may form a set, so we count them together. The inkstand gives us a second example. Turn the flowers to see how the long petal changes direction.",
+      "sources": [
+        {
+          "key": "meena-long-petal",
+          "id": "1966.515.a-back"
+        },
+        {
+          "key": "meena-long-petal-2",
+          "id": "1966.516-back"
+        },
+        {
+          "key": "meena-long-petal-3",
+          "id": "1916.439-below"
+        }
+      ],
+      "sha256": "7b9c1fc28d845106409e293a6746aa0f9b08f8068ced8586573d8a10978c0466"
+    },
+    {
+      "key": "bending-pair",
+      "name": "Bending pair",
+      "family": "plants",
+      "tradition": "Meenakari Enamel Work",
+      "evidence": "Repeated design",
+      "description": "On the bracelet, two corner flowers curve towards a red bud. I reflected one of them, cut a narrow channel along each bend and kept the two leaves above. Compare flowers 6 and 12 below.",
+      "observation": "In each Jaipur piece, four rounded petals flank one long point. The two jewels came from the same bequest and may form a set, so we count them together. The inkstand gives us a second example. Turn the flowers to see how the long petal changes direction.",
+      "sources": [
+        {
+          "key": "meena-long-petal",
+          "id": "1966.515.a-back"
+        },
+        {
+          "key": "meena-long-petal-2",
+          "id": "1966.516-back"
+        },
+        {
+          "key": "meena-long-petal-3",
+          "id": "1916.439-below"
+        }
+      ],
+      "sha256": "1326696a983b733eb9806ea7e412bc35164332f8e69d0ad7db7882b7ba87b7f4"
+    },
+    {
+      "key": "long-petal",
+      "name": "Long petal",
+      "family": "plants",
+      "tradition": "Meenakari Enamel Work",
+      "evidence": "Repeated design",
+      "description": "Two channels cut through the petal at upper left. Their angle comes from the fine marks visible in the enamel on the underside of the inkstand. I kept the long point off centre.",
+      "observation": "In each Jaipur piece, four rounded petals flank one long point. The two jewels came from the same bequest and may form a set, so we count them together. The inkstand gives us a second example. Turn the flowers to see how the long petal changes direction.",
+      "sources": [
+        {
+          "key": "meena-long-petal",
+          "id": "1966.515.a-back"
+        },
+        {
+          "key": "meena-long-petal-2",
+          "id": "1966.516-back"
+        },
+        {
+          "key": "meena-long-petal-3",
+          "id": "1916.439-below"
+        }
+      ],
+      "sha256": "9cb56efe22ac540dbfae5ce30ee41b3677f33c5e8ba6badc10c98bb3932e6189"
+    },
+    {
+      "key": "hanging-iris",
+      "name": "Hanging iris",
+      "family": "plants",
+      "tradition": "Bidriware",
+      "evidence": "Repeated design",
+      "description": "I let the bell lean with the curve of the vessel. The small petals sit clear of the tips. Five separate pieces leave an open channel from the crown to the scalloped edge.",
+      "observation": "The bell curves back on both sides, with a small wing above each tip. A tongue hangs between the arms. A separate scalloped petal cups it from below. These are close views of the lower flower on the same two Bidri vessels as the full plants.",
+      "sources": [
+        {
+          "key": "bidri-iris",
+          "id": "met453243"
+        },
+        {
+          "key": "bidri-iris-2",
+          "id": "wm-5e5a4a4c"
+        }
+      ],
+      "sha256": "e58cb9490b30c6ac0debcbde9b8f92696b4de26b8405536413ce3cbf867b472b"
+    },
+    {
+      "key": "double-stem",
+      "name": "Double stem",
+      "family": "plants",
+      "tradition": "Bidriware",
+      "evidence": "Repeated design",
+      "description": "I kept both flowers, the bud and the three long leaves. Two lines carry each bloom. I reduced the returning stem to one stroke where it crosses the lower loop and kept the fan of leaves at the foot of the Met plant.",
+      "observation": "Three long leaves rise from a narrow sheath. Paired lines sweep behind the leaves towards a bud and two flowers. On both vessels the larger flower hangs on the right. The Met vessel has brass inlay. The Berlin vessel combines silver and brass, with empty channels where inlay is missing.",
+      "sources": [
+        {
+          "key": "bidri-iris-plant",
+          "id": "met453243"
+        },
+        {
+          "key": "bidri-iris-plant-2",
+          "id": "wm-5e5a4a4c"
+        }
+      ],
+      "sha256": "0f6c8196c2371a3867bf54d577b5966697b8c501410844e1e26761fec11e0dff"
+    },
+    {
+      "key": "falling-strokes",
+      "name": "Falling strokes",
+      "family": "built",
+      "tradition": "Bikaner Miniature Painting",
+      "evidence": "Repeated design",
+      "description": "The wide roof in Gormalar Ragini carries 46 visible marks. I turned the long ones into curved cuts and the short ones into seeds. The opening below the seam keeps the two edges of the cloth apart.",
+      "observation": "All three paintings show a sloping cloth with a field of small marks, a gold seam and a pleated edge. The slit at the corner of the first canopy appears at the left in Gormalar Ragini. The first and third paintings may belong to the same Diwali series around 1695, so we count them together. The Met painting dates to about 1675.",
+      "sources": [
+        {
+          "key": "bikaner-canopy",
+          "id": "2018.193"
+        },
+        {
+          "key": "bikaner-canopy-2",
+          "id": "met55248"
+        },
+        {
+          "key": "bikaner-canopy-3",
+          "id": "wm-8fb201e6"
+        }
+      ],
+      "sha256": "8f7449cf3d8e66693301b2b2cd723b100d7dfe3dc704153fc147575b83646393"
+    },
+    {
+      "key": "silver-leaf",
+      "name": "Silver leaf",
+      "family": "plants",
+      "tradition": "Bidriware",
+      "evidence": "Repeated design",
+      "description": "I took the first leaf on the plate and drew its five tips in one sweep. The long tip leans further than its neighbours. The dark opening has two sharp ends.",
+      "observation": "The silver leaves open towards one side. Most have a dark cut just above the foot. A ladder runs above and below the row on the basin and the plate. Only one borders this row on the tray, shown here after half a turn.",
+      "sources": [
+        {
+          "key": "bidri-leaf-border",
+          "id": "met447089"
+        },
+        {
+          "key": "bidri-leaf-border-2",
+          "id": "wm-4878afa9"
+        },
+        {
+          "key": "bidri-leaf-border-3",
+          "id": "wm-b837cf72"
+        }
+      ],
+      "sha256": "1979d13c55f0eef3dda715dcb25a11d8ab0d0a80f8692efff7739453463ad84c"
+    },
+    {
+      "key": "ladder-leaves",
+      "name": "Ladder leaves",
+      "family": "bands",
+      "tradition": "Bidriware",
+      "evidence": "Repeated design",
+      "description": "I used the single ladder on the tray. Three leaves sit above eleven equal openings. The heel of each leaf falls between rungs in a different place.",
+      "observation": "The silver leaves open towards one side. Most have a dark cut just above the foot. A ladder runs above and below the row on the basin and the plate. Only one borders this row on the tray, shown here after half a turn.",
+      "sources": [
+        {
+          "key": "bidri-leaf-border",
+          "id": "met447089"
+        },
+        {
+          "key": "bidri-leaf-border-2",
+          "id": "wm-4878afa9"
+        },
+        {
+          "key": "bidri-leaf-border-3",
+          "id": "wm-b837cf72"
+        }
+      ],
+      "sha256": "6427f0e13252411e30c1b47d4c4ec18d6b899f19305e73406b742d17c541fc90"
+    },
+    {
+      "key": "silver-rim",
+      "name": "Silver rim",
+      "family": "bands",
+      "tradition": "Bidriware",
+      "evidence": "Repeated design",
+      "description": "I turned the two ladder lines into circles. Ten leaves lean clockwise. Each spans three outer openings and two inner ones. I chose those counts for this ring.",
+      "observation": "The silver leaves open towards one side. Most have a dark cut just above the foot. A ladder runs above and below the row on the basin and the plate. Only one borders this row on the tray, shown here after half a turn.",
+      "sources": [
+        {
+          "key": "bidri-leaf-border",
+          "id": "met447089"
+        },
+        {
+          "key": "bidri-leaf-border-2",
+          "id": "wm-4878afa9"
+        },
+        {
+          "key": "bidri-leaf-border-3",
+          "id": "wm-b837cf72"
+        }
+      ],
+      "sha256": "5ec959cbd5f678acec71120ff7907e22aa42690962be00ad8a1252b71274965c"
+    },
+    {
+      "key": "three-lobes",
+      "name": "Three lobes",
+      "family": "plants",
+      "tradition": "Meenakari Enamel Work",
+      "evidence": "Repeated design",
+      "description": "I kept the downturned point on the pendant. Three lines beneath the enamel become narrow openings, one leading into each lobe.",
+      "observation": "On the back of the pendant and at the right of the horse’s base, three red lobes surround one long point. It faces left, opposite the middle lobe. A bird stands beside each flower. The birds differ in pose and plumage.",
+      "sources": [
+        {
+          "key": "meena-three-petal",
+          "id": "1966.515.a-back"
+        },
+        {
+          "key": "meena-three-petal-3",
+          "id": "wm-a52056e8"
+        }
+      ],
+      "sha256": "778968aa5f6d3031372c9c8ac526b7ab833423d9d4bd94ce3e41d29b22630c20"
+    },
+    {
+      "key": "end-sprig",
+      "name": "End sprig",
+      "family": "plants",
+      "tradition": "Meenakari Enamel Work",
+      "evidence": "Repeated design",
+      "description": "I followed the flower at the right end of the horse’s base. I kept the long point between two pairs of leaves and widened the gaps between the four leaves.",
+      "observation": "On the back of the pendant and at the right of the horse’s base, three red lobes surround one long point. It faces left, opposite the middle lobe. A bird stands beside each flower. The birds differ in pose and plumage.",
+      "sources": [
+        {
+          "key": "meena-three-petal",
+          "id": "1966.515.a-back"
+        },
+        {
+          "key": "meena-three-petal-3",
+          "id": "wm-a52056e8"
+        }
+      ],
+      "sha256": "750de6ee22fa76992956363a4f3771079322fa75447fec1da99180c234779faf"
+    },
+    {
+      "key": "lifted-tail",
+      "name": "Lifted tail",
+      "family": "figures",
+      "tradition": "Meenakari Enamel Work",
+      "evidence": "Repeated design",
+      "description": "I used the bird on the pendant to set the space around the flower. The tail lifts clear of the three lobes. One leaf turns towards the foot. The other side of the pendant stays in the source drawing below.",
+      "observation": "On the back of the pendant and at the right of the horse’s base, three red lobes surround one long point. It faces left, opposite the middle lobe. A bird stands beside each flower. The birds differ in pose and plumage.",
+      "sources": [
+        {
+          "key": "meena-three-petal",
+          "id": "1966.515.a-back"
+        },
+        {
+          "key": "meena-three-petal-3",
+          "id": "wm-a52056e8"
+        }
+      ],
+      "sha256": "35ccdcf9c90971a32735c7ec2d2e873b52a7ba30c2e28fac74d57da6a5ed49f4"
+    },
+    {
+      "key": "inner-crescent",
+      "name": "Inner crescent",
+      "family": "pattern",
+      "tradition": "Mughal Miniature Painting",
+      "evidence": "Related shapes",
+      "description": "I opened the two gold lines at the shoulder and widened the inner one to a crescent. The 25 strokes keep their angles from the portrait. I lengthened the two shortest so they survive in a small print.",
+      "observation": "The rays start at the edge of a disc. A pole divides them above Jahangir. A pale crescent borders the disc behind Shah Jahan. Behind Alamgir, two thin gold lines run inside the rim. Cleveland identifies only the Shah Jahan portrait with the Late Shah Jahan Album. We count the two portraits from around 1650 together here and compare them with the later portrait of Alamgir.",
+      "sources": [
+        {
+          "key": "mughal-halo",
+          "id": "2013.329.a"
+        },
+        {
+          "key": "mughal-halo-2",
+          "id": "2013.328"
+        },
+        {
+          "key": "mughal-halo-3",
+          "id": "1944.498"
+        }
+      ],
+      "sha256": "a90cfde43826c15417ee389acc646cdf781d0964f9af12c1edef7b11ee14149e"
+    },
+    {
+      "key": "nine-tips",
+      "name": "Nine tips",
+      "family": "dress",
+      "tradition": "Kalighat Painting",
+      "evidence": "Repeated design",
+      "description": "I drew nine pointed strokes with a notch at the foot of each. The fifth stays small. The sixth lifts away from the rim. A triangle of ink holds the centre of the eye.",
+      "observation": "On five Kalighat paintings, green beads follow a yellow arch. A smaller arch repeats the shape inside a maroon patch. Two scallops meet below it. These five sheets came to Cleveland in one gift. We do not know whether they shared an album.",
+      "sources": [
+        {
+          "key": "kalighat-crest",
+          "id": "2003.165"
+        },
+        {
+          "key": "kalighat-crest-2",
+          "id": "2003.135.b"
+        },
+        {
+          "key": "kalighat-crest-3",
+          "id": "2003.132"
+        },
+        {
+          "key": "kalighat-crest-5",
+          "id": "2003.148"
+        },
+        {
+          "key": "kalighat-crest-6",
+          "id": "2003.169"
+        }
+      ],
+      "sha256": "36a391a7b2bb2079d4f63472f75692bb82f2dec20c05a86dabf14cde34a19ce9"
+    },
+    {
+      "key": "rising-beads",
+      "name": "Rising beads",
+      "family": "dress",
+      "tradition": "Kalighat Painting",
+      "evidence": "Repeated design",
+      "description": "The second arch rises steeply. I kept its thirteen beads and the long descent on the left. Two white openings pick out the curves around the dark centre.",
+      "observation": "On five Kalighat paintings, green beads follow a yellow arch. A smaller arch repeats the shape inside a maroon patch. Two scallops meet below it. These five sheets came to Cleveland in one gift. We do not know whether they shared an album.",
+      "sources": [
+        {
+          "key": "kalighat-crest",
+          "id": "2003.165"
+        },
+        {
+          "key": "kalighat-crest-2",
+          "id": "2003.135.b"
+        },
+        {
+          "key": "kalighat-crest-3",
+          "id": "2003.132"
+        },
+        {
+          "key": "kalighat-crest-5",
+          "id": "2003.148"
+        },
+        {
+          "key": "kalighat-crest-6",
+          "id": "2003.169"
+        }
+      ],
+      "sha256": "d219157511f88d1e0a5749ac72e61b6a79679d522de0b7288caabb26fc301959"
+    },
+    {
+      "key": "double-point",
+      "name": "Double point",
+      "family": "dress",
+      "tradition": "Kalighat Painting",
+      "evidence": "Repeated design",
+      "description": "The third arch has two low points, one inside the other. I moved both to the left of centre and gave each of the eight outer strokes a curved side.",
+      "observation": "On five Kalighat paintings, green beads follow a yellow arch. A smaller arch repeats the shape inside a maroon patch. Two scallops meet below it. These five sheets came to Cleveland in one gift. We do not know whether they shared an album.",
+      "sources": [
+        {
+          "key": "kalighat-crest",
+          "id": "2003.165"
+        },
+        {
+          "key": "kalighat-crest-2",
+          "id": "2003.135.b"
+        },
+        {
+          "key": "kalighat-crest-3",
+          "id": "2003.132"
+        },
+        {
+          "key": "kalighat-crest-5",
+          "id": "2003.148"
+        },
+        {
+          "key": "kalighat-crest-6",
+          "id": "2003.169"
+        }
+      ],
+      "sha256": "11c73595ebdaf000152cabd2bafec37c57c5554c03c1523e1aceb6619256e907"
+    },
+    {
+      "key": "seventeen-beads",
+      "name": "Seventeen beads",
+      "family": "dress",
+      "tradition": "Kalighat Painting",
+      "evidence": "Repeated design",
+      "description": "The fourth ornament has seventeen beads. I kept the pale centre of the last one and separated the top curve, the eye and the lower scallops with two bands of white.",
+      "observation": "On five Kalighat paintings, green beads follow a yellow arch. A smaller arch repeats the shape inside a maroon patch. Two scallops meet below it. These five sheets came to Cleveland in one gift. We do not know whether they shared an album.",
+      "sources": [
+        {
+          "key": "kalighat-crest",
+          "id": "2003.165"
+        },
+        {
+          "key": "kalighat-crest-2",
+          "id": "2003.135.b"
+        },
+        {
+          "key": "kalighat-crest-3",
+          "id": "2003.132"
+        },
+        {
+          "key": "kalighat-crest-5",
+          "id": "2003.148"
+        },
+        {
+          "key": "kalighat-crest-6",
+          "id": "2003.169"
+        }
+      ],
+      "sha256": "cd582324c39eb640e7b81f6ce300469415c3242e6a0ce043f4bb5aeed6cc405c"
+    },
+    {
+      "key": "ring-clasp",
+      "name": "Ring clasp",
+      "family": "dress",
+      "tradition": "Kalighat Painting",
+      "evidence": "Repeated design",
+      "description": "On the fifth ornament a ring takes the place of the lower point. I lifted the ring clear of the arch and kept the short row of squared strokes on the right.",
+      "observation": "On five Kalighat paintings, green beads follow a yellow arch. A smaller arch repeats the shape inside a maroon patch. Two scallops meet below it. These five sheets came to Cleveland in one gift. We do not know whether they shared an album.",
+      "sources": [
+        {
+          "key": "kalighat-crest",
+          "id": "2003.165"
+        },
+        {
+          "key": "kalighat-crest-2",
+          "id": "2003.135.b"
+        },
+        {
+          "key": "kalighat-crest-3",
+          "id": "2003.132"
+        },
+        {
+          "key": "kalighat-crest-5",
+          "id": "2003.148"
+        },
+        {
+          "key": "kalighat-crest-6",
+          "id": "2003.169"
+        }
+      ],
+      "sha256": "4776290a3a6843ae2dce73bdb491a371cc7b4be26a144a038b4cd69fda0a3045"
+    },
+    {
+      "key": "open-fan",
+      "name": "Open fan",
+      "family": "plants",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "I turned the stem upright and stopped just above the knot. Each petal has a long opening where the thread doubles back. The high left petal keeps its extra reach.",
+      "observation": "Seven petals spread from one knot. Follow the stem up between two mirror settings and look for the pale fringe around each. On three garments a simpler fan flanks each side of the arch. The other three show several arches in a row. On the red aba the row begins at a bend. Cleveland places five dresses in Kachchh, Gujarat, and gives Kutch as a possible origin for the Jat dress.",
+      "sources": [
+        {
+          "key": "kutch-fan-flower",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-fan-flower-2",
+          "id": "1917.1070"
+        },
+        {
+          "key": "kutch-fan-flower-3",
+          "id": "1917.1071"
+        },
+        {
+          "key": "kutch-fan-flower-4",
+          "id": "1917.1068"
+        },
+        {
+          "key": "kutch-fan-flower-5",
+          "id": "1917.1069"
+        },
+        {
+          "key": "kutch-fan-flower-6",
+          "id": "1916.1469"
+        }
+      ],
+      "sha256": "2f1ac910db9ff94a5b46994e6aef2751f62c6ae2f6bcbdae8c377def9383ad41"
+    },
+    {
+      "key": "two-settings",
+      "name": "Two settings",
+      "family": "dress",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "I drew the two halves of the arch at different heights. The dot on the left and the larger opening on the right follow the contrast on the choli. I grouped the fringe into short, separate strokes.",
+      "observation": "Seven petals spread from one knot. Follow the stem up between two mirror settings and look for the pale fringe around each. On three garments a simpler fan flanks each side of the arch. The other three show several arches in a row. On the red aba the row begins at a bend. Cleveland places five dresses in Kachchh, Gujarat, and gives Kutch as a possible origin for the Jat dress.",
+      "sources": [
+        {
+          "key": "kutch-fan-flower",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-fan-flower-2",
+          "id": "1917.1070"
+        },
+        {
+          "key": "kutch-fan-flower-3",
+          "id": "1917.1071"
+        },
+        {
+          "key": "kutch-fan-flower-4",
+          "id": "1917.1068"
+        },
+        {
+          "key": "kutch-fan-flower-5",
+          "id": "1917.1069"
+        },
+        {
+          "key": "kutch-fan-flower-6",
+          "id": "1916.1469"
+        }
+      ],
+      "sha256": "9793d59a338cebe10e819ebe2c625b182fc5e79aa1b917a4477c2580f54014ab"
+    },
+    {
+      "key": "thread-crossing",
+      "name": "Thread crossing",
+      "family": "plants",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "I kept the short tip beyond the fringe and the long slant of the flower. One mirror becomes a wedge of white space, the other a small circle.",
+      "observation": "Seven petals spread from one knot. Follow the stem up between two mirror settings and look for the pale fringe around each. On three garments a simpler fan flanks each side of the arch. The other three show several arches in a row. On the red aba the row begins at a bend. Cleveland places five dresses in Kachchh, Gujarat, and gives Kutch as a possible origin for the Jat dress.",
+      "sources": [
+        {
+          "key": "kutch-fan-flower",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-fan-flower-2",
+          "id": "1917.1070"
+        },
+        {
+          "key": "kutch-fan-flower-3",
+          "id": "1917.1071"
+        },
+        {
+          "key": "kutch-fan-flower-4",
+          "id": "1917.1068"
+        },
+        {
+          "key": "kutch-fan-flower-5",
+          "id": "1917.1069"
+        },
+        {
+          "key": "kutch-fan-flower-6",
+          "id": "1916.1469"
+        }
+      ],
+      "sha256": "31f2f3d455f58998aa8a49520b8913820fd71d1d9afb5a86f1b641ee87d5c121"
+    },
+    {
+      "key": "satin-fan",
+      "name": "Satin fan",
+      "family": "plants",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "I opened a square in the middle of the flower and carried that light through all seven petals. Two long arcs take the place of the fringe on the red dress.",
+      "observation": "Seven petals spread from one knot. Follow the stem up between two mirror settings and look for the pale fringe around each. On three garments a simpler fan flanks each side of the arch. The other three show several arches in a row. On the red aba the row begins at a bend. Cleveland places five dresses in Kachchh, Gujarat, and gives Kutch as a possible origin for the Jat dress.",
+      "sources": [
+        {
+          "key": "kutch-fan-flower",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-fan-flower-2",
+          "id": "1917.1070"
+        },
+        {
+          "key": "kutch-fan-flower-3",
+          "id": "1917.1071"
+        },
+        {
+          "key": "kutch-fan-flower-4",
+          "id": "1917.1068"
+        },
+        {
+          "key": "kutch-fan-flower-5",
+          "id": "1917.1069"
+        },
+        {
+          "key": "kutch-fan-flower-6",
+          "id": "1916.1469"
+        }
+      ],
+      "sha256": "807be6afa1d152cdf47ac02782c4d61a348428de12cb5c06ff377ebcfb594bbf"
+    },
+    {
+      "key": "three-arches",
+      "name": "Three arches",
+      "family": "bands",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "The neighbours of the gold flower also have arches. I turned the row horizontal and kept a pointed mirror between each pair of four-way joins. The spacing is regular in this drawing.",
+      "observation": "Seven petals spread from one knot. Follow the stem up between two mirror settings and look for the pale fringe around each. On three garments a simpler fan flanks each side of the arch. The other three show several arches in a row. On the red aba the row begins at a bend. Cleveland places five dresses in Kachchh, Gujarat, and gives Kutch as a possible origin for the Jat dress.",
+      "sources": [
+        {
+          "key": "kutch-fan-flower",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-fan-flower-2",
+          "id": "1917.1070"
+        },
+        {
+          "key": "kutch-fan-flower-3",
+          "id": "1917.1071"
+        },
+        {
+          "key": "kutch-fan-flower-4",
+          "id": "1917.1068"
+        },
+        {
+          "key": "kutch-fan-flower-5",
+          "id": "1917.1069"
+        },
+        {
+          "key": "kutch-fan-flower-6",
+          "id": "1916.1469"
+        }
+      ],
+      "sha256": "4f79ad699633db12764234d9a4e5c411395b2d31cfbc68e3866506502430cd23"
+    },
+    {
+      "key": "alternate-fans",
+      "name": "Alternate fans",
+      "family": "bands",
+      "tradition": "Gujarat embroidery",
+      "evidence": "Repeated design",
+      "description": "On the yellow dress the pale flower sits between two red fans with plain stems. I kept all three, opened a gap above the middle fan and let its seven petals stand apart.",
+      "observation": "Seven petals spread from one knot. Follow the stem up between two mirror settings and look for the pale fringe around each. On three garments a simpler fan flanks each side of the arch. The other three show several arches in a row. On the red aba the row begins at a bend. Cleveland places five dresses in Kachchh, Gujarat, and gives Kutch as a possible origin for the Jat dress.",
+      "sources": [
+        {
+          "key": "kutch-fan-flower",
+          "id": "1916.1467"
+        },
+        {
+          "key": "kutch-fan-flower-2",
+          "id": "1917.1070"
+        },
+        {
+          "key": "kutch-fan-flower-3",
+          "id": "1917.1071"
+        },
+        {
+          "key": "kutch-fan-flower-4",
+          "id": "1917.1068"
+        },
+        {
+          "key": "kutch-fan-flower-5",
+          "id": "1917.1069"
+        },
+        {
+          "key": "kutch-fan-flower-6",
+          "id": "1916.1469"
+        }
+      ],
+      "sha256": "9fd78f3a4682b877c0346df2a03ac82740e7a5d8843e68d148e2bfba820c433f"
+    },
+    {
+      "key": "outward-tips",
+      "name": "Outward tips",
+      "family": "dress",
+      "tradition": "Kutch Embroidery",
+      "evidence": "Repeated design",
+      "description": "A turn of the thread leaves a short stroke under the left tip. I took that stroke and the loose one above it from the green sleeve. Three openings let the paper show through the wider stems.",
+      "observation": "Look along the sleeve. A gold fork sits between two mirrors, its three stems rising from a curved base. The outer tips bend away from the middle. On the teal dress the whole row leans to one side.",
+      "sources": [
+        {
+          "key": "kutch-trident",
+          "id": "1917.1069"
+        },
+        {
+          "key": "kutch-trident-2",
+          "id": "1917.1071"
+        },
+        {
+          "key": "kutch-trident-3",
+          "id": "1917.1068"
+        }
+      ],
+      "sha256": "43abcebe2408037318e9e72d8e9da79f469af87f310c60fcddd275f18fc2f3df"
+    },
+    {
+      "key": "offset-mirrors",
+      "name": "Offset mirrors",
+      "family": "bands",
+      "tradition": "Kutch Embroidery",
+      "evidence": "Repeated design",
+      "description": "I kept the lower mirror to the right of the upper one. The top opening is smaller, as on the teal sleeve. I drew fewer stitches around both to keep them separate at the size of a tag.",
+      "observation": "Look along the sleeve. A gold fork sits between two mirrors, its three stems rising from a curved base. The outer tips bend away from the middle. On the teal dress the whole row leans to one side.",
+      "sources": [
+        {
+          "key": "kutch-trident",
+          "id": "1917.1069"
+        },
+        {
+          "key": "kutch-trident-2",
+          "id": "1917.1071"
+        },
+        {
+          "key": "kutch-trident-3",
+          "id": "1917.1068"
+        }
+      ],
+      "sha256": "cadf16315c6f28fcb323fec7f38f54e3ba1d2dedd6f9a63fa760c3c373e4bb8f"
+    },
+    {
+      "key": "thread-ties",
+      "name": "Thread ties",
+      "family": "dress",
+      "tradition": "Kutch Embroidery",
+      "evidence": "Repeated design",
+      "description": "I turned the three pale bands into cuts across the gold. They sit at different heights. A small opening low in the curve keeps the place of the white knot on the red sleeve.",
+      "observation": "Look along the sleeve. A gold fork sits between two mirrors, its three stems rising from a curved base. The outer tips bend away from the middle. On the teal dress the whole row leans to one side.",
+      "sources": [
+        {
+          "key": "kutch-trident",
+          "id": "1917.1069"
+        },
+        {
+          "key": "kutch-trident-2",
+          "id": "1917.1071"
+        },
+        {
+          "key": "kutch-trident-3",
+          "id": "1917.1068"
+        }
+      ],
+      "sha256": "843d488b1faa6fe149f694514eb4bbea646bf98eca4353ce105354fe894a09a1"
+    },
+    {
+      "key": "disc-and-drop",
+      "name": "Disc and drop",
+      "family": "dress",
+      "tradition": "Pahari · Basohli manuscripts",
+      "evidence": "Repeated design",
+      "description": "I took the front point from Muchukunda’s crown. Four smaller openings circle the large one. A tapered cut below stands for the long green stone.",
+      "observation": "Three points carry gold discs. Pearls follow the band and curl round the lobe at the back. Muchukunda wears the first crown in the Fifth Basohli manuscript. The two paintings of Pradyumna come from the Large Basohli manuscript. They count together as one example.",
+      "sources": [
+        {
+          "key": "basohli-crown",
+          "id": "2018.83"
+        },
+        {
+          "key": "basohli-crown-2",
+          "id": "1971.93"
+        },
+        {
+          "key": "basohli-crown-3",
+          "id": "1960.184"
+        }
+      ],
+      "sha256": "4a238ff410465a7e885fa93da516d598f74f64724fcc725a5fb2e207ddc5d880"
+    },
+    {
+      "key": "scalloped-lobe",
+      "name": "Scalloped lobe",
+      "family": "bands",
+      "tradition": "Pahari · Basohli manuscripts",
+      "evidence": "Repeated design",
+      "description": "I followed the scallops along the second band and turned them down towards the lobe. The small break in the ring keeps a place for the loss of paint beside the green stone.",
+      "observation": "Three points carry gold discs. Pearls follow the band and curl round the lobe at the back. Muchukunda wears the first crown in the Fifth Basohli manuscript. The two paintings of Pradyumna come from the Large Basohli manuscript. They count together as one example.",
+      "sources": [
+        {
+          "key": "basohli-crown",
+          "id": "2018.83"
+        },
+        {
+          "key": "basohli-crown-2",
+          "id": "1971.93"
+        },
+        {
+          "key": "basohli-crown-3",
+          "id": "1960.184"
+        }
+      ],
+      "sha256": "8358524f694788095db8d0de646a40f01f05183151fdb1195a80fc1c2336d791"
+    },
+    {
+      "key": "three-discs",
+      "name": "Three discs",
+      "family": "dress",
+      "tradition": "Pahari · Basohli manuscripts",
+      "evidence": "Repeated design",
+      "description": "Three open discs rise from a curve. The rounded stones inside the points tilt in succession. I let the row of white dabs become squarer behind the lobe, as they do on Pradyumna’s crown.",
+      "observation": "Three points carry gold discs. Pearls follow the band and curl round the lobe at the back. Muchukunda wears the first crown in the Fifth Basohli manuscript. The two paintings of Pradyumna come from the Large Basohli manuscript. They count together as one example.",
+      "sources": [
+        {
+          "key": "basohli-crown",
+          "id": "2018.83"
+        },
+        {
+          "key": "basohli-crown-2",
+          "id": "1971.93"
+        },
+        {
+          "key": "basohli-crown-3",
+          "id": "1960.184"
+        }
+      ],
+      "sha256": "4896409469005250152e57957c9b0d3a3d66c23b16a9a6b52a15db1f38af8773"
+    },
+    {
+      "key": "pearled-crown",
+      "name": "Pearled crown",
+      "family": "dress",
+      "tradition": "Pahari kingdoms",
+      "evidence": "Repeated design",
+      "description": "I kept the three points at different heights and let the long stones turn with them. Each pearl ring opens towards its point. A single cut through the gold follows the curve of the band.",
+      "observation": "Each point ends in a disc edged with pearls. One long green stone fills each triangle. The middle triangle is the widest. Two strings of pearls carry the eye down to a round setting above the ear. The Cleveland Museum of Art places both paintings in the Pahari kingdoms.",
+      "sources": [
+        {
+          "key": "guler-crown",
+          "id": "1936.685"
+        },
+        {
+          "key": "guler-crown-2",
+          "id": "1986.61"
+        }
+      ],
+      "sha256": "5097d56de2824869a5b878023221f5143f756c795c0c5999ded2c68f245b0092"
+    },
+    {
+      "key": "double-string",
+      "name": "Double string",
+      "family": "bands",
+      "tradition": "Pahari kingdoms",
+      "evidence": "Repeated design",
+      "description": "I opened out the bend in the band. Two rows of pearls now frame alternating round and long openings. The large setting at the turn gives the strip a heavier end.",
+      "observation": "Each point ends in a disc edged with pearls. One long green stone fills each triangle. The middle triangle is the widest. Two strings of pearls carry the eye down to a round setting above the ear. The Cleveland Museum of Art places both paintings in the Pahari kingdoms.",
+      "sources": [
+        {
+          "key": "guler-crown",
+          "id": "1936.685"
+        },
+        {
+          "key": "guler-crown-2",
+          "id": "1986.61"
+        }
+      ],
+      "sha256": "7336f23d6e9a793d39b185a8059d156d22d91395301c34cc293f0509336b0ecb"
+    },
+    {
+      "key": "six-eyes",
+      "name": "Six eyes",
+      "family": "dress",
+      "tradition": "Pahari kingdoms",
+      "evidence": "Repeated design",
+      "description": "Six eyes turn over a single opening in the arch. I used the surviving curves of the first fan to place six complete circles. I gave each a hooked pupil and kept one stone in the arch.",
+      "observation": "On each crown a dark feather fan rises above a gold arch. A row of pearls separates them. Green eyes follow the bend of the feathers. These details come from the same two paintings as the crowns. The worn edge of the second fan makes its full span uncertain.",
+      "sources": [
+        {
+          "key": "guler-peacock-crest",
+          "id": "1936.685"
+        },
+        {
+          "key": "guler-peacock-crest-2",
+          "id": "1986.61"
+        }
+      ],
+      "sha256": "71b9ce9494aed056357d4e5c58a608daa39c65a7bdc1299e3bf1352926a86a2d"
+    },
+    {
+      "key": "four-eyes",
+      "name": "Four eyes",
+      "family": "dress",
+      "tradition": "Pahari kingdoms",
+      "evidence": "Repeated design",
+      "description": "I drew four open circles for the eyes still visible on the balcony. A shorter stroke marks the damaged lowest eye. I cut the right end into two tips and set a few pearls below the fan.",
+      "observation": "On each crown a dark feather fan rises above a gold arch. A row of pearls separates them. Green eyes follow the bend of the feathers. These details come from the same two paintings as the crowns. The worn edge of the second fan makes its full span uncertain.",
+      "sources": [
+        {
+          "key": "guler-peacock-crest",
+          "id": "1936.685"
+        },
+        {
+          "key": "guler-peacock-crest-2",
+          "id": "1986.61"
+        }
+      ],
+      "sha256": "e9ce2f9f22f2fdf25d4aaad5c013ed9d8b66a781256096db1f15b03e94e4a64e"
+    },
+    {
+      "key": "looped-lotus",
+      "name": "Looped lotus",
+      "family": "plants",
+      "tradition": "Gujarat · Double ikat",
+      "evidence": "Repeated design",
+      "description": "I kept the narrow proportions of the Cleveland flower. Paper shows through the two loops and the square in the stripe. I separated the checks from the edge and let them step down towards a single block.",
+      "observation": "A dot on each side of the stalk, two pale loops and a stripe down the middle. Checks step in towards the point. Cleveland calls its sari a Patolu. Minneapolis records a silk double ikat from Gujarat. Its softer photograph leaves the centre of the stripe hard to read.",
+      "sources": [
+        {
+          "key": "patola-lotus",
+          "id": "1940.607"
+        },
+        {
+          "key": "patola-lotus-2",
+          "id": "mia381"
+        }
+      ],
+      "sha256": "7629d8b248b4088d52aab09b4d354ed2953e232e14230508d0fb9491f865962b"
+    },
+    {
+      "key": "open-lotus",
+      "name": "Open lotus",
+      "family": "plants",
+      "tradition": "Gujarat · Double ikat",
+      "evidence": "Repeated design",
+      "description": "The Minneapolis flower spreads almost as wide as it is tall. I opened the ends of the loops, rounded their shoulders and cut the checks out of one broad shape. The square at the centre comes from the clearer Cleveland flower.",
+      "observation": "A dot on each side of the stalk, two pale loops and a stripe down the middle. Checks step in towards the point. Cleveland calls its sari a Patolu. Minneapolis records a silk double ikat from Gujarat. Its softer photograph leaves the centre of the stripe hard to read.",
+      "sources": [
+        {
+          "key": "patola-lotus",
+          "id": "1940.607"
+        },
+        {
+          "key": "patola-lotus-2",
+          "id": "mia381"
+        }
+      ],
+      "sha256": "bbb5655e0af06deda7588da750a7d905fdfb93b97e7dff345c44f38e63098187"
+    },
+    {
+      "key": "dotted-pillar",
+      "name": "Dotted pillar",
+      "family": "plants",
+      "tradition": "Gujarat · Double ikat",
+      "evidence": "Repeated design",
+      "description": "I set three pairs of broken arches around the stem. Each one rises in two steps to a small crown and falls to a long block. The two flowers, slot and foot stay on a single upright.",
+      "observation": "Start at the key-shaped foot and follow the narrow slot up to a half flower and a cross. Three pairs of arms rise from the stem, then turn down. The Cleveland pillar carries a heart. The Minneapolis pillar ends in a checked cap.",
+      "sources": [
+        {
+          "key": "patola-pillar",
+          "id": "1940.607"
+        },
+        {
+          "key": "patola-pillar-2",
+          "id": "mia381"
+        }
+      ],
+      "sha256": "62b3aa1369b597d07a0be47f59b3fc0441c42be9b91566c2367a4e9b18c58843"
+    },
+    {
+      "key": "arch-pillar",
+      "name": "Arch pillar",
+      "family": "plants",
+      "tradition": "Gujarat · Double ikat",
+      "evidence": "Repeated design",
+      "description": "I joined the separated steps into six continuous curves and kept the little cap at each turn. The narrow red column and the key-shaped foot become two openings in the stem.",
+      "observation": "Start at the key-shaped foot and follow the narrow slot up to a half flower and a cross. Three pairs of arms rise from the stem, then turn down. The Cleveland pillar carries a heart. The Minneapolis pillar ends in a checked cap.",
+      "sources": [
+        {
+          "key": "patola-pillar",
+          "id": "1940.607"
+        },
+        {
+          "key": "patola-pillar-2",
+          "id": "mia381"
+        }
+      ],
+      "sha256": "42413040e3958d7603039eac0ba093d2fc0aa604aaebc797367c03668b59d0c6"
+    },
+    {
+      "key": "four-steps",
+      "name": "Four steps",
+      "family": "pattern",
+      "tradition": "Gujarat · Double ikat",
+      "evidence": "Repeated design",
+      "description": "Four loose blocks walk down each side of the Minneapolis heart. The long pair marks the change of direction. I turned the yellow fork into a cut through the centre and left the stalk free.",
+      "observation": "Seven pale marks follow the two lobes. A yellow fork fills the red centre. Below the long side marks there are four steps on each side in Minneapolis and five in Cleveland. Look between the pillars for the first heart and on top of a pillar for the second.",
+      "sources": [
+        {
+          "key": "patola-heart-2",
+          "id": "mia381"
+        },
+        {
+          "key": "patola-heart-4",
+          "id": "1940.607"
+        }
+      ],
+      "sha256": "7bbc60941d2f397821df6016fd8c8d38b0f589575fc6d2c5f5f5e3671f710647"
+    },
+    {
+      "key": "five-steps",
+      "name": "Five steps",
+      "family": "pattern",
+      "tradition": "Gujarat · Double ikat",
+      "evidence": "Repeated design",
+      "description": "I set five openings into each side of a rounded heart. The seven upper marks follow the bend of the lobes. The stalk joins the point, ready to sit on the pillar as it does in Cleveland.",
+      "observation": "Seven pale marks follow the two lobes. A yellow fork fills the red centre. Below the long side marks there are four steps on each side in Minneapolis and five in Cleveland. Look between the pillars for the first heart and on top of a pillar for the second.",
+      "sources": [
+        {
+          "key": "patola-heart-2",
+          "id": "mia381"
+        },
+        {
+          "key": "patola-heart-4",
+          "id": "1940.607"
+        }
+      ],
+      "sha256": "5a715339e93ad73f20b5184f8b0bde07cfbdecd0b1ecf300744f648c68118138"
+    },
+    {
+      "key": "quilt-star",
+      "name": "Quilt star",
+      "family": "pattern",
+      "tradition": "Kantha Embroidery",
+      "evidence": "Repeated design",
+      "description": "I made the eight petals equal and set the same narrow gap between all of them. Four petals are solid for the black thread. The red ones have an outline, one stitch along each side and a small solid centre.",
+      "observation": "Eight pointed petals turn around one centre, red and black in turn, at the end of a thin stalk. On the Minneapolis quilt they are wide diamonds that touch along their sides and meet in the middle. On the Honolulu bed cover they are narrower, with a thin gap between most of them, and stop short of a pale knot.",
+      "sources": [
+        {
+          "key": "kantha-star-flower",
+          "id": "mia90802"
+        },
+        {
+          "key": "kantha-star-flower-3",
+          "id": "wm-a634115a"
+        }
+      ],
+      "sha256": "65846a4bcc882919be0ee200dce1ea191ca33ab3360445ee4345fc93f27040ab"
+    },
+    {
+      "key": "harvest-cane",
+      "name": "Harvest cane",
+      "family": "plants",
+      "tradition": "Kolam Floor Art",
+      "evidence": "Repeated design",
+      "description": "I kept the lean and the five leaves of the first cane, and used seven blocks to show the joints. The chalk lines became gaps. The roots spread a little wider than they do in that kolam, closer to the ones at Uthandi.",
+      "observation": "Each cane is purple, crossed by white joint lines. Five green leaves open at the top and split roots spread at the foot. Each kolam sets two canes facing each other. The second photograph was taken from an angle, which adds to the lean.",
+      "sources": [
+        {
+          "key": "kolam-sugarcane",
+          "id": "wm-a24d96bc"
+        },
+        {
+          "key": "kolam-sugarcane-2",
+          "id": "wm-52c62a92"
+        }
+      ],
+      "sha256": "0c3bdd12513a249ea59ca81f1cb5aecf3d272cc0f222633f7eb819044a83b311"
+    },
+    {
+      "key": "corner-paisley",
+      "name": "Corner paisley",
+      "family": "plants",
+      "tradition": "Tied and dyed · India / Bandhani",
+      "evidence": "Repeated design",
+      "description": "The dots touch along each row, as they do on the Cleveland cloth. The curves follow the Minneapolis cloth, which lies flatter, and so does the dot inside the curl. The triangles are evenly spaced and have three dots each, where most on the cloths have five or six. The teardrop holds fewer, larger dots. The straight border lines that run on from the arch are left out.",
+      "observation": "A dotted teardrop sits in the corner of the middle panel, inside a double arch. Two rows of dots go round it, and the outer one ends in a curl above the tip. Small triangles of dots edge the arch and the teardrop. The dots on the Minneapolis cloth are smaller and closer together.",
+      "sources": [
+        {
+          "key": "bandhani-corner-paisley",
+          "id": "1917.1000"
+        },
+        {
+          "key": "bandhani-corner-paisley-3",
+          "id": "mia299"
+        }
+      ],
+      "sha256": "60f10b4e0fd1669baa016f7f5a95079242ea70a330e6d95e6a24d8bcf3498c6b"
+    },
+    {
+      "key": "shawl-boteh",
+      "name": "Shawl boteh",
+      "family": "plants",
+      "tradition": "Kani Shawl Weaving",
+      "evidence": "Repeated design",
+      "description": "I used 95 small flowers in place of several hundred and left out the red threads between them. Each group of three became one sprig, and the scrolls are plain lines without their leafy fringe. I left out the tail, two single red flowers, the red stems and the small leaves at the foot of the first shawl, and the loose red bud on the second.",
+      "observation": "Upright rows of small dark flowers fill each tall boteh and bend over into its hook. One red flower sits in the hook and four groups of three run down the middle. The foot is a low triangle below two scrolls. The first boteh has slightly more rows, and its flowers are smaller.",
+      "sources": [
+        {
+          "key": "kashmir-boteh",
+          "id": "1934.330"
+        },
+        {
+          "key": "kashmir-boteh-4",
+          "id": "2008.219"
+        }
+      ],
+      "sha256": "a0417951efad9b1c14349fe486986d2069ccdbd85c2a754cd641ab97a99f8b41"
+    },
+    {
+      "key": "pierced-leaf",
+      "name": "Pierced leaf",
+      "family": "plants",
+      "tradition": "Chikankari Embroidery",
+      "evidence": "Repeated design",
+      "description": "I evened out both sides and used 21 border flowers, where the cloths have 31 and 30. The border vine swings past each flower and no longer loops round it. Inside, four large flowers stand in for the fourteen on the first leaf and the ten on the second, and two small daisies stand in for the smaller buds. The bud in the middle became an open flower on a taller stem. Dashes replace the pierced holes, and round openings replace the netting. The stalk is a teardrop, as on the first leaf, where the second has a heart. The outer edge is a plain line, as on the second, where the first is pierced. I left out the small sprigs on both, and the yellow silk, vase handles and short ribbons on the first. I also left out the pierced line down the middle of the second, the flowers beside its vase, and the netted leaves and flowers round its foot.",
+      "observation": "A heart-shaped leaf holds a smaller heart pierced in small holes. Vines rise from a vase inside it, and buds and daisies alternate along the border between the two. Slanting stitches fringe the edge, and a small flower stands above two curling leaves at the tip. The first has yellow silk and a teardrop stalk. The second has a pierced line down the middle, and a heart-shaped stalk with four netted leaves round it.",
+      "sources": [
+        {
+          "key": "chikan-leaf",
+          "id": "wm-53215801"
+        },
+        {
+          "key": "chikan-leaf-2",
+          "id": "wm-469476fe"
+        }
+      ],
+      "sha256": "21bf41027bbaee081165b6aab27ebb91ccddabb3ffe3a5dd1212cf6862e5f2a5"
+    },
+    {
+      "key": "seven-petals",
+      "name": "Seven petals",
+      "family": "plants",
+      "tradition": "Ajrakh Block Printing",
+      "evidence": "Repeated design",
+      "description": "The petals keep the uneven spacing they have on both cloths, with the widest gap at the upper right. I made all seven the same length and shape, slimmed them and opened the narrow gap at the lower right a little so that they stay apart. Each petal has the forked line of the first cloth with its marks set evenly. On the second cloth the photo is soft, and parts of this line are faint or cannot be seen. I could see the ring that joins the petals only on the first cloth. The vine stems that touch the petals are left out.",
+      "observation": "Seven pointed petals stand around a central ring, with the widest gap at the upper right and the narrowest at the lower right on both cloths. A stem leaves the lower-left petal close to its tip. Each petal has a bar across it with a small knot. The photo of the second cloth is soft, so the spike above the knot is seen in five of its petals.",
+      "sources": [
+        {
+          "key": "ajrakh-star-flower",
+          "id": "wm-aa1d88d5"
+        },
+        {
+          "key": "ajrakh-star-flower-2",
+          "id": "wm-bc23a358"
+        }
+      ],
+      "sha256": "95631d9d3a8c8d351ed97235d79d8bc550ccd69bfb59995bcbaafccfd516db63"
+    },
+    {
+      "key": "dotted-wheel",
+      "name": "Dotted wheel",
+      "family": "plants",
+      "tradition": "Tied and dyed · India / Bandhani",
+      "evidence": "Repeated design",
+      "description": "I joined the tied dots along each row into one plain line and evened out the turns. The rim runs unbroken round every petal and loop, as it nearly does on the finer cloth. On the other cloth it has several gaps, and the lower left petal has no left side. I completed that petal from the other wheels on the same cloth. All the petals touch the ring here, though many stop short of it on the cloths, and I rounded their ends, which are squarer on the finer cloth. The dot in the ring is on both cloths. The finer cloth also has a dot in every petal and loop, and one or two rows of dots round the wheel, and I left those out.",
+      "observation": "Four long petals with round ends stand on the diagonals round a small ring with a dot in it. In each gap the rim makes three small loops, parted by two short prongs. The Minneapolis cloth is drawn in finer dots, with a dot in each petal and loop and one or two extra rows of dots round the wheel.",
+      "sources": [
+        {
+          "key": "bandhani-dotted-wheel",
+          "id": "1917.1000"
+        },
+        {
+          "key": "bandhani-dotted-wheel-2",
+          "id": "mia299"
+        }
+      ],
+      "sha256": "e1930ea65c02f1e74918f42d6e70d6123978ed613931651d4cabd298b086ad82"
+    },
+    {
+      "key": "leaf-end-border",
+      "name": "Leaf-end border",
+      "family": "bands",
+      "tradition": "Talapatra Palm Leaf Etching",
+      "evidence": "Repeated design",
+      "description": "The parts and their order are the same on both leaves. I straightened the lines, made each row of rings even and closed every ring, though many are open on the Cleveland leaf. There are fourteen rings in each row and twelve triangles. The Gita Govinda leaf has twelve triangles and more rings, and the Cleveland leaf has more of both. The triangles are solid here. On the leaves some are hatched or only outlined. The plain gap keeps about the share of the width it has on the Gita Govinda leaf. I gave every line one weight and set the lines clear of the rings so that they stay open when the border is printed small.",
+      "observation": "The border at the end of a palm leaf. From the picture outwards there are two lines, a row of rings, two more lines, a plain gap, and a line edged with triangles that point back at the picture. Another line, a second row of rings and two outer lines follow. The rings on the Los Angeles leaf are mostly closed, and many on the Cleveland leaf are open.",
+      "sources": [
+        {
+          "key": "talapatra-end-border-3",
+          "id": "lacma-28744"
+        },
+        {
+          "key": "talapatra-end-border-2",
+          "id": "1979.21"
+        }
+      ],
+      "sha256": "19e8a4bcf0a5653c35d7abffb677c1721644d88c2ccb98c3a8f07d9174c9f43b"
+    }
+  ]
+}

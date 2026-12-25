@@ -1,0 +1,31 @@
+# Bookmarks for the former study, prints and collection.
+/akar                       /blog/akar                      301
+/akar.md                    /blog/akar.md                   301
+/akar/shapes                /blog/akar#shapes               301
+/akar/shapes/:key           /blog/akar#:key                 301
+/akar/prints/*              /blog/akar#shapes               301
+/akar/compose               /blog/akar#shapes               301
+/akar/outputs               /blog/akar#shapes               301
+/akar/art/*                 /blog/akar                      301
+/akar/compare/*             /blog/akar                      301
+/akar/study                 /blog/akar                      301
+/akar/forms                 /blog/akar                      301
+/akar/measured              /blog/akar                      301
+/akar/weave                 /blog/akar                      301
+/akar/source-review         /blog/akar                      301
+/akar/motifs                /blog/akar                      301
+/akar/modern                /blog/akar                      301
+/akar/moved                 /blog/akar                      301
+/akar/sleeves               /blog/akar                      301
+/akar/dresses               /blog/akar                      301
+/akar/canvas                /blog/akar                      301
+/kala                       /blog/akar                      301
+/kala/*                     /blog/akar                      301
+
+# Earlier screenshot links in posts, feeds and bookmarks.
+/project-screenshots/anne-studio.png   /project-screenshots/anne-studio.webp   301
+/project-screenshots/blueprint.jpg     /project-screenshots/blueprint.webp     301
+/project-screenshots/fitroom.jpg       /project-screenshots/fitroom.webp       301
+/project-screenshots/turntable.jpg     /project-screenshots/turntable.webp     301
+/project-screenshots/tabbit.jpg        /project-screenshots/tabbit-newtab.jpg  301
+/project-screenshots/tabbit.webp       /project-screenshots/tabbit-newtab.jpg  301

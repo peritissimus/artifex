@@ -7,7 +7,7 @@ A static site built with Astro. Every page is prerendered at build time and serv
 ## Stack
 
 - **[Astro 7](https://astro.build)** — static site generator, `output: 'static'`
-- **[Sass](https://sass-lang.com)** — styles, all in `src/styles/main.scss`
+- **[Sass](https://sass-lang.com)** — shared styles in `src/styles/main.scss` and page-specific styles imported by each route
 - **[Three.js](https://threejs.org)** — WebGL scene on `/terminal`
 - **[anime.js](https://animejs.com)** — homepage and project-card motion
 - **[Satori](https://github.com/vercel/satori)** + **[resvg-js](https://github.com/yisibl/resvg-js)** — Open Graph image generation
@@ -94,8 +94,8 @@ src/
 │   └── ProjectArtwork.astro
 ├── layouts/            # Base.astro shell, Terminal.astro
 ├── lib/                # Schema.org builders, résumé data, markdown helpers
-├── plugins/            # Custom remark/rehype plugins for blog HTML
-└── styles/main.scss
+├── plugins/            # HTML transforms for Markdown
+└── styles/             # Shared typography, layout and page styles
 
 functions/
 ├── _middleware.js      # Pages Function: HTML/Markdown content negotiation
@@ -129,7 +129,11 @@ After adding a post, run `pnpm og:generate` and commit the resulting PNG. OG ima
 
 Astro 7 renders Markdown with Sätteri by default. This project overrides that and uses the older `unified()` pipeline from `@astrojs/markdown-remark`, configured in `astro.config.mjs`.
 
-The reason is `src/plugins/rehype-blog-transform.js`, which is written against the remark/rehype APIs. It captures code-fence languages before Shiki runs, wraps sections in `.post-section`, brackets `h2` headings, and builds the `.code-block` markup the stylesheet expects. Porting it to Sätteri's `mdastPlugins`/`hastPlugins` hooks would work, but nothing forces the change yet.
+`src/plugins/rehype-blog-transform.js` groups sections, formats headings and lists, and reads code languages from Shiki’s HTML. It sets the dimensions of local images from the files in `public/` and lazy-loads images after the first section heading. After changing the plugin, use `pnpm build --force` to refresh cached posts.
+
+### Webfonts
+
+The build uses the checked-in WOFF2 files in `src/assets/fonts/`. To refresh Allo after a font update or to extend its character set, run `uv run scripts/subset-fonts.py` after `pnpm install`. The script keeps optical sizing, weights 400–700, tabular figures and the font licence. Newsreader and the Expo display face use WOFF2 files from Fontsource.
 
 ### Working together in Contact
 
@@ -180,9 +184,9 @@ Two trackers, answering different questions:
   page source regardless). A PostHog _personal_ API key is a real secret and
   must never go here.
 
-The PostHog block is guarded on `location.hostname === 'peritissimus.com'`, so
-`astro dev` and preview deploys never file events against real visitors. It also
-loads as a dynamic chunk, fetched after paint rather than in the module graph.
+The PostHog block runs on `peritissimus.com` and its subdomains. Local development
+and Pages previews skip it. On visible pages the browser gets a frame to paint
+before it requests the SDK.
 
 PostHog uses `localStorage` rather than cookies, which avoids a cookie-banner
 obligation while keeping a visitor's session intact across page navigations.
