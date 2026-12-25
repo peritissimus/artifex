@@ -25,6 +25,7 @@ export const GET: APIRoute<{ post: CollectionEntry<'blog'> }> = async ({ props: 
       description: data.description,
       path: `/blog/${post.id}`,
       body: [
+        data.subtitle && `*${data.subtitle}*`,
         absolutizeLinks(body),
         [
           `- Author: ${data.author}`,

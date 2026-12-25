@@ -75,6 +75,7 @@ function formatDate(date: Date): string {
         </div>
 
         <h1 class="post-title">{post.data.title}</h1>
+        {post.data.subtitle && <p class="post-subtitle">{post.data.subtitle}</p>}
       </header>
 
       {

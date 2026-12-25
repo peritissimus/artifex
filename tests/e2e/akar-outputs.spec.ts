@@ -10,7 +10,7 @@ test('the article lives in the blog and each drawing links to its credited SVG',
   page,
 }) => {
   await page.goto('/blog');
-  await page.getByRole('link', { name: /^Ākār/ }).click();
+  await page.getByRole('link', { name: /How Much Can You Take Away From a Flower/ }).click();
   await expect(page).toHaveURL(/\/blog\/akar$/);
   await expect(page.getByRole('link', { name: 'Blog', exact: true }).first()).toHaveAttribute(
     'aria-current',
@@ -77,7 +77,8 @@ test.describe('static mobile article', () => {
     const assets = new Set<string>();
     page.on('request', (request) => assets.add(new URL(request.url()).pathname));
     await page.goto('/blog/akar');
-    await expect(page.locator('main h1')).toContainText('Ākār');
+    await expect(page.locator('main h1')).toHaveText('How Much Can You Take Away From a Flower?');
+    await expect(page.locator('.post-subtitle')).toHaveText('Ākār, 116 shapes in one ink');
     await expect(page.locator('figure img')).toHaveCount(6);
     const art = page.locator('figure').first();
     await expect(art.locator('img').first()).toHaveCSS('filter', 'none');

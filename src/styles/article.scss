@@ -54,6 +54,13 @@
   .post-title {
     margin-bottom: 0;
   }
+
+  .post-subtitle {
+    margin-top: 0.75rem;
+    color: var(--muted);
+    font: italic 1.375rem/1.3 var(--serif);
+    text-wrap: balance;
+  }
 }
 
 .post-title {
